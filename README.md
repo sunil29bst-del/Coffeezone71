@@ -40,7 +40,21 @@ Everything is plain JSON in `data/`:
 
 To move to a database or a headless CMS (Sanity, Contentful, Supabase…) later, replace only `lib/store.ts`; the pages don't need to change.
 
-## Deploying
+## Deploy to Railway (step by step)
+
+1. Push this project to a GitHub repository.
+2. At https://railway.com, sign in with GitHub and choose **New Project → Deploy from GitHub repo**, then pick the repository. `railway.json` sets up the build automatically.
+3. In the service, open **Settings → Volumes**, add a volume and set its mount path to `/data`.
+4. Open **Variables** and add:
+   - `DATA_DIR` = `/data`
+   - `ADMIN_PASSWORD` = a strong password you'll remember
+   - `SESSION_SECRET` = a long random string (40+ characters)
+   - `NEXT_PUBLIC_SITE_URL` = your site address, for example `https://coffeezone71.com`
+   - `NEXT_PUBLIC_GA_ID` = your Google Analytics ID (optional)
+5. Under **Settings → Networking**, click **Generate Domain** for a free `*.up.railway.app` address, or add your own domain and follow Railway's DNS instructions.
+6. Redeploy. On first start, the bundled content in `data/` is copied to the volume. After that, everything you publish in `/admin` is saved there.
+
+## Deploying elsewhere
 
 The admin saves files to disk, so the host needs a **persistent disk**:
 

@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "node scripts/start.mjs",
     "lint": "next lint",
     "seed": "node scripts/seed.mjs"
   },
@@ -24,5 +24,8 @@
     "postcss": "^8.5.34",
     "tailwindcss": "^4.3.5",
     "typescript": "5.9"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
