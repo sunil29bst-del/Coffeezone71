@@ -1,5 +1,79 @@
 export const blog = [
   {
+    slug: "coffee-is-98-percent-water",
+    title: "Your Coffee Is 98% Water: Why Water Changes Everything",
+    category: "Brewing",
+    excerpt:
+      "Great beans, right grind, right ratio, and the cup still tastes flat or sour? The problem is often the water. How hardness, minerals, chlorine and temperature change your coffee, and how to fix it at home.",
+    cover: "RJrh1wj2mEE",
+    tags: ["water", "brewing", "home brewing", "extraction"],
+    date: "2026-12-01",
+    body: `You bought great specialty beans. Your grind is right and your ratio is right, but the cup still tastes flat, chalky or oddly sour.
+
+Before you blame the coffee, look at the other ingredient. A cup of filter coffee is about **98% water**, and espresso is about 90%. Every mineral, smell and taste in that water ends up in your cup. Most people never think about it, and it is one of the first things I teach every new barista.
+
+## Water does the extraction
+
+Brewing is extraction: water dissolves flavour from the ground coffee. What is already in the water decides how well it does that job.
+
+- **Magnesium and calcium** bind to flavour compounds and pull them out of the grounds. Some minerals are good.
+- **Bicarbonate (alkalinity)** buffers acidity. A little keeps coffee balanced. Too much flattens the bright, fruity notes.
+- **Chlorine and other off-flavours** pass straight into the cup.
+
+So the goal is not "pure" water. It is **balanced** water.
+
+## Too hard: dull, chalky coffee
+
+Hard water carries a lot of calcium, magnesium and bicarbonate. The high alkalinity neutralises the coffee's natural acidity, so a bright Ethiopian ends up tasting flat and muddy.
+
+Hard water also leaves **scale** inside kettles and espresso machines. Scale blocks pipes, damages heating elements and is one of the most common reasons machines need repair.
+
+## Too soft or distilled: sour, thin coffee
+
+It seems logical that the purest water gives the cleanest coffee. It doesn't. Distilled or reverse-osmosis water with no minerals has nothing to grab flavour from the grounds. The cup tastes **thin, sharp and sour**, much like an under-extracted espresso.
+
+Very soft water can also corrode metal parts in espresso machines over time.
+
+## Chlorine ruins everything
+
+If your tap water smells like a swimming pool, your coffee will taste like one. Many city water supplies add chlorine or chloramine to keep water safe. A simple **activated carbon filter jug** removes most of it and costs very little.
+
+## Temperature matters too
+
+Brew between **90 and 96 °C**.
+
+- Water that is too cool under-extracts and tastes sour.
+- Water straight off a rolling boil can taste harsh with lighter roasts.
+
+No thermometer? Boil the kettle, then let it rest for about **30 seconds** before pouring.
+
+## What "good coffee water" looks like
+
+The Specialty Coffee Association recommends water that is:
+
+- **Clean, clear and odour-free**, with no chlorine
+- **Total dissolved solids (TDS): about 150 ppm**, with 75–250 ppm acceptable
+- **Moderate hardness** and **low to moderate alkalinity** (around 40 ppm)
+- **pH close to 7**
+
+You don't need a lab to use this. Bottled water labels usually list the TDS (sometimes called "dry residue" or "total dissolved solids"), and a cheap TDS pen can check your tap or filtered water.
+
+## Easy fixes at home
+
+1. **Start with a carbon filter jug.** It removes chlorine and off-flavours. For many homes this is enough.
+2. **Try a low-mineral bottled water.** Look for a TDS between about 75 and 150 ppm. Avoid very high-mineral waters and distilled water.
+3. **Live somewhere with very hard water?** Use a filter designed for coffee, or mix filtered water with a little low-mineral bottled water.
+4. **Descale your machine and kettle regularly.** Even with good water, check them every few months.
+
+## Try this side-by-side test
+
+Brew the same coffee, with the same grind and ratio, twice: once with tap water and once with filtered or bottled water. Taste them side by side, just like a cupping. Most people are surprised how big the difference is.
+
+Next time your cup tastes "off", don't blame the beans first. **Check your water.**
+
+Do you brew with tap, filtered or bottled water? Tell me in the comments, and I'll help you work out what to change.`,
+  },
+  {
     slug: "iced-coffee-vs-cold-brew",
     title: "Iced Coffee vs Cold Brew: What's the Real Difference?",
     category: "Brewing",

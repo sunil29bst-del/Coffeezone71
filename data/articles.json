@@ -1094,5 +1094,27 @@
     "status": "published",
     "publishedAt": "2026-11-26T08:00:00.000Z",
     "updatedAt": "2026-11-26T08:00:00.000Z"
+  },
+  {
+    "id": "blog-coffee-is-98-percent-water",
+    "slug": "coffee-is-98-percent-water",
+    "section": "blog",
+    "title": "Your Coffee Is 98% Water: Why Water Changes Everything",
+    "excerpt": "Great beans, right grind, right ratio, and the cup still tastes flat or sour? The problem is often the water. How hardness, minerals, chlorine and temperature change your coffee, and how to fix it at home.",
+    "body": "You bought great specialty beans. Your grind is right and your ratio is right, but the cup still tastes flat, chalky or oddly sour.\n\nBefore you blame the coffee, look at the other ingredient. A cup of filter coffee is about **98% water**, and espresso is about 90%. Every mineral, smell and taste in that water ends up in your cup. Most people never think about it, and it is one of the first things I teach every new barista.\n\n## Water does the extraction\n\nBrewing is extraction: water dissolves flavour from the ground coffee. What is already in the water decides how well it does that job.\n\n- **Magnesium and calcium** bind to flavour compounds and pull them out of the grounds. Some minerals are good.\n- **Bicarbonate (alkalinity)** buffers acidity. A little keeps coffee balanced. Too much flattens the bright, fruity notes.\n- **Chlorine and other off-flavours** pass straight into the cup.\n\nSo the goal is not \"pure\" water. It is **balanced** water.\n\n## Too hard: dull, chalky coffee\n\nHard water carries a lot of calcium, magnesium and bicarbonate. The high alkalinity neutralises the coffee's natural acidity, so a bright Ethiopian ends up tasting flat and muddy.\n\nHard water also leaves **scale** inside kettles and espresso machines. Scale blocks pipes, damages heating elements and is one of the most common reasons machines need repair.\n\n## Too soft or distilled: sour, thin coffee\n\nIt seems logical that the purest water gives the cleanest coffee. It doesn't. Distilled or reverse-osmosis water with no minerals has nothing to grab flavour from the grounds. The cup tastes **thin, sharp and sour**, much like an under-extracted espresso.\n\nVery soft water can also corrode metal parts in espresso machines over time.\n\n## Chlorine ruins everything\n\nIf your tap water smells like a swimming pool, your coffee will taste like one. Many city water supplies add chlorine or chloramine to keep water safe. A simple **activated carbon filter jug** removes most of it and costs very little.\n\n## Temperature matters too\n\nBrew between **90 and 96 °C**.\n\n- Water that is too cool under-extracts and tastes sour.\n- Water straight off a rolling boil can taste harsh with lighter roasts.\n\nNo thermometer? Boil the kettle, then let it rest for about **30 seconds** before pouring.\n\n## What \"good coffee water\" looks like\n\nThe Specialty Coffee Association recommends water that is:\n\n- **Clean, clear and odour-free**, with no chlorine\n- **Total dissolved solids (TDS): about 150 ppm**, with 75–250 ppm acceptable\n- **Moderate hardness** and **low to moderate alkalinity** (around 40 ppm)\n- **pH close to 7**\n\nYou don't need a lab to use this. Bottled water labels usually list the TDS (sometimes called \"dry residue\" or \"total dissolved solids\"), and a cheap TDS pen can check your tap or filtered water.\n\n## Easy fixes at home\n\n1. **Start with a carbon filter jug.** It removes chlorine and off-flavours. For many homes this is enough.\n2. **Try a low-mineral bottled water.** Look for a TDS between about 75 and 150 ppm. Avoid very high-mineral waters and distilled water.\n3. **Live somewhere with very hard water?** Use a filter designed for coffee, or mix filtered water with a little low-mineral bottled water.\n4. **Descale your machine and kettle regularly.** Even with good water, check them every few months.\n\n## Try this side-by-side test\n\nBrew the same coffee, with the same grind and ratio, twice: once with tap water and once with filtered or bottled water. Taste them side by side, just like a cupping. Most people are surprised how big the difference is.\n\nNext time your cup tastes \"off\", don't blame the beans first. **Check your water.**\n\nDo you brew with tap, filtered or bottled water? Tell me in the comments, and I'll help you work out what to change.",
+    "category": "Brewing",
+    "cover": "https://i.ytimg.com/vi/RJrh1wj2mEE/maxresdefault.jpg",
+    "coverAlt": "Your Coffee Is 98% Water: Why Water Changes Everything",
+    "tags": [
+      "water",
+      "brewing",
+      "home brewing",
+      "extraction"
+    ],
+    "featured": false,
+    "trending": false,
+    "status": "published",
+    "publishedAt": "2026-12-01T08:00:00.000Z",
+    "updatedAt": "2026-12-01T08:00:00.000Z"
   }
 ]
