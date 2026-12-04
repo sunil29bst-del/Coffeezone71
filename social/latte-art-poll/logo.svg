@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 60" role="img" aria-label="COFFEEZONE71">
+  <g fill="none" stroke="#3B2418"><circle cx="30" cy="30" r="27" stroke-width="2"/><circle cx="30" cy="30" r="21.5" stroke-width="1" opacity=".55"/></g>
+  <g transform="rotate(-32 30 30)"><ellipse cx="30" cy="30" rx="8.8" ry="13" fill="#3B2418"/><path d="M30 17.2c-3.2 4.2-3.2 8.1 0 12.8s3.2 8.6 0 12.8" stroke="#F5EFE6" stroke-width="1.8" fill="none" stroke-linecap="round"/></g>
+  <text x="72" y="40" font-family="Bodoni Moda, Didot, 'Bodoni 72', Georgia, serif" font-size="30" letter-spacing="2.4" fill="#3B2418">COFFEEZONE<tspan font-family="Helvetica, Arial, sans-serif" font-weight="600" font-size="21" letter-spacing="0">71</tspan></text>
+</svg>
