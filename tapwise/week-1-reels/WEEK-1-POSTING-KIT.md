@@ -1,22 +1,20 @@
 # TapWise: Week 1 Reels, posting kit
 
-Seven ready-to-post Reels (1080×1920, 30 fps, MP4), one per day, each with a matching cover image, caption, hashtags and a voiceover script timed to the scenes.
+Seven ready-to-post Reels (1080×1920, 30 fps, MP4), **with voiceover and background music built in**, one per day. Each comes with a matching cover image, caption and hashtags.
+
+**Audio:** voiceover by the "Bella" voice (warm, clear American English, made with vidIQ), with original royalty-free background music generated for TapWise: an upbeat track for Days 1, 4, 6 and 7 and a calm track for the tutorials on Days 2, 3 and 5. Music sits about 13 dB under the voice, and the final mix is normalised to about −15 LUFS, a common loudness target for social video.
 
 ## Before you post
-1. **Add sound inside Facebook.** The videos have a silent audio track. When uploading, tap **Add music** and pick a calm, upbeat track from Facebook's own library (licensed for Reels), at low volume. Or record the voiceover below, which is better for trust and watch time.
+1. **Upload the MP4 as-is.** The sound is already mixed in. Don't add Facebook music on top, or the voice will be harder to hear. If Facebook offers to "add music", skip it.
 2. **Upload the cover.** On the edit screen, choose **Cover › Upload** (wording may vary) and use the `-cover.png` file for that day.
 3. **Check every step on your own phone** before posting. The phone screens in the videos are *illustrations* of the menus. App menus change and differ by version, country and phone brand. If a menu name has changed, tell me and I'll update that Reel.
-4. **Post at your best time** (start with 12–2 pm or 7–9 pm local) and reply to every comment in the first hour.
-
-## Voiceover tips
-- Record in a quiet room with your phone 20 cm from your mouth, using a calm, friendly voice.
-- Read the lines below. Each block starts at the time shown, so the voice matches the on-screen text.
-- In CapCut or VN: import the Reel, add your voice track, lower the music to 10–15%, export at 1080p 30 fps.
+4. **Turn on auto-captions** when Facebook offers them. Many people watch with the sound off, and the on-screen text already covers the key points.
+5. **Post at your best time** (start with 12–2 pm or 7–9 pm local) and reply to every comment in the first hour.
 
 ---
 
 ## Day 1 · Welcome
-**File:** `day-1-welcome.mp4` · **Cover:** `day-1-welcome-cover.png` · **Length:** 26 s · **Pin this Reel to the top of the Page.**
+**File:** `day-1-welcome.mp4` · **Cover:** `day-1-welcome-cover.png` · **Length:** 39 s · **Pin this Reel to the top of the Page.**
 
 **Caption**
 ```
@@ -27,19 +25,17 @@ What tech problem annoys you most? Tell us below 👇 It could be our next video
 #TapWise #TechMadeSimple #TechTips #LearnTech
 ```
 
-**Voiceover script**
+**Voiceover (as spoken)**
 
-| Start | Scene | Say |
-|---|---|---|
-| 0:00 | hook | Tech confusing you? You're not alone. This page is for you. |
-| 0:03 | brand | This is TapWise. Tech made simple. One tap at a time. |
-| 0:08 | list | Every day, one simple tip: App tutorials (Hidden features & settings); Quick fixes (Phone, app & account problems); Online safety (Scams, passwords & privacy); AI tools (Explained for beginners). |
-| 0:14 | text | No jargon. Every tap shown. Clear steps for Android, iPhone, PC and web. |
-| 0:18 | text | What tech problem annoys you most? Tell us in the comments. It could be our next video. |
-| 0:23 | end | Found this useful? Follow TapWise for a new tip every day. |
+1. Does technology ever confuse you? You're not alone, and this page is for you.
+2. This is TapWise. Tech made simple, one tap at a time.
+3. Every day, you'll get one simple tip. App tutorials, quick fixes, online safety, and AI tools, explained for beginners.
+4. No jargon. We show every tap, for Android, iPhone, PC and web.
+5. So tell us: what tech problem annoys you most? Comment below. It could be our next video.
+6. Follow TapWise for a new tip every day.
 
 ## Day 2 · WhatsApp two-step verification
-**File:** `day-2-whatsapp-two-step.mp4` · **Cover:** `day-2-whatsapp-two-step-cover.png` · **Length:** 39 s
+**File:** `day-2-whatsapp-two-step.mp4` · **Cover:** `day-2-whatsapp-two-step-cover.png` · **Length:** 61 s
 
 **Caption**
 ```
@@ -55,22 +51,20 @@ Share this with family who use WhatsApp 💬
 #WhatsAppTips #OnlineSafety #CyberSecurity #TapWise
 ```
 
-**Voiceover script**
+**Voiceover (as spoken)**
 
-| Start | Scene | Say |
-|---|---|---|
-| 0:00 | hook | Protect your WhatsApp in 60 seconds Stop someone taking over your account with a stolen code. |
-| 0:03 | split | First, open Settings. On Android: Tap ⋮ (top right) › Settings. On iPhone: Tap Settings (bottom bar). |
-| 0:09 | step | Step 1: Tap Account. |
-| 0:13 | step | Step 2: Tap Two-step verification › Turn on. |
-| 0:18 | step | Step 3: Create a 6-digit PIN, then confirm it. |
-| 0:22 | step | Step 4: Add your email (recommended). |
-| 0:27 | callout | Your WhatsApp now has a second lock. Your PIN is needed to register your number on a new phone. |
-| 0:31 | callout | Never share this PIN or any SMS code. Not even with "friends" who message you asking for it. |
-| 0:35 | end | Found this useful? Follow TapWise for a new tip every day. |
+1. You can protect your WhatsApp in sixty seconds, and stop anyone taking over your account with a stolen code.
+2. First, open Settings. On Android, tap the three dots at the top right, then Settings. On iPhone, tap Settings in the bottom bar.
+3. Step one: tap Account.
+4. Step two: tap Two-step verification, then Turn on.
+5. Step three: create a six-digit PIN, then enter it again to confirm.
+6. Step four: add your email address. It's optional, but it helps if you ever forget your PIN.
+7. Done! Your WhatsApp now has a second lock. Your PIN is needed to register your number on a new phone.
+8. And remember: never share this PIN, or any code you get by text. Not even with friends who ask.
+9. Share this with family who use WhatsApp, and follow TapWise for more.
 
 ## Day 3 · Free up storage
-**File:** `day-3-free-up-storage.mp4` · **Cover:** `day-3-free-up-storage-cover.png` · **Length:** 32 s
+**File:** `day-3-free-up-storage.mp4` · **Cover:** `day-3-free-up-storage-cover.png` · **Length:** 61 s
 
 **Caption**
 ```
@@ -87,20 +81,18 @@ Save this for next time 🔖
 #PhoneTips #AndroidTips #iPhoneTips #TapWise
 ```
 
-**Voiceover script**
+**Voiceover (as spoken)**
 
-| Start | Scene | Say |
-|---|---|---|
-| 0:00 | hook | Storage full? Don't delete your photos Free up space the safe way. |
-| 0:03 | split | See what's using space. On Android: Settings › Storage or the Files by Google app › Clean. On iPhone: Settings › General › iPhone Storage then follow the Recommendations. |
-| 0:09 | callout | iPhone: Offload Unused Apps. Removes the app but keeps your data. Reinstall any time. |
-| 0:14 | step | Step 1: Settings › Storage and data › Manage storage. |
-| 0:18 | text | Delete big videos you don't need Sort by size. One long video can take more space than hundreds of photos. |
-| 0:22 | callout | Then empty Recently Deleted. Deleted photos still use space until you empty it. Back them up first: emptying it removes them for good. |
-| 0:28 | end | Found this useful? Follow TapWise for a new tip every day. |
+1. Phone storage full? Don't delete your photos yet. Here's how to free up space the safe way.
+2. First, see what's using space. On Android, go to Settings, then Storage, or use the Files by Google app. On iPhone, go to Settings, General, iPhone Storage, and check the recommendations.
+3. On iPhone, try Offload Unused Apps. It removes the app but keeps your data, so you can reinstall it any time.
+4. Next, WhatsApp. Go to Settings, Storage and data, then Manage storage.
+5. Delete big videos you don't need. Sort by size. One long video can take more space than hundreds of photos.
+6. Finally, empty Recently Deleted, because deleted photos still use space. But back them up first, because this removes them for good.
+7. Save this for later, and follow TapWise for more tips.
 
 ## Day 4 · Strong passwords
-**File:** `day-4-strong-passwords.mp4` · **Cover:** `day-4-strong-passwords-cover.png` · **Length:** 25 s
+**File:** `day-4-strong-passwords.mp4` · **Cover:** `day-4-strong-passwords-cover.png` · **Length:** 48 s
 
 **Caption**
 ```
@@ -117,18 +109,16 @@ Share with someone who uses one password everywhere 😅
 #PasswordSecurity #CyberSafety #DigitalSafety #TapWise
 ```
 
-**Voiceover script**
+**Voiceover (as spoken)**
 
-| Start | Scene | Say |
-|---|---|---|
-| 0:00 | hook | Is your password this easy to guess? These are among the most common in the world. |
-| 0:03 | list | Stop using these: 123456; password; Your name + birth year; The same one everywhere. |
-| 0:09 | list | 4 rules for strong passwords: Make it long (4 random words beat short & complex); Never reuse it (One leak shouldn't unlock everything); Let your phone remember (Google Password Manager · Apple Passwords); Turn on two-step login (A second lock for important accounts). |
-| 0:17 | text | Was your email in a data breach? Check at haveibeenpwned.com. If it was, change that password. |
-| 0:21 | end | Found this useful? Follow TapWise for a new tip every day. |
+1. Is your password this easy to guess? These are some of the most common passwords in the world.
+2. Stop using passwords like one, two, three, four, five, six. The word password. Your name and birth year. Or the same password everywhere.
+3. Instead, follow four rules. Make it long: four random words work well. Never reuse it. Let your phone remember it, with Google Password Manager or Apple Passwords. And turn on two-step login for important accounts.
+4. Want to know if your email was in a data breach? Check for free at have I been pwned dot com. If it was, change that password.
+5. Share this with someone who uses one password for everything.
 
 ## Day 5 · Facebook two-factor authentication
-**File:** `day-5-facebook-2fa.mp4` · **Cover:** `day-5-facebook-2fa-cover.png` · **Length:** 38 s
+**File:** `day-5-facebook-2fa.mp4` · **Cover:** `day-5-facebook-2fa-cover.png` · **Length:** 54 s
 
 **Caption**
 ```
@@ -143,22 +133,20 @@ Comment "DONE ✅" when it's on!
 #FacebookTips #AccountSecurity #StaySafeOnline #TapWise
 ```
 
-**Voiceover script**
+**Voiceover (as spoken)**
 
-| Start | Scene | Say |
-|---|---|---|
-| 0:00 | hook | Do this before your Facebook gets hacked Turn on two-factor authentication. |
-| 0:03 | text | Two-factor = a second lock Even if someone steals your password, they still can't log in. |
-| 0:07 | step | Step 1: Menu › Settings & privacy › Settings. |
-| 0:12 | step | Step 2: Tap Accounts Center › Password and security. |
-| 0:17 | step | Step 3: Tap Two-factor authentication, then your account. |
-| 0:21 | step | Step 4: Choose a method and follow the steps. |
-| 0:26 | callout | Authentication app = most secure. Save your recovery codes somewhere safe, in case you lose your phone. |
-| 0:30 | callout | Comment DONE when it's on. Menus can vary slightly by app version. |
-| 0:34 | end | Found this useful? Follow TapWise for a new tip every day. |
+1. Do this before your Facebook gets hacked. Turn on two-factor authentication.
+2. Two-factor is a second lock. Even if someone steals your password, they still can't log in.
+3. Step one: open the menu, then Settings and privacy, then Settings.
+4. Step two: tap Accounts Center, then Password and security.
+5. Step three: tap Two-factor authentication, then choose your account.
+6. Step four: choose a method, and follow the steps.
+7. An authentication app is the most secure option. And save your recovery codes somewhere safe, in case you lose your phone.
+8. Comment done when it's on. Menus can look slightly different, depending on your app version.
+9. Follow TapWise for a new tip every day.
 
 ## Day 6 · Community poll
-**File:** `day-6-poll.mp4` · **Cover:** `day-6-poll-cover.png` · **Length:** 19 s
+**File:** `day-6-poll.mp4` · **Cover:** `day-6-poll-cover.png` · **Length:** 28 s
 
 **Caption**
 ```
@@ -174,17 +162,15 @@ Comment your letter. The winner becomes next week's tutorial!
 #TapWise #TechTalk #PhoneProblems
 ```
 
-**Voiceover script**
+**Voiceover (as spoken)**
 
-| Start | Scene | Say |
-|---|---|---|
-| 0:00 | hook | Be honest... what annoys you most? Your vote picks next week's video. |
-| 0:03 | poll | Biggest phone frustration? A: Battery dies fast. B: Storage always full. C: Too many notifications. D: Phone feels slow. Comment A, B, C or D. |
-| 0:11 | text | The winner becomes a tutorial Tag a friend with the same problem. |
-| 0:15 | end | Found this useful? Follow TapWise for a new tip every day. |
+1. Be honest. What annoys you most about your phone? Your vote picks next week's video.
+2. Is it A, your battery dies fast? B, storage is always full? C, too many notifications? Or D, your phone feels slow? Comment your letter.
+3. The winner becomes next week's tutorial. Tag a friend with the same problem.
+4. Follow TapWise so you don't miss it.
 
 ## Day 7 · Week 1 recap
-**File:** `day-7-week-1-recap.mp4` · **Cover:** `day-7-week-1-recap-cover.png` · **Length:** 23 s
+**File:** `day-7-week-1-recap.mp4` · **Cover:** `day-7-week-1-recap-cover.png` · **Length:** 31 s
 
 **Caption**
 ```
@@ -200,15 +186,13 @@ Missed one? Every tip is on our page. Week 2 = hidden features you'll love 👀 
 #TapWise #TechTips #OnlineSafety #WeeklyRecap
 ```
 
-**Voiceover script**
+**Voiceover (as spoken)**
 
-| Start | Scene | Say |
-|---|---|---|
-| 0:00 | hook | Week 1 done. Did you do these? 4 things that make your phone safer today. |
-| 0:03 | list | Your safety checklist: WhatsApp two-step verification (Settings › Account); Facebook two-factor login (Accounts Center › Password and security); Unique, long passwords (Saved in a password manager); Free up storage (Without losing your photos). |
-| 0:11 | text | Missed one? It's on our page Every tip from this week is saved there. |
-| 0:15 | text | Hidden features you'll love Starts tomorrow. Follow so you don't miss it. |
-| 0:19 | end | Found this useful? Follow TapWise for a new tip every day. |
+1. Week one is done! Did you do these four things to make your phone safer?
+2. Turn on WhatsApp two-step verification. Turn on Facebook two-factor login. Use long, unique passwords. And free up storage, without losing your photos.
+3. Missed one? Every tip from this week is on our page.
+4. Next week: hidden features you'll love. It starts tomorrow.
+5. Follow TapWise so you don't miss it.
 
 ---
 ### Note on Day 7
