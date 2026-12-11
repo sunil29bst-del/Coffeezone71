@@ -1,0 +1,52 @@
+---
+name: coffee-longform-video
+description: Produce and publish a Coffee Zone long-form YouTube video (16:9, 4–8 min) from a finished script — AI voice-over (vidIQ, "Chris" voice), review of Sunil's uploaded clips/photos, free Pexels stock B-roll for missing shots, ffmpeg edit with on-screen text, animated graphics, music and end screen, a thumbnail built from his own footage, timed English subtitles (SRT), chapters, and a complete YouTube Studio upload guide (title, description, tags, settings, end screen, cards, schedule, pinned comment, social posts). Use this whenever the user wants a Coffee Zone/@barista.sunil video edited, a voice-over generated, uploaded footage turned into a video, a thumbnail made, or "everything needed to post on YouTube" — even if they just upload clips and say "edit this" or "make the video". Write the script first with coffee-longform-package; for vertical Shorts use coffee-shorts-video.
+---
+
+# Coffee Zone · long-form production
+
+Turns a script (from `coffee-longform-package`) plus Sunil's footage into a finished, honest, upload-ready video. The Day 1 video (*How to Dial In Espresso*) was made exactly this way — `references/day1-project.json` is the full worked example and `references/lessons.md` lists what went wrong the first time. Read lessons.md before starting.
+
+Tools: Bash (ffmpeg, ffprobe, Python + Pillow, Inter fonts at `/usr/share/fonts/opentype/inter/`), vidIQ MCP tools (voice-over, B-roll search, music), SendUserFile. Work in `production/dayN/` inside the Coffeezone71 repo — that folder is git-ignored (large media); commit only text deliverables to `youtube-strategy/`.
+
+## 1 · Voice-over
+- Check the vidIQ balance first (`vidiq_balance`) and say what the step will cost (≈ 28 credits per 1,000 characters; a 6-min script ≈ 70–170).
+- Ask which voice once if not known; Sunil chose **Chris — `iP95p4xoKVk53GoZ742B`** (natural, down-to-earth American male). If he later wants his own voice, offer a clone from 1–2 min of clean recording.
+- Call `vidiq_voiceover_generate` with **`scriptLines` — one entry per scene code**, in order. One file per line is what makes the edit line up shot-by-shot and lets you re-record a single line cheaply later.
+- Keep brackets out of the text (vidIQ reads `[ ]` as acting tags). Spell numbers as they should be spoken ("one to two", "18 grams").
+- Download every line to `voiceover/lines/NN_CODE.mp3` (e.g. `14_V12.mp3`) and the full file. `assets.vidiq.com` must be on the network allowlist.
+- Write a cue sheet (scene → start → length) so Sunil knows how long each clip must be (film ≥ 3 s longer).
+- Remind him: tick **Altered or synthetic content** on upload, because the AI voice says "I'm Sunil".
+
+## 2 · Footage review (before cutting anything)
+For each upload: `ffprobe` (size, fps, duration, audio) and a contact sheet (`fps=6/dur,scale…,tile=6x1`), then per-second grids for talking/tasting clips to find exact moments (sip, reaction, smile, walk-in). Then check, and ask in **one** AskUserQuestion round if anything is unclear:
+- **Does the footage match what the voice claims?** If the voice says "let me show you / I weigh it" but there's no such shot, either regenerate those lines in general wording or ask him to film them.
+- **Rights:** clips/photos that look downloaded (watermarks, other cafés' logos, Pinterest-style shots) — ask if they're his or free-licensed; leave out anything branded by another business.
+- **Accuracy of visual claims** (e.g. which cup is the sour shot) — ask rather than guess.
+- **Brand logos** visible (he films at a Starbucks): he chose to keep them; add the non-affiliation line to the description.
+
+## 3 · Stock B-roll for missing shots
+`vidiq_find_broll` (1 credit/search, landscape) with specific queries ("barista tamping espresso portafilter", "weighing coffee on digital scale espresso", "empty coffee shop morning", "bottomless portafilter espresso extraction slow motion"). Download the MP4s into `stock/` (needs `videos.pexels.com` on the allowlist — if refused, propose an environment change rather than looking for other hosts). Keep `stock/list.txt` as `id|mp4|photographer|page` for credits. Make contact sheets and pick shots that match each line.
+
+## 4 · Music
+`vidiq_generate_music` (25 credits, instrumental, 180 s, e.g. "warm lo-fi acoustic café, nylon guitar, Rhodes, brushed drums, 85 BPM, unobtrusive under speech"). Save as `music.mp3`; the editor loops it, ducks it under the voice and fades it out.
+
+## 5 · Edit
+Write `project.json` (schema at the top of `scripts/edit_video.py`; copy the structure of `references/day1-project.json`):
+- one **segment per voice line**; clip lengths are relative and get scaled to fill the line + pause;
+- change picture every ~3–6 s; Sunil's real footage for anything presented as his, stock for generic technique;
+- overlays: `lower_third` for step titles, `badge` for verdicts (SOUR / BALANCED), `panel` (rows revealed one by one by repeating it with `revealed` 0…n) and `slider` for explainers over a blurred background (`"blur": true`), `x` for mistakes;
+- label illustrative numbers on screen ("EXAMPLE DIAL-IN") when the shot isn't his;
+- `section_ends` = lines after which a section changes (longer pause); `end_screen` 20 s; `chapters` = segment index → name; `captions` = spoken text per line (makes the SRT).
+
+Run `python3 scripts/edit_video.py project.json --plan` (timeline only), then render 2–3 representative segments with `--only 0,8,21` and look at stills before the full render (≈ 6–8 min for 5–6 min of video, run in the background). Re-render a fixed segment with `--only N` — it re-assembles without redoing the rest.
+
+**Verify before sending:** ffprobe (1920×1080, 30 fps, h264 + aac), loudness ≈ −14 LUFS (`ebur128`), a 40-frame overview sheet (`fps=1/8.5,scale=384:216,tile=8x5`) checked for wrong shots, covered faces, text overlaps; end-screen audio present.
+
+## 6 · Thumbnail
+Pull stills with `ffmpeg -ss T -i clip -frames:v 1` (contrast shot + Sunil's reaction face), then `scripts/make_thumbnail.py thumb.json`. Look at the 1280×720 **and** the 320 px preview: both subjects fully visible, Sunil not covering the key object, 2–5 word headline readable small. Upload the 1280×720 JPG (<2 MB).
+
+## 7 · Upload package
+Write `youtube-strategy/NN-dayX-youtube-upload-package.md` following `references/upload-template.md`: files table, title (+ Test & Compare options), description with the **chapters from the render** (`out/chapters.txt`), watch-next links taken from `data/videos.json` (never invent video IDs), stock + music credits, notes (starting points, not sponsored, AI voice), tags ≤ 500 characters (count them), every Studio setting, SRT upload, end screen mapped to the drawn boxes, cards, schedule (Mon/Thu 16:00 GMT+3), pinned comment, community post, Instagram/Facebook, website admin step, 48 h/7-day checks.
+
+Send the video, thumbnail, SRT and upload guide with SendUserFile; commit text files and push. Report credits spent and anything he must check (placeholder links, rights, the AI-content label).

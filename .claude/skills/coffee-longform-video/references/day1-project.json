@@ -1,0 +1,1294 @@
+{
+ "name": "CoffeeZone_Day1_Dial_In_Espresso",
+ "out_dir": "out_skilltest",
+ "work_dir": "work_skilltest",
+ "voice_dir": "voiceover/lines",
+ "section_ends": [
+  3,
+  7,
+  10,
+  12,
+  22,
+  23
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "sources": {
+  "A": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/5fbd647f-218871.mp4",
+  "B": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/13ebf3d2-214712.mp4",
+  "C": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2d109799-218866.mp4",
+  "D": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2ec0802d-218884.mp4",
+  "E": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/5702fe83-215385.mp4",
+  "F": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/857dc28b-211925.mp4",
+  "G": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/87a0185b-218865.mp4",
+  "Hh": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/9733a417-218864.mp4",
+  "I": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/bb24079b-218880.mp4",
+  "J": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/bb2d8339-218876.mp4",
+  "L": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dce9a264-218886.mp4",
+  "M": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/fbcb9a28-218868.mp4",
+  "P1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/b5514165-image.jpg",
+  "P2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2d5fbae5-image.jpg",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/161b018e-image.jpg",
+  "P4": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/6ee46aa9-image.jpg",
+  "P6": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/5433e644-image.jpg",
+  "P7": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/4434b62f-image.jpg",
+  "s01": "stock/s01.mp4",
+  "s02": "stock/s02.mp4",
+  "s03": "stock/s03.mp4",
+  "s04": "stock/s04.mp4",
+  "s05": "stock/s05.mp4",
+  "s06": "stock/s06.mp4",
+  "s07": "stock/s07.mp4",
+  "s08": "stock/s08.mp4",
+  "s09": "stock/s09.mp4",
+  "s10": "stock/s10.mp4",
+  "s11": "stock/s11.mp4",
+  "s12": "stock/s12.mp4",
+  "s13": "stock/s13.mp4",
+  "s14": "stock/s14.mp4",
+  "s15": "stock/s15.mp4",
+  "s16": "stock/s16.mp4"
+ },
+ "overlays": {
+  "t_hook": {
+   "type": "lower_third",
+   "title": "SAME BEANS. SAME MACHINE.",
+   "sub": "Two very different shots",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "b_sour": {
+   "type": "badge",
+   "text": "SOUR",
+   "color": "red"
+  },
+  "b_good": {
+   "type": "badge",
+   "text": "CARAMEL & CHOCOLATE",
+   "color": "green"
+  },
+  "t_adjust": {
+   "type": "lower_third",
+   "title": "ONE SMALL ADJUSTMENT",
+   "sub": "made by baristas every morning",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_dialin": {
+   "type": "lower_third",
+   "title": "DIALLING IN",
+   "sub": "pull · taste · adjust · repeat",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Professional Barista · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BARISTA ACADEMY · EP. 1",
+   "sub": "How to dial in espresso",
+   "color": "amber",
+   "pos": "top"
+  },
+  "t_mistake": {
+   "type": "lower_third",
+   "title": "STAY TO THE END",
+   "sub": "the #1 beginner mistake",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "g1a": {
+   "type": "panel",
+   "title": "THINK OF TEA",
+   "rows": [
+    [
+     "TOO SHORT",
+     "weak and sharp",
+     "red"
+    ],
+    [
+     "TOO LONG",
+     "bitter and harsh",
+     "brown"
+    ]
+   ]
+  },
+  "g1b": {
+   "type": "slider",
+   "title": "EXTRACTION",
+   "sub": "How much flavour the water pulls out of the coffee"
+  },
+  "t_under": {
+   "type": "lower_third",
+   "title": "TOO LITTLE = SOUR",
+   "sub": "thin · sharp · under-extracted",
+   "color": "red",
+   "pos": "bl"
+  },
+  "t_over": {
+   "type": "lower_third",
+   "title": "TOO MUCH = BITTER",
+   "sub": "dry · harsh · over-extracted",
+   "color": "brown",
+   "pos": "bl"
+  },
+  "t_moves": {
+   "type": "lower_third",
+   "title": "THE SWEET SPOT MOVES",
+   "sub": "new beans · bean age · weather",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_secret": {
+   "type": "lower_third",
+   "title": "FIX DOSE + YIELD",
+   "sub": "then change only the grind",
+   "color": "green",
+   "pos": "bl"
+  },
+  "t_s1": {
+   "type": "lower_third",
+   "title": "STEP 1 · DOSE",
+   "sub": "about 18 g in a double basket · weigh it",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_s2": {
+   "type": "lower_third",
+   "title": "STEP 2 · RATIO 1:2",
+   "sub": "18 g in  →  about 36 g out",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_weigh": {
+   "type": "lower_third",
+   "title": "WEIGH IT",
+   "sub": "crema makes volume lie",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_s3": {
+   "type": "lower_third",
+   "title": "STEP 3 · PUCK PREP",
+   "sub": "dry · level · tamp level · flush · lock in",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_s4": {
+   "type": "lower_third",
+   "title": "STEP 4 · TIME IT",
+   "sub": "start guide: about 25–32 seconds",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "g_taste": {
+   "type": "panel",
+   "title": "TASTE IS THE JUDGE",
+   "rows": [
+    [
+     "SOUR, SHARP",
+     "under-extracted",
+     "red"
+    ],
+    [
+     "BITTER, DRY",
+     "over-extracted",
+     "brown"
+    ],
+    [
+     "SWEET, BALANCED",
+     "you found it",
+     "green"
+    ]
+   ]
+  },
+  "t_s5a": {
+   "type": "lower_third",
+   "title": "FAST + SOUR  →  GRIND FINER",
+   "sub": "Step 5 · adjust one thing",
+   "color": "red",
+   "pos": "bl"
+  },
+  "t_s5b": {
+   "type": "lower_third",
+   "title": "SLOW + BITTER  →  GRIND COARSER",
+   "sub": "Step 5 · adjust one thing",
+   "color": "brown",
+   "pos": "bl"
+  },
+  "t_purge": {
+   "type": "lower_third",
+   "title": "SMALL STEPS · PURGE",
+   "sub": "after every grind change",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "d1": {
+   "type": "badge",
+   "text": "SHOT 1 · 18 s · SOUR",
+   "color": "red"
+  },
+  "d2": {
+   "type": "badge",
+   "text": "SHOT 2 · 24 s · STILL SHARP",
+   "color": "amber"
+  },
+  "d3": {
+   "type": "badge",
+   "text": "SHOT 3 · 29 s · BALANCED",
+   "color": "green"
+  },
+  "t_example": {
+   "type": "lower_third",
+   "title": "EXAMPLE DIAL-IN",
+   "sub": "same beans, one grind step at a time",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "b_dialled": {
+   "type": "badge",
+   "text": "DIALLED IN",
+   "color": "green"
+  },
+  "t_mist": {
+   "type": "lower_third",
+   "title": "THE #1 MISTAKE",
+   "sub": "changing everything at once",
+   "color": "red",
+   "pos": "bl"
+  },
+  "x": {
+   "type": "x"
+  },
+  "t_one": {
+   "type": "lower_third",
+   "title": "ONE CHANGE → TASTE → DECIDE",
+   "sub": "that's real barista skill",
+   "color": "green",
+   "pos": "bl"
+  },
+  "t_chal": {
+   "type": "lower_third",
+   "title": "YOUR CHALLENGE",
+   "sub": "comment: dose · yield · time + how it tasted",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_next": {
+   "type": "lower_third",
+   "title": "NEXT: EVERY ESPRESSO DRINK EXPLAINED",
+   "sub": "latte · cappuccino · flat white · cortado · Thursday",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE TO COFFEE ZONE",
+   "sub": "Barista Academy · new episodes every week",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "g2_0": {
+   "type": "panel",
+   "title": "YOU CONTROL 4 THINGS",
+   "rows": [
+    [
+     "1  DOSE",
+     "ground coffee in (grams)",
+     "amber"
+    ],
+    [
+     "2  YIELD",
+     "espresso out (grams)",
+     "amber"
+    ],
+    [
+     "3  TIME",
+     "how long the shot runs",
+     "amber"
+    ],
+    [
+     "4  GRIND",
+     "your steering wheel",
+     "green"
+    ]
+   ],
+   "revealed": 0
+  },
+  "g2_1": {
+   "type": "panel",
+   "title": "YOU CONTROL 4 THINGS",
+   "rows": [
+    [
+     "1  DOSE",
+     "ground coffee in (grams)",
+     "amber"
+    ],
+    [
+     "2  YIELD",
+     "espresso out (grams)",
+     "amber"
+    ],
+    [
+     "3  TIME",
+     "how long the shot runs",
+     "amber"
+    ],
+    [
+     "4  GRIND",
+     "your steering wheel",
+     "green"
+    ]
+   ],
+   "revealed": 1
+  },
+  "g2_2": {
+   "type": "panel",
+   "title": "YOU CONTROL 4 THINGS",
+   "rows": [
+    [
+     "1  DOSE",
+     "ground coffee in (grams)",
+     "amber"
+    ],
+    [
+     "2  YIELD",
+     "espresso out (grams)",
+     "amber"
+    ],
+    [
+     "3  TIME",
+     "how long the shot runs",
+     "amber"
+    ],
+    [
+     "4  GRIND",
+     "your steering wheel",
+     "green"
+    ]
+   ],
+   "revealed": 2
+  },
+  "g2_3": {
+   "type": "panel",
+   "title": "YOU CONTROL 4 THINGS",
+   "rows": [
+    [
+     "1  DOSE",
+     "ground coffee in (grams)",
+     "amber"
+    ],
+    [
+     "2  YIELD",
+     "espresso out (grams)",
+     "amber"
+    ],
+    [
+     "3  TIME",
+     "how long the shot runs",
+     "amber"
+    ],
+    [
+     "4  GRIND",
+     "your steering wheel",
+     "green"
+    ]
+   ],
+   "revealed": 3
+  },
+  "g2_4": {
+   "type": "panel",
+   "title": "YOU CONTROL 4 THINGS",
+   "rows": [
+    [
+     "1  DOSE",
+     "ground coffee in (grams)",
+     "amber"
+    ],
+    [
+     "2  YIELD",
+     "espresso out (grams)",
+     "amber"
+    ],
+    [
+     "3  TIME",
+     "how long the shot runs",
+     "amber"
+    ],
+    [
+     "4  GRIND",
+     "your steering wheel",
+     "green"
+    ]
+   ],
+   "revealed": 4
+  },
+  "g3_0": {
+   "type": "panel",
+   "title": "PRO TIP · FINE-TUNE THE RATIO",
+   "rows": [
+    [
+     "1 : 1.8",
+     "heavier, more intense · great in milk drinks",
+     "brown"
+    ],
+    [
+     "1 : 2",
+     "balanced starting point",
+     "green"
+    ],
+    [
+     "1 : 2.5",
+     "lighter, clearer · suits lighter roasts",
+     "amber"
+    ]
+   ],
+   "revealed": 0
+  },
+  "g3_1": {
+   "type": "panel",
+   "title": "PRO TIP · FINE-TUNE THE RATIO",
+   "rows": [
+    [
+     "1 : 1.8",
+     "heavier, more intense · great in milk drinks",
+     "brown"
+    ],
+    [
+     "1 : 2",
+     "balanced starting point",
+     "green"
+    ],
+    [
+     "1 : 2.5",
+     "lighter, clearer · suits lighter roasts",
+     "amber"
+    ]
+   ],
+   "revealed": 1
+  },
+  "g3_2": {
+   "type": "panel",
+   "title": "PRO TIP · FINE-TUNE THE RATIO",
+   "rows": [
+    [
+     "1 : 1.8",
+     "heavier, more intense · great in milk drinks",
+     "brown"
+    ],
+    [
+     "1 : 2",
+     "balanced starting point",
+     "green"
+    ],
+    [
+     "1 : 2.5",
+     "lighter, clearer · suits lighter roasts",
+     "amber"
+    ]
+   ],
+   "revealed": 2
+  },
+  "g3_3": {
+   "type": "panel",
+   "title": "PRO TIP · FINE-TUNE THE RATIO",
+   "rows": [
+    [
+     "1 : 1.8",
+     "heavier, more intense · great in milk drinks",
+     "brown"
+    ],
+    [
+     "1 : 2",
+     "balanced starting point",
+     "green"
+    ],
+    [
+     "1 : 2.5",
+     "lighter, clearer · suits lighter roasts",
+     "amber"
+    ]
+   ],
+   "revealed": 3
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "A",
+     0,
+     3.2
+    ],
+    [
+     "P2",
+     0,
+     2.8
+    ]
+   ],
+   "overlays": [
+    [
+     "t_hook",
+     0.4,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "E",
+     2.0,
+     2.0
+    ]
+   ],
+   "overlays": [
+    [
+     "b_sour",
+     0.1,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "J",
+     9.3,
+     3.2
+    ]
+   ],
+   "overlays": [
+    [
+     "b_good",
+     0.2,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "s06",
+     0,
+     4.5
+    ],
+    [
+     "s05",
+     0.5,
+     4.6
+    ]
+   ],
+   "overlays": [
+    [
+     "t_adjust",
+     1.5,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "s11",
+     2,
+     5.5
+    ],
+    [
+     "G",
+     0,
+     4.8
+    ],
+    [
+     "D",
+     3,
+     2.5
+    ]
+   ],
+   "overlays": [],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "M",
+     10,
+     7.2
+    ]
+   ],
+   "overlays": [
+    [
+     "t_dialin",
+     2.0,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "J",
+     0,
+     6.5
+    ],
+    [
+     "M",
+     11.5,
+     5.0
+    ],
+    [
+     "I",
+     1,
+     3.5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.5,
+     6.5
+    ],
+    [
+     "t_ep",
+     7.0,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "s02",
+     1,
+     2.4
+    ],
+    [
+     "C",
+     3,
+     2.6
+    ],
+    [
+     "J",
+     3,
+     2.4
+    ]
+   ],
+   "overlays": [
+    [
+     "t_mistake",
+     1.0,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "L",
+     0,
+     13.0
+    ]
+   ],
+   "overlays": [
+    [
+     "g1a",
+     0.2,
+     6.6
+    ],
+    [
+     "g1b",
+     6.6,
+     null
+    ]
+   ],
+   "blur": true
+  },
+  {
+   "clips": [
+    [
+     "B",
+     3,
+     6.5
+    ],
+    [
+     "F",
+     0,
+     6.0
+    ]
+   ],
+   "overlays": [
+    [
+     "t_under",
+     0.3,
+     5.4
+    ],
+    [
+     "t_over",
+     5.6,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "I",
+     0,
+     5.0
+    ],
+    [
+     "D",
+     2,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_moves",
+     2.5,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "L",
+     0,
+     13.0
+    ]
+   ],
+   "overlays": [
+    [
+     "g2_0",
+     0.0,
+     1.7
+    ],
+    [
+     "g2_1",
+     1.7,
+     5.3
+    ],
+    [
+     "g2_2",
+     5.3,
+     8.9
+    ],
+    [
+     "g2_3",
+     8.9,
+     12.0
+    ],
+    [
+     "g2_4",
+     12.0,
+     null
+    ]
+   ],
+   "blur": true
+  },
+  {
+   "clips": [
+    [
+     "M",
+     6,
+     4.0
+    ],
+    [
+     "M",
+     12,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_secret",
+     1.0,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "s07",
+     0,
+     4.5
+    ],
+    [
+     "s08",
+     3,
+     5.5
+    ],
+    [
+     "P3",
+     0,
+     3.5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_s1",
+     0.8,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "s09",
+     0,
+     13.5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_s2",
+     0.8,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "Hh",
+     0,
+     4.8
+    ],
+    [
+     "C",
+     6,
+     2.0
+    ]
+   ],
+   "overlays": [
+    [
+     "t_weigh",
+     0.6,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "s16",
+     0,
+     5.0
+    ],
+    [
+     "s01",
+     1,
+     6.0
+    ],
+    [
+     "s04",
+     0,
+     4.0
+    ],
+    [
+     "s03",
+     0,
+     3.5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_s3",
+     0.8,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "C",
+     0,
+     6.0
+    ],
+    [
+     "s13",
+     0,
+     5.8
+    ]
+   ],
+   "overlays": [
+    [
+     "t_s4",
+     0.8,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "J",
+     1.5,
+     7.5
+    ],
+    [
+     "M",
+     6,
+     4.0
+    ],
+    [
+     "P4",
+     0,
+     2.6
+    ]
+   ],
+   "overlays": [
+    [
+     "g_taste",
+     4.2,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "s05",
+     3,
+     6.0
+    ],
+    [
+     "s15",
+     0,
+     7.0
+    ]
+   ],
+   "overlays": [
+    [
+     "t_s5a",
+     0.5,
+     6.6
+    ],
+    [
+     "t_s5b",
+     6.8,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "s07",
+     5,
+     7.6
+    ]
+   ],
+   "overlays": [
+    [
+     "t_purge",
+     0.5,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "s13",
+     6,
+     14.4
+    ]
+   ],
+   "overlays": [
+    [
+     "t_example",
+     0.2,
+     2.6
+    ],
+    [
+     "d1",
+     2.6,
+     6.6
+    ],
+    [
+     "d2",
+     6.6,
+     10.4
+    ],
+    [
+     "d3",
+     10.4,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "J",
+     9.3,
+     3.6
+    ],
+    [
+     "A",
+     3.5,
+     1.6
+    ]
+   ],
+   "overlays": [
+    [
+     "b_dialled",
+     0.3,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "B",
+     10,
+     18.0
+    ]
+   ],
+   "overlays": [
+    [
+     "g3_0",
+     0.0,
+     3.6
+    ],
+    [
+     "g3_1",
+     3.6,
+     8.6
+    ],
+    [
+     "g3_2",
+     8.6,
+     13.2
+    ],
+    [
+     "g3_3",
+     13.2,
+     null
+    ]
+   ],
+   "blur": true
+  },
+  {
+   "clips": [
+    [
+     "s08",
+     0,
+     2.8
+    ],
+    [
+     "s02",
+     2,
+     2.8
+    ],
+    [
+     "s05",
+     1,
+     2.8
+    ],
+    [
+     "s04",
+     0,
+     2.8
+    ],
+    [
+     "s15",
+     1,
+     2.8
+    ]
+   ],
+   "overlays": [
+    [
+     "t_mist",
+     0.3,
+     null
+    ],
+    [
+     "x",
+     3.0,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "M",
+     12,
+     4.6
+    ],
+    [
+     "J",
+     10,
+     3.4
+    ]
+   ],
+   "overlays": [
+    [
+     "t_one",
+     0.6,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "M",
+     0,
+     4.2
+    ],
+    [
+     "P4",
+     0,
+     4.0
+    ],
+    [
+     "E",
+     5,
+     4.4
+    ]
+   ],
+   "overlays": [
+    [
+     "t_chal",
+     1.0,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "P7",
+     0,
+     7.0
+    ],
+    [
+     "P1",
+     0,
+     5.8
+    ]
+   ],
+   "overlays": [
+    [
+     "t_next",
+     0.8,
+     null
+    ]
+   ],
+   "blur": false
+  },
+  {
+   "clips": [
+    [
+     "M",
+     13,
+     5.9
+    ],
+    [
+     "J",
+     12.6,
+     1.6
+    ]
+   ],
+   "overlays": [
+    [
+     "t_sub",
+     1.0,
+     null
+    ]
+   ],
+   "blur": false
+  }
+ ],
+ "end_screen": {
+  "source": "P6",
+  "seconds": 20,
+  "sub": "Coffee Zone · Barista Academy"
+ },
+ "chapters": {
+  "0": "Sour vs perfect espresso",
+  "4": "What baristas do every morning",
+  "8": "What dialling in means",
+  "11": "The 4 espresso variables",
+  "13": "Step 1: Dose",
+  "14": "Step 2: The 1:2 ratio",
+  "16": "Step 3: Puck prep",
+  "17": "Step 4: Time & taste",
+  "19": "Step 5: Adjust the grind",
+  "21": "Example dial-in",
+  "23": "Pro tip: fine-tune the ratio",
+  "24": "The #1 beginner mistake",
+  "26": "Your challenge",
+  "27": "Next episode"
+ },
+ "captions": [
+  "These two espressos were made with the same beans... the same machine... by the same barista.",
+  "This one tastes sour.",
+  "This one tastes like caramel and dark chocolate.",
+  "The difference? One small adjustment that baristas make every single morning. And by the end of this video, you'll know exactly how to do it.",
+  "Every morning, before the doors open, baristas around the world do the same quiet ritual. We pull a shot. We taste it. We adjust. And we pull another one.",
+  "It's called dialling in, and it's the difference between a café that's okay, and a café people come back to.",
+  "I'm Sunil, a professional barista, and this is Coffee Zone. Welcome to Episode 1 of Barista Academy. Today, I'll teach you the exact method I use, step by step, so you can do it at work, or at home.",
+  "And stay to the end, because I'll show you the one mistake that ruins most beginners' espresso. I see it all the time.",
+  "Think about making tea. Take the tea bag out too early, and it's weak and sharp. Leave it in too long, and it turns bitter. Espresso works the same way. We call it extraction: how much flavour the water pulls out of the coffee.",
+  "Too little extraction, and the shot tastes sour, thin and sharp. Too much, and it tastes bitter, dry and harsh. Dialling in simply means finding the sweet spot in the middle.",
+  "And that sweet spot keeps moving. A new bag of coffee, the age of the beans, even the weather can change it. That's why we check it every day.",
+  "You control four things. One: dose. How much ground coffee goes in. Two: yield. How much espresso comes out. Three: time. How long the shot runs. And four: grind size.",
+  "Here's the secret most beginners miss: fix the first two, and only change the grind. The grind is your steering wheel.",
+  "Step one: your dose. Most double baskets are made for about 18 grams. Use what your basket is made for, and weigh it every time. Honestly, a coffee scale is the cheapest upgrade you can make.",
+  "Step two: the ratio. A great starting point is one to two. For every gram of coffee in, two grams of espresso out. So 18 grams in, about 36 grams out.",
+  "Always weigh it. Don't trust the lines on the glass, because crema makes the volume lie.",
+  "Step three: prepare the puck. Dry basket. Break up any clumps, level the coffee, then tamp firmly, and level. If the tamp is tilted, the water takes the easy path down one side, and your shot loses flavour. Flush the group head, lock in, and start straight away.",
+  "Step four: time it. Start the timer when you press the button, and stop the shot when the scale hits your target. A good starting window is around 25 to 32 seconds.",
+  "But remember this: the timer is a guide. Your tongue is the judge. Sour and sharp? Under-extracted. Bitter and dry? Over-extracted. Sweet, round and balanced? You've found it.",
+  "Step five: adjust. Shot ran fast and tastes sour? Grind finer. Smaller particles slow the water down and pull out more flavour. Ran slow and tastes bitter? Grind coarser.",
+  "Small steps, only the grind, and purge a little coffee after every change, so you're really testing the new setting.",
+  "Here's what a typical dial-in looks like. First shot: 18 seconds... sour. One step finer: 24 seconds. Better, but still a little sharp. One more step: 29 seconds...",
+  "...that's it. Sweet, syrupy, balanced. That's dialled in.",
+  "Pro tip: once your grind is close, you can fine-tune with the ratio. A shorter ratio, like one to one point eight, gives a heavier, more intense shot, beautiful in milk drinks. A longer ratio, like one to two and a half, gives a lighter, clearer cup that often suits lighter roasts.",
+  "So, the mistake I promised you. Changing everything at once. New dose, new grind, harder tamp, all in one go. If the next shot tastes different... you have no idea why.",
+  "One change. Taste. Decide. That one habit is what turns guessing into real barista skill.",
+  "So here's your challenge. Tomorrow, pull one shot, and write down three numbers: dose, yield, and time. Drop them in the comments with how it tasted, and I'll personally tell you what I'd change.",
+  "Now that you can pull a great shot, it's time to use it. On Thursday, I'll show you every drink built on espresso: latte, cappuccino, flat white, cortado, and more. You'll never mix them up again.",
+  "If this helped you, subscribe to Coffee Zone, because this is only Episode 1 of Barista Academy. I'm Sunil... see you behind the bar."
+ ]
+}
