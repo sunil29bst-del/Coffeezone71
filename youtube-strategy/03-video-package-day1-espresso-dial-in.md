@@ -163,6 +163,53 @@ A top-down shot of a portafilter on a scale reading **18.0 g**, with a cup on a 
 
 **[TEXT]** Subscribe · Next: Every Espresso Drink Explained → Thursday
 
+### Voice-over only (read this when recording; ≈ 1,000 words)
+
+```
+This shot took 18 seconds, and it tastes sour. This one took 29 seconds, and it tastes like caramel and chocolate. Same beans. Same machine. The only difference is what I'm going to teach you in the next seven minutes.
+
+I'm Sunil, a professional barista, and this is Coffee Zone. Every morning, before the first customer walks in, baristas do something called "dialling in." It's how we make sure every espresso tastes right all day. Today I'll show you the exact method, step by step, so you can do it at work or at home. And at the end, I'll share the one mistake that ruins most beginners' shots.
+
+Espresso is about extraction: how much flavour the water pulls out of the coffee. Too little, and the shot tastes sour and thin. That's under-extraction. Too much, and it tastes bitter and dry. That's over-extraction. Dialling in simply means adjusting your recipe until you land in the sweet spot in the middle.
+
+And every new bag of coffee, every change in the weather, even the age of the beans can move that balance. That's why we check it every day.
+
+There are four things you control. One: dose, the grams of ground coffee in the basket. Two: yield, the grams of liquid espresso in the cup. Three: time, how long the shot runs. And four: grind size, which is the steering wheel that controls the time.
+
+Here's the professional secret: lock in the first two, and only move the grind.
+
+Step one: your dose. Most double baskets are designed for around 18 grams, and many are marked with their size on the side. Use what your basket is designed for, and weigh it every time. A scale is the cheapest upgrade in coffee.
+
+Step two: your ratio. A great starting point is one to two: for every gram of coffee in, two grams of espresso out. So 18 grams in, 36 grams out. Weigh the espresso, don't measure it by volume. Crema makes volume lie.
+
+Step three: puck prep. Before we judge the grind, make sure the puck is consistent. Dry basket. Break up any clumps and level the coffee. Tamp firmly and, most importantly, level. A tilted tamp makes water rush down one side. Flush the group head, lock in, and start the shot straight away.
+
+Step four: time and taste. Start your timer when you press the button, and stop the shot at your target weight. A common starting window is around 25 to 32 seconds. But remember: time is a guide. Taste is the judge. Sour, sharp or thin means under-extracted. Bitter, dry or harsh means over-extracted. Sweet and balanced? You're there.
+
+Step five: adjust one thing. If the shot ran fast and tastes sour, grind finer. Smaller particles slow the water down and extract more. If it ran slow and tastes bitter, grind coarser. Make small adjustments, change only the grind, and purge a little coffee from the grinder after each change so you're testing the new setting.
+
+Watch this. My first shot: 18 seconds, sour. One step finer: 24 seconds, better, but still a bit sharp. One more step: 29 seconds, sweet, syrupy, balanced. That's dialled in.
+
+Here's a pro tip. Once the grind is close, professionals fine-tune with the ratio. A shorter ratio, like one to one-point-eight, gives a heavier, more intense shot, great in milk drinks. A longer ratio, like one to two-and-a-half, gives a lighter, clearer cup that can suit lighter roasts. Change it in small steps and taste.
+
+So what's the mistake I promised? Changing everything at once. New dose, new grind, harder tamp, all in one go. If the next shot tastes different, you have no idea why. Change one thing, taste, then decide. That single habit is what separates guessing from dialling in.
+
+What's your recipe right now? Tell me your dose, your yield and your time in the comments, and I'll tell you what I'd change.
+
+Quick recap: weigh your dose, set a one-to-two ratio, prep a level puck, time the shot, taste, and adjust the grind one step at a time.
+
+Now you know how to pull a balanced shot. But a great espresso is only the beginning. On Thursday, I'll show you every drink built on it: latte, cappuccino, flat white, cortado and more, so you'll never mix them up again. If this helped, subscribe to Coffee Zone and turn on notifications, because this is Episode 1 of Barista Academy. See you behind the bar.
+```
+
+### Filming-day checklist
+- [ ] Fresh beans, rested at least a few days after roasting (check the roast date on the bag)
+- [ ] Two scales (dose + cup) and a visible timer
+- [ ] Clean machine, dry baskets, polished cups
+- [ ] Deliberately pull a fast, sour shot first (the hook needs it), then dial in on camera for real
+- [ ] Note your real times and weights. If they differ from the script (18 s / 24 s / 29 s), update the voice-over and on-screen text to match what you actually pulled
+- [ ] Record the voice-over in a quiet room; lavalier or phone close to your mouth
+- [ ] Film the B-roll list below in landscape **and** grab vertical clips for the 3 Shorts
+
 ### B-roll shot list (film in one session)
 1. Two shots side by side, fast vs slow (hook)
 2. Grinder dosing into a portafilter on a scale
