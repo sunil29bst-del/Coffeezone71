@@ -46,6 +46,13 @@ Run `python3 scripts/edit_video.py project.json --plan` (timeline only), then re
 ## 6 · Thumbnail
 Pull stills with `ffmpeg -ss T -i clip -frames:v 1` (contrast shot + Sunil's reaction face), then `scripts/make_thumbnail.py thumb.json`. Look at the 1280×720 **and** the 320 px preview: both subjects fully visible, Sunil not covering the key object, 2–5 word headline readable small. Upload the 1280×720 JPG (<2 MB).
 
+**Offer 3–4 options, each showing the video's goal visually** (Sunil prefers this over a single design). `scripts/thumbnail_options.py <assets> <out>` is the Day 1 set — copy and adapt it:
+- A · transformation: bad result → good result, Sunil's grimace on one side and his thumbs-up on the other;
+- B · the goal numbers as three photo tiles with arrows (e.g. 18 g IN → 36 g OUT → 25–32 SEC) plus a big cut-out of Sunil;
+- C · the problem and its fix: a big question ("SOUR SHOT?") over a dramatic close-up, with a green fix pill and a small tile showing the fix;
+- D · checklist: the video's steps with green ticks next to the end result.
+Cut Sunil out with `rembg` (`pip install rembg onnxruntime`; its model downloads once from github.com) and give the cut-out a white sticker outline. Find a reaction for each mood in his clips (grid frames at 2–5 fps). Make sure each tile's photo matches its label (grinder → dose, scale → yield, extraction → time). Check `options_320px.jpg`, then send the options plus the small preview and let him choose (or use YouTube Test & Compare with 3).
+
 ## 7 · Upload package
 Write `youtube-strategy/NN-dayX-youtube-upload-package.md` following `references/upload-template.md`: files table, title (+ Test & Compare options), description with the **chapters from the render** (`out/chapters.txt`), watch-next links taken from `data/videos.json` (never invent video IDs), stock + music credits, notes (starting points, not sponsored, AI voice), tags ≤ 500 characters (count them), every Studio setting, SRT upload, end screen mapped to the drawn boxes, cards, schedule (Mon/Thu 16:00 GMT+3), pinned comment, community post, Instagram/Facebook, website admin step, 48 h/7-day checks.
 
