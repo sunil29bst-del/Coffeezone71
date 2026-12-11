@@ -146,6 +146,27 @@ d = ImageDraw.Draw(img); mark(d, (560, 250), 44, True)
 pill(d, (505, 610, 915, 670), CREAM, "5 STEPS · NO GUESSING", font(28, "Black"))
 save(img, "D_five_steps")
 
+# ---------- E · chosen brief: DIAL IN ESPRESSO · bad shot vs good shot · reactions · all steps ----------
+img = bg_dark.copy(); d = ImageDraw.Draw(img)
+f = font(104); a = "DIAL IN "; b = "ESPRESSO"
+aw = d.textlength(a, font=f); bw = d.textlength(b, font=f); x0 = (W - aw - bw) // 2
+text(d, (x0, 14), a, f, CREAM, 10); text(d, (x0 + aw, 14), b, f, AMBER, 10)
+tw, th, ty = 330, 300, 168
+lx, rx = 300, W - 300 - tw - 12
+img.alpha_composite(tile(cover(sour, tw, th, .42, .55), tw, th, bcol=RED), (lx, ty))
+img.alpha_composite(tile(cover(good, tw, th, .5, .55), tw, th, bcol=GREEN), (rx, ty))
+d = ImageDraw.Draw(img)
+pill(d, (lx + 20, ty + th - 50, lx + tw - 8, ty + th + 6), RED, "BAD SHOT", font(38, "Black"), (255,255,255))
+pill(d, (rx + 20, ty + th - 50, rx + tw - 8, ty + th + 6), GREEN, "GOOD SHOT", font(38, "Black"), (255,255,255))
+g = person("grim_cut.png", 520); shadow_paste(img, g, (-50, H - g.height + 20))
+u = person("up_cut.png", 520); shadow_paste(img, u, (W - u.width + 70, H - u.height + 20))
+d = ImageDraw.Draw(img)
+mark(d, (205, 175), 52, False); mark(d, (W - 205, 175), 52, True)
+d.rounded_rectangle([300, 560, W - 300, 616], 28, fill=(0,0,0,200), outline=AMBER, width=3)
+d.text((W//2, 588), "DOSE · RATIO · PUCK PREP · TIME · GRIND", font=font(27, "ExtraBold"), fill=CREAM, anchor="mm")
+brand(d, W//2 - 118, 640)
+save(img, "E_dial_in_bad_vs_good")
+
 # ---------- overview sheet ----------
 names = ["A_sour_to_perfect", "B_goal_numbers", "C_sour_fix_grind", "D_five_steps"]
 sheet = Image.new("RGB", (2 * 640 + 30, 2 * 360 + 30), (255,255,255))
