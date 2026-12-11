@@ -46,7 +46,15 @@ Run `python3 scripts/edit_video.py project.json --plan` (timeline only), then re
 ## 6 · Thumbnail
 Pull stills with `ffmpeg -ss T -i clip -frames:v 1` (contrast shot + Sunil's reaction face), then `scripts/make_thumbnail.py thumb.json`. Look at the 1280×720 **and** the 320 px preview: both subjects fully visible, Sunil not covering the key object, 2–5 word headline readable small. Upload the 1280×720 JPG (<2 MB).
 
-**Offer 3–4 options, each showing the video's goal visually** (Sunil prefers this over a single design). `scripts/thumbnail_options.py <assets> <out>` is the Day 1 set — copy and adapt it:
+**Standard Barista Academy thumbnail (approved by Sunil, Day 1). Build this one first for every episode.** It is layout E in `scripts/thumbnail_options.py`, and the final Day 1 version is `youtube-strategy/thumbnails/day1/`:
+- the title across the top in 2–3 words (cream + amber, e.g. "DIAL IN ESPRESSO");
+- two photo tiles in the centre: the bad result with a red **BAD SHOT** pill and the good result with a green **GOOD SHOT** pill (rename the labels to fit the topic);
+- Sunil cut out on both sides: his grimace with a red ❌ on the left and his thumbs-up with a green ✅ on the right;
+- a small line listing the video's steps or categories (e.g. DOSE · RATIO · PUCK PREP · TIME · GRIND);
+- a two-tone series badge at the bottom: **BARISTA ACADEMY** (amber) **| EP-N** (red); bump N each episode.
+Save the final thumbnail to `youtube-strategy/thumbnails/dayN/` and commit it, because `production/` is not in git.
+
+Then also offer 3–4 alternative layouts, each showing the video's goal visually, for Test & Compare: (Sunil prefers this over a single design). `scripts/thumbnail_options.py <assets> <out>` is the Day 1 set — copy and adapt it:
 - A · transformation: bad result → good result, Sunil's grimace on one side and his thumbs-up on the other;
 - B · the goal numbers as three photo tiles with arrows (e.g. 18 g IN → 36 g OUT → 25–32 SEC) plus a big cut-out of Sunil;
 - C · the problem and its fix: a big question ("SOUR SHOT?") over a dramatic close-up, with a green fix pill and a small tile showing the fix;
