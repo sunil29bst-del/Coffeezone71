@@ -164,7 +164,16 @@ d = ImageDraw.Draw(img)
 mark(d, (205, 175), 52, False); mark(d, (W - 205, 175), 52, True)
 d.rounded_rectangle([300, 560, W - 300, 616], 28, fill=(0,0,0,200), outline=AMBER, width=3)
 d.text((W//2, 588), "DOSE · RATIO · PUCK PREP · TIME · GRIND", font=font(27, "ExtraBold"), fill=CREAM, anchor="mm")
-brand(d, W//2 - 118, 640)
+# series badge: two-tone pill "BARISTA ACADEMY | EP-1"
+fb = font(34, "Black"); l = "BARISTA ACADEMY"; r = "EP-1"
+lw = d.textlength(l, font=fb) + 56; rw = d.textlength(r, font=fb) + 48
+bx = (W - lw - rw) // 2; by0, by1 = 632, 700
+d.rounded_rectangle([bx - 4, by0 - 4, bx + lw + rw + 4, by1 + 4], 38, fill=CREAM)
+d.rounded_rectangle([bx, by0, bx + lw + rw, by1], 34, fill=AMBER)
+d.rounded_rectangle([bx + lw, by0, bx + lw + rw, by1], 34, fill=RED)
+d.rectangle([bx + lw, by0, bx + lw + 34, by1], fill=RED)
+d.text((bx + lw / 2, (by0 + by1) // 2), l, font=fb, fill=(0,0,0), anchor="mm")
+d.text((bx + lw + rw / 2, (by0 + by1) // 2), r, font=fb, fill=(255,255,255), anchor="mm")
 save(img, "E_dial_in_bad_vs_good")
 
 # ---------- overview sheet ----------
