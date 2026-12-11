@@ -1,0 +1,566 @@
+1
+00:00:00,250 --> 00:00:03,479
+These two espressos were
+made with the same beans...
+
+2
+00:00:03,519 --> 00:00:04,673
+the same machine...
+
+3
+00:00:04,713 --> 00:00:05,931
+by the same barista.
+
+4
+00:00:06,271 --> 00:00:08,033
+This one tastes sour.
+
+5
+00:00:08,373 --> 00:00:11,337
+This one tastes like
+caramel and dark chocolate.
+
+6
+00:00:11,677 --> 00:00:12,531
+The difference?
+
+7
+00:00:12,571 --> 00:00:16,165
+One small adjustment that
+baristas make every single morning.
+
+8
+00:00:16,205 --> 00:00:19,918
+And by the end of this video,
+you'll know exactly how to do it.
+
+9
+00:00:20,858 --> 00:00:26,669
+Every morning, before the doors open, baristas
+around the world do the same quiet
+
+10
+00:00:26,709 --> 00:00:27,174
+ritual.
+
+11
+00:00:27,214 --> 00:00:28,258
+We pull a shot.
+
+12
+00:00:28,298 --> 00:00:29,125
+We taste it.
+
+13
+00:00:29,165 --> 00:00:29,847
+We adjust.
+
+14
+00:00:29,887 --> 00:00:31,581
+And we pull another one.
+
+15
+00:00:31,921 --> 00:00:37,306
+It's called dialling in, and it's the
+difference between a café that's okay, and a
+
+16
+00:00:37,346 --> 00:00:38,960
+café people come back to.
+
+17
+00:00:39,300 --> 00:00:43,433
+I'm Sunil, a professional barista,
+and this is Coffee Zone.
+
+18
+00:00:43,473 --> 00:00:46,262
+Welcome to Episode 1 of Barista Academy.
+
+19
+00:00:46,302 --> 00:00:51,850
+Today, I'll teach you the exact method I use,
+step by step, so you can do it at
+
+20
+00:00:51,890 --> 00:00:53,052
+work, or at home.
+
+21
+00:00:53,392 --> 00:00:57,868
+And stay to the end, because I'll
+show you the one mistake that ruins most
+
+22
+00:00:57,908 --> 00:00:59,089
+beginners' espresso.
+
+23
+00:00:59,129 --> 00:01:00,431
+I see it all the time.
+
+24
+00:01:01,371 --> 00:01:02,844
+Think about making tea.
+
+25
+00:01:02,884 --> 00:01:06,528
+Take the tea bag out too
+early, and it's weak and sharp.
+
+26
+00:01:06,568 --> 00:01:09,290
+Leave it in too long, and it turns bitter.
+
+27
+00:01:09,330 --> 00:01:11,132
+Espresso works the same way.
+
+28
+00:01:11,172 --> 00:01:12,579
+We call it extraction:
+
+29
+00:01:12,619 --> 00:01:15,934
+how much flavour the water
+pulls out of the coffee.
+
+30
+00:01:16,274 --> 00:01:20,598
+Too little extraction, and the
+shot tastes sour, thin and sharp.
+
+31
+00:01:20,638 --> 00:01:23,735
+Too much, and it
+tastes bitter, dry and harsh.
+
+32
+00:01:23,775 --> 00:01:27,963
+Dialling in simply means finding
+the sweet spot in the middle.
+
+33
+00:01:28,303 --> 00:01:30,362
+And that sweet spot keeps moving.
+
+34
+00:01:30,402 --> 00:01:35,071
+A new bag of coffee, the age of
+the beans, even the weather can change it.
+
+35
+00:01:35,111 --> 00:01:37,171
+That's why we check it every day.
+
+36
+00:01:38,111 --> 00:01:40,317
+You control four things.
+
+37
+00:01:40,357 --> 00:01:40,692
+One:
+
+38
+00:01:40,732 --> 00:01:41,160
+dose.
+
+39
+00:01:41,200 --> 00:01:44,061
+How much ground coffee goes in.
+
+40
+00:01:44,101 --> 00:01:44,436
+Two:
+
+41
+00:01:44,476 --> 00:01:44,997
+yield.
+
+42
+00:01:45,037 --> 00:01:47,618
+How much espresso comes out.
+
+43
+00:01:47,658 --> 00:01:48,180
+Three:
+
+44
+00:01:48,220 --> 00:01:48,648
+time.
+
+45
+00:01:48,688 --> 00:01:50,801
+How long the shot runs.
+
+46
+00:01:50,841 --> 00:01:51,643
+And four:
+
+47
+00:01:51,683 --> 00:01:52,673
+grind size.
+
+48
+00:01:53,013 --> 00:01:55,686
+Here's the secret most beginners miss:
+
+49
+00:01:55,726 --> 00:01:58,898
+fix the first two,
+and only change the grind.
+
+50
+00:01:58,938 --> 00:02:01,254
+The grind is your steering wheel.
+
+51
+00:02:02,194 --> 00:02:02,776
+Step one:
+
+52
+00:02:02,816 --> 00:02:03,468
+your dose.
+
+53
+00:02:03,508 --> 00:02:06,787
+Most double baskets are
+made for about 18 grams.
+
+54
+00:02:06,827 --> 00:02:10,797
+Use what your basket is made
+for, and weigh it every time.
+
+55
+00:02:10,837 --> 00:02:15,084
+Honestly, a coffee scale is
+the cheapest upgrade you can make.
+
+56
+00:02:15,424 --> 00:02:16,161
+Step two:
+
+57
+00:02:16,201 --> 00:02:17,023
+the ratio.
+
+58
+00:02:17,063 --> 00:02:20,214
+A great starting point is one to two.
+
+59
+00:02:20,254 --> 00:02:24,957
+For every gram of coffee
+in, two grams of espresso out.
+
+60
+00:02:24,997 --> 00:02:27,975
+So 18 grams in, about 36 grams out.
+
+61
+00:02:28,315 --> 00:02:29,371
+Always weigh it.
+
+62
+00:02:29,411 --> 00:02:34,231
+Don't trust the lines on the
+glass, because crema makes the volume lie.
+
+63
+00:02:34,571 --> 00:02:35,299
+Step three:
+
+64
+00:02:35,339 --> 00:02:36,486
+prepare the puck.
+
+65
+00:02:36,526 --> 00:02:37,253
+Dry basket.
+
+66
+00:02:37,293 --> 00:02:41,930
+Break up any clumps, level the
+coffee, then tamp firmly, and level.
+
+67
+00:02:41,970 --> 00:02:47,583
+If the tamp is tilted, the water takes
+the easy path down one side, and your shot
+
+68
+00:02:47,623 --> 00:02:48,560
+loses flavour.
+
+69
+00:02:48,600 --> 00:02:52,399
+Flush the group head, lock
+in, and start straight away.
+
+70
+00:02:52,739 --> 00:02:53,406
+Step four:
+
+71
+00:02:53,446 --> 00:02:53,971
+time it.
+
+72
+00:02:54,011 --> 00:02:59,627
+Start the timer when you press the button,
+and stop the shot when the scale hits
+
+73
+00:02:59,667 --> 00:03:00,475
+your target.
+
+74
+00:03:00,515 --> 00:03:04,010
+A good starting window is
+around 25 to 32 seconds.
+
+75
+00:03:04,350 --> 00:03:05,763
+But remember this:
+
+76
+00:03:05,803 --> 00:03:07,458
+the timer is a guide.
+
+77
+00:03:07,498 --> 00:03:09,476
+Your tongue is the judge.
+
+78
+00:03:09,516 --> 00:03:10,686
+Sour and sharp?
+
+79
+00:03:10,726 --> 00:03:11,978
+Under-extracted.
+
+80
+00:03:12,018 --> 00:03:13,188
+Bitter and dry?
+
+81
+00:03:13,228 --> 00:03:14,399
+Over-extracted.
+
+82
+00:03:14,439 --> 00:03:16,498
+Sweet, round and balanced?
+
+83
+00:03:16,538 --> 00:03:17,789
+You've found it.
+
+84
+00:03:18,129 --> 00:03:18,866
+Step five:
+
+85
+00:03:18,906 --> 00:03:19,411
+adjust.
+
+86
+00:03:19,451 --> 00:03:21,742
+Shot ran fast and tastes sour?
+
+87
+00:03:21,782 --> 00:03:22,675
+Grind finer.
+
+88
+00:03:22,715 --> 00:03:27,650
+Smaller particles slow the water
+down and pull out more flavour.
+
+89
+00:03:27,690 --> 00:03:29,749
+Ran slow and tastes bitter?
+
+90
+00:03:29,789 --> 00:03:30,837
+Grind coarser.
+
+91
+00:03:31,177 --> 00:03:36,479
+Small steps, only the grind, and purge
+a little coffee after every change, so you're
+
+92
+00:03:36,519 --> 00:03:38,451
+really testing the new setting.
+
+93
+00:03:38,791 --> 00:03:42,458
+Here's what a typical dial-in looks like.
+
+94
+00:03:42,498 --> 00:03:43,453
+First shot:
+
+95
+00:03:43,493 --> 00:03:44,629
+18 seconds...
+
+96
+00:03:44,669 --> 00:03:45,081
+sour.
+
+97
+00:03:45,121 --> 00:03:46,437
+One step finer:
+
+98
+00:03:46,477 --> 00:03:47,432
+24 seconds.
+
+99
+00:03:47,472 --> 00:03:50,416
+Better, but still a little sharp.
+
+100
+00:03:50,456 --> 00:03:51,682
+One more step:
+
+101
+00:03:51,722 --> 00:03:52,857
+29 seconds...
+
+102
+00:03:53,197 --> 00:03:54,281
+...that's it.
+
+103
+00:03:54,321 --> 00:03:56,356
+Sweet, syrupy, balanced.
+
+104
+00:03:56,396 --> 00:03:57,911
+That's dialled in.
+
+105
+00:03:58,851 --> 00:03:59,349
+Pro tip:
+
+106
+00:03:59,389 --> 00:04:03,310
+once your grind is close,
+you can fine-tune with the ratio.
+
+107
+00:04:03,350 --> 00:04:08,749
+A shorter ratio, like one to one
+point eight, gives a heavier, more intense shot,
+
+108
+00:04:08,789 --> 00:04:10,428
+beautiful in milk drinks.
+
+109
+00:04:10,468 --> 00:04:16,001
+A longer ratio, like one to two and
+a half, gives a lighter, clearer cup that often
+
+110
+00:04:16,041 --> 00:04:17,411
+suits lighter roasts.
+
+111
+00:04:18,351 --> 00:04:20,646
+So, the mistake I promised you.
+
+112
+00:04:20,686 --> 00:04:22,756
+Changing everything at once.
+
+113
+00:04:22,796 --> 00:04:26,372
+New dose, new grind, harder
+tamp, all in one go.
+
+114
+00:04:26,412 --> 00:04:29,084
+If the next shot tastes different...
+
+115
+00:04:29,124 --> 00:04:30,666
+you have no idea why.
+
+116
+00:04:31,006 --> 00:04:31,942
+One change.
+
+117
+00:04:31,982 --> 00:04:32,474
+Taste.
+
+118
+00:04:32,514 --> 00:04:33,095
+Decide.
+
+119
+00:04:33,135 --> 00:04:38,594
+That one habit is what
+turns guessing into real barista skill.
+
+120
+00:04:38,934 --> 00:04:40,491
+So here's your challenge.
+
+121
+00:04:40,531 --> 00:04:43,940
+Tomorrow, pull one shot,
+and write down three numbers:
+
+122
+00:04:43,980 --> 00:04:45,345
+dose, yield, and time.
+
+123
+00:04:45,385 --> 00:04:50,646
+Drop them in the comments with how it
+tasted, and I'll personally tell you what I'd
+
+124
+00:04:50,686 --> 00:04:51,093
+change.
+
+125
+00:04:51,433 --> 00:04:55,069
+Now that you can pull a
+great shot, it's time to use it.
+
+126
+00:04:55,109 --> 00:04:58,811
+On Thursday, I'll show you
+every drink built on espresso:
+
+127
+00:04:58,851 --> 00:05:02,028
+latte, cappuccino, flat
+white, cortado, and more.
+
+128
+00:05:02,068 --> 00:05:04,063
+You'll never mix them up again.
+
+129
+00:05:04,403 --> 00:05:09,490
+If this helped you, subscribe to Coffee
+Zone, because this is only Episode 1 of
+
+130
+00:05:09,530 --> 00:05:10,529
+Barista Academy.
+
+131
+00:05:10,569 --> 00:05:11,307
+I'm Sunil...
+
+132
+00:05:11,347 --> 00:05:12,800
+see you behind the bar.
