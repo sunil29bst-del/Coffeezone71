@@ -4,6 +4,7 @@ python3 series_poster.py <assets_dir> <out_dir> [academy|beverage]
 
 Layouts
 - academy  : BARISTA ACADEMY title, four topic photo circles around a cut-out of Sunil
+- processing : COFFEE PROCESSING METHODS, method chips, 4 stage circles (not numbered: natural process skips pulping) (stock farm footage)
 - beverage : COFFEE BEVERAGE SERIES title, a hero photo of the drinks lineup, drink names, Sunil cut-out
 Assets expected in <assets_dir>: pour.png, grind.png, scale.png, cups.png, up_cut.png (rembg cut-out),
 lineup.jpg (drinks lineup photo), shots.jpg (espresso shots photo).
@@ -125,4 +126,27 @@ elif LAYOUT == "beverage":
     d.text((S//2, 1262), names, font=font(30, "ExtraBold"), fill=CREAM, anchor="mm")
     bottom_band(d)
     finish(img, "CoffeeBeverage_series_artwork")
+elif LAYOUT == "processing":
+    img = background("harvest.png", .5, .5); d = ImageDraw.Draw(img)
+    top_label(d)
+    centered(d, 160, "COFFEE", font(190), CREAM, 13)
+    centered(d, 345, "PROCESSING", font(168), AMBER, 13)
+    subtitle_pill(d, 540, "METHODS EXPLAINED", 50)
+    f = font(36, "Black"); chips = ["WASHED", "NATURAL", "HONEY"]
+    ws = [d.textlength(c, font=f) + 56 for c in chips]; gap = 22
+    x = (S - sum(ws) - gap * (len(ws) - 1)) / 2
+    for c, w, col in zip(chips, ws, [(64,148,200), RED, AMBER]):
+        d.rounded_rectangle([x, 640, x + w, 700], 30, fill=col)
+        d.text((x + w / 2, 670), c, font=f, fill=(255,255,255) if col != AMBER else DARK, anchor="mm"); x += w + gap
+    CD = 230
+    circles = [(load("cherry.png"), "CHERRY", 60, 740), (load("pulped.png"), "PULPING", 60, 1020),
+               (load("drying.png"), "DRYING", S - 60 - CD - 20, 740), (load("green.png"), "GREEN BEAN", S - 60 - CD - 20, 1020)]
+    for im, lab, x, y in circles:
+        c = circle_photo(im, CD); shadow_paste(img, c, (x, y)); d = ImageDraw.Draw(img)
+        tw = d.textlength(lab, font=font(28, "Black")) + 36; cx = x + c.width // 2
+        d.rounded_rectangle([cx - tw/2, y + c.width - 24, cx + tw/2, y + c.width + 20], 22, fill=AMBER)
+        d.text((cx, y + c.width - 2), lab, font=font(28, "Black"), fill=DARK, anchor="mm")
+    u = person("up_cut.png", 600); shadow_paste(img, u, ((S - u.width) // 2 + 20, S - u.height + 10))
+    d = ImageDraw.Draw(img); bottom_band(d, "FROM CHERRY TO CUP  ·  @barista.sunil")
+    finish(img, "CoffeeProcessing_series_artwork")
 print("ok", LAYOUT)

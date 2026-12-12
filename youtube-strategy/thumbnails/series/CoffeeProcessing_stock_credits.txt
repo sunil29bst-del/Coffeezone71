@@ -1,0 +1,8 @@
+p01|https://videos.pexels.com/video-files/35034237/14840751_1920_1080_30fps.mp4|Diego Castro Calderon|https://www.pexels.com/video/close-up-of-ripe-coffee-cherries-on-tree-branch-35034237/
+p02|https://videos.pexels.com/video-files/30690821/13132454_1920_1080_15fps.mp4|eko budiutomo|https://www.pexels.com/video/harvesting-red-coffee-berries-in-sunlit-garden-30690821/
+p03|https://videos.pexels.com/video-files/35258742/14937245_1920_1080_30fps.mp4|Diego Castro Calderon|https://www.pexels.com/video/outdoor-coffee-bean-drying-process-35258742/
+p04|https://videos.pexels.com/video-files/35156727/14893403_1920_1080_30fps.mp4|Diego Castro Calderon|https://www.pexels.com/video/coffee-beans-drying-on-concrete-surface-35156727/
+p05|https://videos.pexels.com/video-files/35258743/14937298_1920_1080_30fps.mp4|Diego Castro Calderon|https://www.pexels.com/video/hand-sorting-coffee-cherries-and-beans-35258743/
+p06|https://videos.pexels.com/video-files/35548152/15060529_1920_1080_30fps.mp4|Diego Castro Calderon|https://www.pexels.com/video/coffee-bean-processing-machine-in-action-35548152/
+p07|https://videos.pexels.com/video-files/4821683/4821683-hd_2048_1080_25fps.mp4|cottonbro studio|https://www.pexels.com/video/a-scoop-of-raw-coffee-beans-4821683/
+p08|https://videos.pexels.com/video-files/17176547/17176547-hd_1920_1080_24fps.mp4|Ucundinamarca Virtual|https://www.pexels.com/video/a-man-is-holding-a-tray-of-coffee-beans-17176547/
