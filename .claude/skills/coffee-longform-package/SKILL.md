@@ -1,6 +1,6 @@
 ---
 name: coffee-longform-package
-description: Plan and write a complete long-form YouTube video package for the Coffee Zone channel (@coffeezone71, Barista Sunil) — 10 SEO titles with a pick, a 16:9 thumbnail concept + AI image prompt, a recording script with hook/intro/body/engaging end and scene codes (V01, G01…), a shot list of materials to film, SEO description with chapters, copy-ready tags, hashtags, pinned comment, community post, Instagram/Facebook captions, end-screen and playlist picks. Use this whenever the user gives a coffee, espresso, barista, latte art, coffee history, beans, Starbucks/café culture or coffee-industry topic for a YouTube video, says "Day N" from the 30-day calendar, or asks for a script, titles, description or "complete package" for a Coffee Zone long video — even if they only name the topic. For 60-second Shorts use coffee-shorts-script instead; to turn a finished script into an edited video use coffee-longform-video.
+description: Plan and write a complete long-form YouTube video package for the Coffee Zone channel (@coffeezone71, Barista Sunil) — 10 SEO titles with a pick, a 16:9 thumbnail concept + AI image prompt, a recording script with hook/intro/body/engaging end and scene codes (V01, G01…), a shot list of materials to film, SEO description with chapters, copy-ready tags, hashtags, pinned comment, community post, Instagram/Facebook captions, end-screen and playlist picks. Use this whenever the user gives a coffee, espresso, barista, latte art, coffee history, beans, Starbucks/café culture or coffee-industry topic for a YouTube video, says "Video N" or "Day N" from the content calendar, or asks for a script, titles, description or "complete package" for a Coffee Zone long video — even if they only name the topic. For 60-second Shorts use coffee-shorts-script instead; to turn a finished script into an edited video use coffee-longform-video.
 ---
 
 # Coffee Zone · long-form video package
@@ -11,7 +11,7 @@ Read `references/channel.md` first — it has the brand, audience, existing vide
 
 ## Workflow
 
-1. **Pin the topic.** If the user says "Day N", take topic, title idea, thumbnail text, hook and keywords from `youtube-strategy/02-30-day-content-calendar.md` in the Coffeezone71 repo. Check `data/videos.json` so the video goes deeper than anything already published and links back to it.
+1. **Pin the topic.** If the user says "Video N" (upload order; "Day 1" = Video 1), take topic, title idea, thumbnail text, hook and keywords from `youtube-strategy/02-30-day-content-calendar.md` in the Coffeezone71 repo. Check `data/videos.json` so the video goes deeper than anything already published and links back to it.
 2. **Ask what footage is realistic before writing the body** (one short question is enough if you don't know): which machine Sunil will film on. He works on an automatic café machine (no portafilter, tamper, grinder dial or scale in shot). A script that says "let me show you" or "I weigh it every time" over stock footage misleads viewers and had to be re-recorded once. Either write steps that his footage can show, or phrase stock-covered steps in the general voice ("Most double baskets…", "Here's what a typical dial-in looks like…").
 3. **Write the package** in the structure below and save it as `youtube-strategy/NN-dayX-<slug>-package.md` (next free NN). Keep the recording script also as a clean voice-only block — that text goes straight into the AI voice-over.
 4. **Commit and push** to the session's working branch, send the file with SendUserFile, and give a short summary in chat (title pick, hook, what to film).
@@ -36,7 +36,8 @@ Publish: <date, 16:00 Kuwait> · Series: <Barista Academy Ep. N / Coffee Knowled
 ## E. Tags — comma-separated, ≤ 500 characters total (count them)
 ## F. Hashtags — 3–5
 ## G. Pinned comment · Community post (+ poll) · Facebook · Instagram (@barista.sunil) ·
-      30–40 s promo script · End-screen picks · Playlist · 3 Shorts to cut from this footage
+      End-screen picks (next episode first) · Playlist · Cards. The channel is long-form only, 2 videos a week
+      (Mon & Thu 16:00 GMT+3): no Shorts or promo clips unless Sunil asks.
 ```
 
 ## Script craft (why it works)
@@ -46,7 +47,7 @@ Publish: <date, 16:00 Kuwait> · Series: <Barista Academy Ep. N / Coffee Knowled
 - **Intro line every time:** "I'm Sunil, a professional barista, and this is Coffee Zone." plus the series/episode name.
 - **Teach with an analogy first** (tea steeping for extraction), then the numbers.
 - **One idea per scene code**, 1–3 sentences, so every line gets its own shot.
-- **Engaging end:** pay off the loop → a concrete challenge that produces comments ("comment dose, yield, time") → tease the next calendar video by day → subscribe line → "See you behind the bar."
+- **Engaging end:** pay off the loop → a concrete challenge that produces comments ("comment dose, yield, time") → tease the next calendar video by its release day (Monday/Thursday) → subscribe line → "See you behind the bar."
 - **Natural, simple English**; define every term the first time it appears.
 
 ## Accuracy rules

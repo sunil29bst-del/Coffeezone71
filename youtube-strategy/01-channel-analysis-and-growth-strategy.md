@@ -104,7 +104,7 @@ Rule of thumb: about **50% Academy, 30% Knowledge, 20% Culture** each month.
 
 ### 4.3 Increasing returning viewers
 
-- **A fixed schedule:** long-form every **Monday and Thursday**, Shorts most days. Consistency trains your audience.
+- **A fixed schedule:** long-form only, **2 a week, Monday and Thursday at 16:00 Kuwait time** (decided 12 Dec 2026). Consistency trains your audience.
 - **Series with episode numbers:** "Barista Academy Ep. 3". People come back for the next episode.
 - **End every video by naming the next one:** "On Thursday I'll show you how to steam milk for this exact drink."
 - **Reply to comments in the first 2 hours** after publishing, and heart good questions.
@@ -118,12 +118,14 @@ Rule of thumb: about **50% Academy, 30% Knowledge, 20% Culture** each month.
 - **Upload accurate captions** (SRT file), not only auto-captions. This helps search and the global audience.
 - **Link every video to a matching article** on the Coffeezone71 website, and embed the video in that article.
 
-### 4.5 Shorts-to-long-form strategy
+### 4.5 Long-form-only strategy (updated 12 Dec 2026)
 
-- **Every long video produces 3 Shorts:** (1) the hook/result, (2) the single best tip, (3) a mistake or myth.
-- **Use the "Related video" link** on every Short to point to its long-form video.
-- **Shorts ask a question; long-form answers it fully.** For example, the Short "Your espresso is sour, here's why" links to the dial-in masterclass.
-- Shorts are **discovery**; long-form is **trust and watch time**. Judge Shorts by subscribers gained and long-form clicks, not views alone.
+You decided to publish **only long videos, 2 a week**. Without new Shorts, people will find the channel mainly through **search and suggested videos**, so:
+- **Every title targets a real searched phrase** (section 5), with the phrase near the start.
+- **Every video is a packaged episode of a series** with the standard thumbnail (series badge + EP number), so one video leads to the next.
+- **Link videos together:** end screen → the next episode; a card at the moment a related topic comes up; the pinned comment names the next video.
+- **Your existing Shorts keep working:** link them from the long videos' descriptions and cards where they fit (e.g. the sour-espresso Short from the dial-in video).
+- **Judge each video by** CTR, average view duration and subscribers gained, not views alone. Long videos often grow slowly through search for months.
 
 ### 4.6 Playlist organisation
 
@@ -136,15 +138,15 @@ Rule of thumb: about **50% Academy, 30% Knowledge, 20% Culture** each month.
 | **Coffee History & Culture** | History of coffee, Starbucks explained, Gulf qahwa, Nepal |
 | **Barista Career** | First shift, interview prep, "could you be a barista?" |
 | **Coffee Drinks at Home** | Holiday drinks, iced coffee, cold brew, French press |
-| **Coffee Shorts** | One playlist per Short series (troubleshooting, latte art, facts) |
+| **Coffee Shorts (archive)** | Your existing Shorts, grouped by topic |
 
 Put the **"Start Here"** playlist first on the channel homepage.
 
 ### 4.7 Community engagement
 
-- **Community posts 3× per week:** polls (easiest), "guess the drink" photos, behind-the-bar photos, video announcements.
+- **Community posts (optional):** one announcement per new video, with the thumbnail and a question or poll. It takes 2 minutes.
 - **Pin a question** on every video (templates in the video packages).
-- **Monthly "Ask the Barista"** Short or long video answering viewer questions.
+- **Monthly "Ask the Barista"** long video answering viewer questions.
 - **Instagram @barista.sunil:** carousels that end with "Full video on YouTube: Coffee Zone".
 
 ### 4.8 Weekly performance analysis (30 minutes every Sunday)
@@ -164,7 +166,7 @@ Use **YouTube Studio → Analytics**. Write the answers in one sheet each week:
 **One decision per week:** keep doing X, stop doing Y, test Z. Write it down.
 
 **[STRATEGY] 30-day targets** (benchmarks against your own past results, not industry promises):
-- Publish 9 long-form videos + 13 Shorts on schedule.
+- Publish 9 long-form videos on schedule (every Monday and Thursday).
 - Every long-form video has chapters, an end screen, a pinned comment and a website link.
 - Lift impressions CTR above your current 90-day channel average.
 - Grow returning viewers each week.
