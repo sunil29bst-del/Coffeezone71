@@ -1,6 +1,6 @@
 # Video Package · Video 2 · Every Espresso Drink Explained
 
-**Publish:** Thursday 17 December 2026, 16:00 Kuwait time (GMT+3) · **Series:** Barista Academy Ep. 2 · **Target length:** 6–7 min
+**Publish:** Thursday 17 December 2026, 16:00 Kuwait time (GMT+3) · **Series:** Barista Academy Ep. 2 · **Target length:** about 5–6 min
 **Builds on:** Video 1 (*How to Dial In Espresso*). Every drink here starts with that shot.
 
 > **Filming reality check.** You film on an automatic machine, so the script never says "watch me tamp" or "I weigh it". What you can film and what the script shows is **each drink made and served**: the cup, the milk, the foam, the lineup. Any stock clip is generic and described in general words.
@@ -11,7 +11,7 @@
 ## A. Titles
 
 1. Latte vs Cappuccino vs Flat White (And 5 More Coffee Drinks Explained by a Barista)
-2. Every Espresso Drink Explained in 7 Minutes | Barista Academy Ep. 2
+2. Every Espresso Drink Explained in 6 Minutes | Barista Academy Ep. 2
 3. 8 Coffee Drinks Explained: What's Really in Your Cup?
 4. Latte, Cappuccino or Flat White? A Barista Explains the Difference
 5. Coffee Menu Explained: Espresso, Americano, Macchiato, Cortado & More
@@ -25,7 +25,7 @@
 - It opens with the three most-searched comparisons ("latte vs cappuccino", "flat white vs latte"), which matters now that the channel relies on search.
 - "And 5 more" promises complete value without clickbait, and the video delivers all eight drinks.
 - "by a Barista" adds trust and fits your brand.
-- It's 79 characters; the first part stays readable when YouTube cuts it short.
+- It's 83 characters; the first part stays readable when YouTube cuts it short.
 
 **A/B backup (Test & Compare):** #3, *8 Coffee Drinks Explained: What's Really in Your Cup?*
 
@@ -239,7 +239,7 @@ V33 On Monday, we go behind the menu of the world's most famous coffee chain: ho
 
 V34 If this helped, subscribe and turn on notifications so you don't miss the next episode. I'm Sunil, and I'll see you behind the bar.
 
-*(≈ 1,000 words; expect about 6 minutes with the AI voice, about 6:30 with pauses and the end screen.)*
+*(≈ 870 words. Episode 1 had about 1,000 words and came out at 5:33 in total, so expect roughly 5–5½ minutes. To make it longer, tell me which drinks to expand, e.g. latte macchiato or a flat white vs cortado taste test.)*
 
 ---
 
@@ -313,7 +313,7 @@ Narration in this video uses an AI-generated voice.
 
 ---
 
-## E. Tags (468 characters)
+## E. Tags (430 characters)
 
 ```
 latte vs cappuccino,flat white vs latte,cortado vs flat white,types of coffee drinks,espresso drinks explained,coffee drinks explained,difference between latte and cappuccino,what is a flat white,what is a cortado,espresso macchiato,americano vs long black,cappuccino vs latte vs flat white,coffee menu explained,barista academy,barista tutorial,how to order coffee,coffee for beginners,mocha,caffe latte,coffee zone,barista sunil
@@ -341,7 +341,7 @@ Then reply to your own comment: `Answer: the flat white! ☕`
 ### Community post (optional, on release day)
 ```
 🚨 Barista Academy Ep. 2 is live!
-Latte, cappuccino or flat white: which one is really in your cup? I explain 8 espresso drinks in 7 minutes. ☕
+Latte, cappuccino or flat white: which one is really in your cup? I explain 8 espresso drinks in under 6 minutes. ☕
 👉 [VIDEO LINK]
 ```
 Poll: **"What do you order most?"** → Latte / Cappuccino / Flat white / Americano
@@ -392,6 +392,6 @@ Save this for your next café order 📌
 | When | What |
 |---|---|
 | **Mon 14 – Tue 15 Dec** | You film the shot list and upload the clips. Tell me your cup sizes and any drink your store doesn't make. |
-| **Tue 15 Dec** | I generate the voice-over (Chris voice, about 75 vidIQ credits), then edit, make thumbnail options and the upload guide |
+| **Tue 15 Dec** | I generate the voice-over (Chris voice, about 60–70 vidIQ credits, similar to Ep. 1), then edit, make thumbnail options and the upload guide |
 | **Wed 16 Dec** | You review and send changes; final render |
 | **Thu 17 Dec** | Upload to YouTube by midday, scheduled for 16:00; then Facebook |
