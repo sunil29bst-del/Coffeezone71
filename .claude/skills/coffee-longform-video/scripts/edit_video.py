@@ -22,7 +22,8 @@ project.json (paths absolute or relative to the json file):
      "x":      {"type": "x"}
   },
   "segments": [  # exactly one per voice line
-     {"clips": [["A", 0, 3.2], ["P2", 0, 2.8]], "overlays": [["t_hook", 0.4, null]], "blur": false}
+     {"clips": [["A", 0, 3.2], ["P2", 0, 2.8]], "overlays": [["t_hook", 0.4, null]], "blur": false},
+     {"split": [["A", 0, "LATTE"], ["B", 1.5, "FLAT WHITE"]]}      # side by side, label under each (label may be "")
   ],
   "end_screen": {"source": "P6", "seconds": 20},
   "chapters": {"0": "Intro", "8": "What dialling in means"}   # segment index -> chapter name
@@ -48,8 +49,11 @@ def run(cmd):
 def dur(p): return float(json.loads(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", p]))["format"]["duration"])
 
 def dims(p):
-    s = json.loads(run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "json", p]))["streams"][0]
-    return s["width"], s["height"]
+    """display size: swaps width/height for phone clips stored with a 90° rotation"""
+    s = json.loads(run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:stream_side_data=rotation:stream_tags=rotate", "-of", "json", p]))["streams"][0]
+    rot = s.get("tags", {}).get("rotate") or next((x.get("rotation") for x in s.get("side_data_list", []) if "rotation" in x), 0)
+    w, h = s["width"], s["height"]
+    return (h, w) if abs(int(float(rot))) % 180 == 90 else (w, h)
 
 def font(w, size): return ImageFont.truetype(FONT + {"xb": "Inter-ExtraBold.otf", "sb": "Inter-SemiBold.otf", "m": "Inter-Medium.otf"}[w], size)
 
@@ -158,6 +162,34 @@ def render_segment(out, clips, ovs, seg_dur, sources, blur):
     run(args + ["-filter_complex", ";".join(fl), "-map", f"[{cur}]", "-t", f"{seg_dur:.3f}", "-r", str(FPS),
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", out])
 
+def render_split(out, sides, ovs, seg_dur, sources, gap=16):
+    """two shots side by side (each cropped to fill half the frame), a white pill label under each"""
+    hw = (W - gap) // 2; args, fl = ["ffmpeg", "-y", "-v", "error"], []
+    lab = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lab); f = font("xb", 54)
+    for j, (key, ss, text) in enumerate(sides):
+        src = sources[key]
+        if src.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
+            args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{seg_dur:.3f}", "-i", src]; sp = ""
+        else:
+            avail = dur(src) - ss; args += ["-ss", str(ss), "-i", src]
+            sp = f"setpts={max(1.0, seg_dur / avail):.4f}*PTS," if avail < seg_dur else ""
+        z = f"zoompan=z='1+0.06*on/{int(seg_dur*FPS)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={hw}x{H}:fps={FPS}," if sp == "" and src.lower().endswith((".jpg", ".jpeg", ".png", ".webp")) else ""
+        fl.append(f"[{j}:v]{sp}scale={hw}:{H}:force_original_aspect_ratio=increase,crop={hw}:{H},setsar=1,{z}eq=contrast=1.04:saturation=1.08,fps={FPS},trim=duration={seg_dur:.3f},setpts=PTS-STARTPTS[s{j}]")
+        if text:
+            tw = d.textlength(text, font=f) + 70; cx = hw // 2 + j * (hw + gap)
+            d.rounded_rectangle([cx - tw / 2, H - 170, cx + tw / 2, H - 70], 50, fill=(15, 10, 6, 215), outline=COL["amber"], width=4)
+            d.text((cx, H - 120), text, font=f, fill="white", anchor="mm")
+    lp = out.replace(".mp4", "_labels.png"); lab.save(lp)
+    fl.append(f"color=c=0x0e0906:s={W}x{H}:r={FPS}:d={seg_dur:.3f}[bg];[bg][s0]overlay=0:0[t0];[t0][s1]overlay={hw + gap}:0[base]")
+    ovs = [(lp, 0.3, seg_dur)] + list(ovs); cur = "base"; n0 = len(sides)
+    for m, (png, t0, t1) in enumerate(ovs):
+        t1 = min(t1, seg_dur); fo = min(0.25, (t1 - t0) / 4)
+        args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{seg_dur:.3f}", "-i", png]
+        fl.append(f"[{n0+m}:v]format=rgba,fade=in:st={t0:.2f}:d=0.25:alpha=1,fade=out:st={t1-fo:.2f}:d={fo:.2f}:alpha=1[o{m}]")
+        fl.append(f"[{cur}][o{m}]overlay=0:0:enable='between(t,{t0:.2f},{t1:.2f})'[c{m}]"); cur = f"c{m}"
+    run(args + ["-filter_complex", ";".join(fl), "-map", f"[{cur}]", "-t", f"{seg_dur:.3f}", "-r", str(FPS),
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", out])
+
 def fmt_srt(x): return f"{int(x//3600):02d}:{int(x%3600//60):02d}:{int(x%60):02d},{int(round((x-int(x))*1000))%1000:03d}"
 
 def write_srt(path, cues, texts):
@@ -209,7 +241,8 @@ def main():
         if only is None or i in only:
             print(f"render seg {i:02d}", flush=True)
             ovs = [(pngs[n], a, b if b is not None else plan_rows[i][4]) for n, a, b in s.get("overlays", [])]
-            render_segment(out, s["clips"], ovs, plan_rows[i][4], sources, s.get("blur", False))
+            if s.get("split"): render_split(out, s["split"], ovs, plan_rows[i][4], sources)
+            else: render_segment(out, s["clips"], ovs, plan_rows[i][4], sources, s.get("blur", False))
     if END:
         out = f"{work}/seg_end.mp4"; files.append(out)
         if only is None or len(segs_spec) in only:

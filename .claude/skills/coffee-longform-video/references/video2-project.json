@@ -36,7 +36,7 @@
   "Small and no milk: an espresso or a macchiato. A small glass with a little foam: a cortado. Medium with thin foam: a flat white. Medium with thick foam: a cappuccino. Big with thin foam: a latte.",
   "One more thing: every café has its own recipes and cup sizes, so use this as a guide, not a rulebook.",
   "Now it's your turn. Which drink do you order most? And if you're a barista, which two drinks do customers mix up the most? Tell me in the comments.",
-  "On Monday, we go behind the menu of the world's most famous coffee chain: how the Starbucks menu really works, and how to order like a pro.",
+  "In the next episode, we'll practise the skill behind almost every drink you saw today: how to steam milk into silky microfoam, step by step.",
   "If this helped, subscribe and turn on notifications so you don't miss the next episode. I'm Sunil, and I'll see you behind the bar."
  ],
  "section_ends": [
@@ -93,7 +93,26 @@
   "s13": "stock/s13.mp4",
   "s14": "stock/s14.mp4",
   "s15": "stock/s15.mp4",
-  "s16": "stock/s16.mp4"
+  "s16": "stock/s16.mp4",
+  "N1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/0a9f6609-215380.mp4",
+  "N2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/5f0d0f35-215378.mp4",
+  "N3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/44c25a60-209333.mp4",
+  "N4": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7a76d183-199097.mp4",
+  "N5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/606db215-191325.mp4",
+  "N6": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2217c5c4-191148.mp4",
+  "I1": "thumb/I1_169.jpg",
+  "I2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8bd22514-image.jpg",
+  "I3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dfd135c3-image.jpg",
+  "I4": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/ef5f6eb7-image.jpg",
+  "A_ingredients": "anim/a_ingredients.mp4",
+  "A_longblack": "anim/a_longblack.mp4",
+  "A_macchiato": "anim/a_macchiato.mp4",
+  "A_cortado": "anim/a_cortado.mp4",
+  "A_fw_latte": "anim/a_fw_latte.mp4",
+  "A_cappuccino": "anim/a_cappuccino.mp4",
+  "A_lineup": "anim/a_lineup.mp4",
+  "A_trick": "anim/a_trick.mp4",
+  "A_cheat": "anim/a_cheat.mp4"
  },
  "overlays": {
   "t_hook": {
@@ -101,7 +120,7 @@
    "title": "LATTE or FLAT WHITE?",
    "sub": "Same espresso. Same milk.",
    "color": "amber",
-   "pos": "bl"
+   "pos": "top"
   },
   "t_8": {
    "type": "lower_third",
@@ -213,7 +232,7 @@
    "title": "LESS MILK = STRONGER COFFEE",
    "sub": "flat white vs latte",
    "color": "amber",
-   "pos": "bl"
+   "pos": "top"
   },
   "n_capp": {
    "type": "lower_third",
@@ -294,15 +313,15 @@
   },
   "l_next": {
    "type": "lower_third",
-   "title": "NEXT · MONDAY",
-   "sub": "How the Starbucks menu really works",
+   "title": "NEXT EPISODE",
+   "sub": "How to steam silky microfoam",
    "color": "amber",
    "pos": "bl"
   },
   "l_sub": {
    "type": "lower_third",
    "title": "SUBSCRIBE",
-   "sub": "new episodes every Monday & Thursday",
+   "sub": "new Barista Academy episodes every week",
    "color": "amber",
    "pos": "bl"
   },
@@ -670,20 +689,27 @@
    ],
    "revealed": 5,
    "compact": true
+  },
+  "t_ep2": {
+   "type": "lower_third",
+   "title": "LATTE ART",
+   "sub": "needs silky, glossy microfoam",
+   "color": "amber",
+   "pos": "bl"
   }
  },
  "segments": [
   {
-   "clips": [
+   "split": [
     [
      "c12",
      1,
-     3
+     ""
     ],
     [
      "c13",
      1,
-     3
+     ""
     ]
    ],
    "overlays": [
@@ -697,20 +723,20 @@
   {
    "clips": [
     [
-     "c13",
-     3.4,
-     3
+     "I1",
+     0,
+     5
     ],
     [
      "c04",
      0,
-     3.2
+     3.4
     ]
    ],
    "overlays": [
     [
      "t_8",
-     3.5,
+     5.2,
      null
     ]
    ]
@@ -734,26 +760,26 @@
   {
    "clips": [
     [
-     "P2",
-     0,
+     "N5",
+     10,
      4
     ],
     [
-     "P1",
+     "P2",
      0,
-     3
+     4
     ]
    ],
    "overlays": [
     [
      "t_name",
      0.3,
-     4.2
+     null
     ],
     [
      "t_ep",
      0.3,
-     4.2
+     null
     ]
    ]
   },
@@ -767,7 +793,12 @@
     [
      "c03",
      0,
-     5
+     3
+    ],
+    [
+     "N6",
+     34,
+     3
     ]
    ],
    "overlays": [
@@ -781,32 +812,9 @@
   {
    "clips": [
     [
-     "c11",
+     "A_ingredients",
      0,
-     4.3
-    ],
-    [
-     "c10",
-     0,
-     5.4
-    ]
-   ],
-   "blur": true,
-   "overlays": [
-    [
-     "g1_1",
-     0.2,
-     4.2
-    ],
-    [
-     "g1_2",
-     4.2,
-     7.5
-    ],
-    [
-     "g1_3",
-     7.5,
-     null
+     13
     ]
    ]
   },
@@ -850,14 +858,14 @@
   {
    "clips": [
     [
-     "s15",
-     0,
+     "N2",
+     0.5,
      3
     ],
     [
-     "s03",
-     0,
-     3
+     "N2",
+     12,
+     3.5
     ]
    ],
    "overlays": [
@@ -871,18 +879,18 @@
   {
    "clips": [
     [
-     "s03",
-     3,
-     5
+     "N2",
+     18,
+     6
     ],
     [
      "s12",
      0,
-     6
+     5
     ],
     [
-     "s01",
-     2,
+     "s03",
+     3,
      4
     ]
    ],
@@ -897,22 +905,9 @@
   {
    "clips": [
     [
-     "s02",
-     4,
-     9
-    ]
-   ],
-   "blur": true,
-   "overlays": [
-    [
-     "g3_1",
-     0.3,
-     4.5
-    ],
-    [
-     "g3",
-     4.5,
-     null
+     "A_longblack",
+     0,
+     11
     ]
    ]
   },
@@ -956,27 +951,9 @@
   {
    "clips": [
     [
-     "c01",
+     "A_macchiato",
      0,
-     4.4
-    ],
-    [
-     "c07",
-     6,
-     8
-    ]
-   ],
-   "blur": true,
-   "overlays": [
-    [
-     "g4_1",
-     0.3,
-     6
-    ],
-    [
-     "g4",
-     6,
-     null
+     15
     ]
    ]
   },
@@ -999,34 +976,27 @@
   {
    "clips": [
     [
-     "c05",
+     "A_cortado",
      0,
-     6.4
+     7
     ],
     [
-     "c06",
-     8.5,
-     2.5
-    ]
-   ],
-   "overlays": [
-    [
-     "l_cortado",
-     0.6,
-     null
+     "c05",
+     0,
+     4.3
     ]
    ]
   },
   {
    "clips": [
     [
-     "c13",
-     0,
-     4.6
+     "N5",
+     38,
+     5
     ],
     [
-     "s10",
-     2,
+     "c13",
+     0,
      4
     ]
    ],
@@ -1043,44 +1013,59 @@
     [
      "s10",
      6,
-     6
+     5
     ],
     [
-     "s09",
+     "N3",
+     33,
+     3
+    ],
+    [
+     "N3",
+     37,
+     4.5
+    ],
+    [
+     "I2",
      0,
-     5
+     3
     ],
     [
      "c13",
      0,
-     4.5
+     3
     ]
    ],
    "overlays": [
     [
      "l_flat",
-     5,
-     null
+     0.6,
+     5.4
+    ],
+    [
+     "t_ep2",
+     8.2,
+     13.2
     ]
    ]
   },
   {
-   "clips": [
+   "split": [
     [
-     "c04",
-     4.2,
-     2.2
+     "c13",
+     1,
+     "FLAT WHITE"
     ],
     [
-     "P3",
-     0,
-     3.5
+     "c12",
+     1,
+     "LATTE"
     ]
    ],
    "overlays": [
     [
      "l_less",
-     0.4,
+     0.3,
      null
     ]
    ]
@@ -1088,14 +1073,14 @@
   {
    "clips": [
     [
-     "c11",
-     0,
-     3
+     "N3",
+     20,
+     3.5
     ],
     [
      "c10",
      0,
-     3.4
+     3
     ]
    ],
    "overlays": [
@@ -1109,61 +1094,38 @@
   {
    "clips": [
     [
-     "c09",
+     "A_cappuccino",
      0,
-     12.9
-    ],
-    [
-     "c08",
-     0,
-     3.8
-    ]
-   ],
-   "overlays": [
-    [
-     "l_third",
-     0.6,
-     7.5
-    ],
-    [
-     "l_today",
-     7.8,
-     null
+     15.5
     ]
    ]
   },
   {
-   "clips": [
+   "split": [
     [
      "c07",
-     0,
-     8
+     5,
+     "IN A CLEAR CUP"
     ],
     [
-     "P4",
+     "N1",
      0,
-     2
+     "CAPPUCCINO"
     ]
    ],
-   "overlays": [
-    [
-     "l_clear",
-     0.4,
-     null
-    ]
-   ]
+   "overlays": []
   },
   {
    "clips": [
+    [
+     "N5",
+     44,
+     6
+    ],
     [
      "c12",
      0,
-     6.2
-    ],
-    [
-     "s08",
-     0,
-     5
+     4.5
     ]
    ],
    "overlays": [
@@ -1177,9 +1139,9 @@
   {
    "clips": [
     [
-     "s08",
-     8,
-     5
+     "I3",
+     0,
+     4.5
     ],
     [
      "P5",
@@ -1187,15 +1149,15 @@
      4
     ],
     [
-     "c12",
-     2,
+     "s08",
+     8,
      4
     ]
    ],
    "overlays": [
     [
      "l_latte",
-     3,
+     0.5,
      null
     ]
    ]
@@ -1203,31 +1165,9 @@
   {
    "clips": [
     [
-     "c13",
-     1.5,
-     3
-    ],
-    [
-     "c12",
-     1.5,
-     3
-    ],
-    [
-     "c04",
-     3,
-     2.4
-    ]
-   ],
-   "overlays": [
-    [
-     "b_flat",
-     0.3,
-     3.2
-    ],
-    [
-     "b_latte",
-     3.6,
-     6.5
+     "A_fw_latte",
+     0,
+     10
     ]
    ]
   },
@@ -1271,94 +1211,41 @@
   {
    "clips": [
     [
-     "c04",
+     "A_lineup",
      0,
-     6.4
-    ]
-   ],
-   "blur": true,
-   "overlays": [
-    [
-     "g9",
-     0.2,
-     null
+     7
     ]
    ]
   },
   {
    "clips": [
     [
-     "P4",
+     "A_trick",
      0,
-     4
-    ],
-    [
-     "c12",
-     2,
-     4
-    ],
-    [
-     "c05",
-     2,
-     4
-    ]
-   ],
-   "overlays": [
-    [
-     "l_2q",
-     0.5,
-     null
+     13.5
     ]
    ]
   },
   {
    "clips": [
     [
-     "c04",
+     "A_cheat",
      0,
-     6.4
-    ],
-    [
-     "P3",
-     0,
-     6
-    ]
-   ],
-   "blur": true,
-   "overlays": [
-    [
-     "g10_1",
-     0.2,
-     3.6
-    ],
-    [
-     "g10_2",
-     3.6,
-     6.6
-    ],
-    [
-     "g10_3",
-     6.6,
-     9.4
-    ],
-    [
-     "g10_4",
-     9.4,
-     12.4
-    ],
-    [
-     "g10_5",
-     12.4,
-     null
+     17.5
     ]
    ]
   },
   {
    "clips": [
+    [
+     "I4",
+     0,
+     4
+    ],
     [
      "P2",
      0,
-     5
+     4
     ]
    ],
    "overlays": [
@@ -1377,8 +1264,8 @@
      4
     ],
     [
-     "c06",
-     0,
+     "N6",
+     100,
      4
     ]
    ],
@@ -1393,14 +1280,19 @@
   {
    "clips": [
     [
-     "s13",
-     0,
-     4
+     "N5",
+     6,
+     3
     ],
     [
-     "s14",
-     4,
-     5
+     "c11",
+     0,
+     3
+    ],
+    [
+     "N3",
+     20,
+     3.5
     ]
    ],
    "overlays": [
@@ -1414,12 +1306,12 @@
   {
    "clips": [
     [
-     "P3",
-     0,
-     3.5
+     "N5",
+     10,
+     4
     ],
     [
-     "P2",
+     "P3",
      0,
      4.5
     ]
@@ -1449,7 +1341,7 @@
   "19": "6. Cappuccino",
   "22": "7. Caffè latte",
   "25": "8. Mocha",
-  "27": "All 8 side by side",
+  "27": "The whole family",
   "28": "The 2-question trick",
   "31": "Your turn & next episode"
  }

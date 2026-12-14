@@ -19,3 +19,7 @@
 14. **Stock that worked** for drinks he couldn't film: crema close-up, espresso dripping, hot water into a mug + espresso into a cup (Americano), espresso over chocolate (mocha), whipped-cream drink, latte-art pours, café counter/menu (teaser). Avoid tea/pour-over/filter clips for espresso drinks.
 15. `panel` overlays with more than 4 rows (or `"compact": true`) draw one line per row (label + description), up to ~8 rows.
 16. Credits for Video 2: voice-over 70, B-roll 7 searches (7), music reused (0).
+17. **Topic rule (14 Dec):** no Starbucks, chain-menu or coffee-market/price episodes. Keep Barista Academy on barista training. The next-episode tease must not name a weekday or date ("In the next episode…").
+18. **"Remove the voice"** = mute the uploaded clips' own sound; only the AI voice-over and music play (the editor never maps clip audio).
+19. **Cinematic explainers:** `scripts/cup_anims.py` renders animated cup diagrams (layers filling, labels, brackets) timed to the voice line; `"split"` segments in `edit_video.py` show two shots side by side with labels. Sunil asked for both; use them for every comparison.
+20. Phone clips often carry 90° rotation metadata; `dims()` now swaps width/height so vertical clips get the blurred-fill frame.

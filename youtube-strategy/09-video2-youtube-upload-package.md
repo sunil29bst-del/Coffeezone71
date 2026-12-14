@@ -12,11 +12,12 @@
 **When to publish:** **Thursday 17 December 2026, 16:00 Kuwait time** (13:00 UTC). Use **Schedule**, not Publish.
 
 ### What's in the edit
-- **Your footage:** espresso pour, macchiato (spoon of foam), cortado pour and glass, steaming, foamed milk, cappuccino pour, the cappuccino in a clear cup (foam level), latte (tall mug), flat white (heart cup), the 4-drink lineup, your photos and your colleague's thumbs-up photo (he agreed to appear).
-- **Pexels stock** (free licence, credited below) for shots you didn't film: crema close-up, espresso dripping, hot water + Americano, latte-art pours, mocha (espresso over chocolate, whipped cream), café counter and menu.
-- **Two script lines changed to match your footage:**
-  - The cappuccino "lift test" became *"Pour a cappuccino into a clear cup, and look how much of it is foam."*
-  - The recap no longer says all 8 drinks are on the counter; it's a graphic now.
+- **Your footage:** you steaming milk and pouring latte art at the bar, the automatic machine making an Americano, espresso pour, macchiato (spoon of foam), cortado pour and glass, foamed milk, cappuccino pour, the cappuccino in a clear cup next to a cappuccino cup (foam level), latte (tall mug) vs flat white (heart cup) side by side, the 4-drink lineup, your photos and your colleague's thumbs-up photo (he agreed to appear). The original sound of every clip is removed; only the voice-over and music play.
+- **Your extra photos** (you confirmed they're free to use): the 8-cup lineup, the glass latte with its layers, the round-table lineup and your two rosetta cups (shown as "latte art", without naming the drink).
+- **New animated explainers** (made for this video): cups that fill layer by layer for the 3 ingredients, Americano vs long black, the two kinds of macchiato, cortado 1 : 1, flat white vs latte, traditional vs modern cappuccino, the whole family by size, the 2-question trick and the cheat-sheet.
+- **Side-by-side split screens:** latte vs flat white (hook and comparison), clear cup vs cappuccino cup.
+- **Pexels stock** (free licence, credited below) only where you had no shot: crema close-up, espresso dripping, Americano close-up, latte-art pours, mocha.
+- **Lines changed:** the cappuccino "lift test" became the clear-cup foam check; the recap is an animation. The next-episode line now teases **How to steam milk (Barista Academy Ep. 3)**, with no day named and no Starbucks or menu topic.
 - Music: the same AI-generated track as Episode 1. Voice: AI voice "Chris" (vidIQ).
 
 ---
@@ -81,13 +82,10 @@ Narration in this video uses an AI-generated voice.
 • Jake Heinemann (Pexels): https://www.pexels.com/video/brewing-coffee-pouring-into-a-cup-4052733/
 • Charlotte May (Pexels): https://www.pexels.com/video/a-person-sprinkling-chocolate-sprinkles-on-a-coffee-with-whipped-cream-5929412/
 • Ketut Subiyanto (Pexels): https://www.pexels.com/video/a-barista-making-coffee-artistically-4377784/
-• Kampus Production (Pexels): https://www.pexels.com/video/a-person-pouring-milk-in-a-coffee-a-6683374/
 • Raymond Petrik (Pexels): https://www.pexels.com/video/artistic-latte-art-pouring-in-coffee-shop-35973187/
 • aidin gheshlaghi (Pexels): https://www.pexels.com/video/espresso-and-chocolate-16702670/
 • faizan amjed (Pexels): https://www.pexels.com/video/cup-of-coffee-close-up-video-5281559/
-• LayG Traveller (Pexels): https://www.pexels.com/video/modern-shanghai-cafe-interior-counter-33923464/
-• Ron Lach (Pexels): https://www.pexels.com/video/a-close-up-of-a-woman-puttiing-a-menu-on-a-stand-8426096/
-• Katrin Bolovtsova (Pexels): https://www.pexels.com/video/person-pouring-water-into-a-cup-7131687/
+Some additional photos and clips are free-licensed images supplied by the channel.
 
 #coffee #barista #latte
 ```
@@ -120,9 +118,9 @@ The reaction cut-outs are from your Episode 1 footage. If you send a new photo o
 | **Category** | **Education** |
 | Comments | **On** · Hold potentially inappropriate comments for review · Sort by **Top** |
 
-### Tags (copy; 430 characters, under YouTube's 500 limit)
+### Tags (copy; 406 characters, under YouTube's 500 limit)
 ```
-latte vs cappuccino,flat white vs latte,cortado vs flat white,types of coffee drinks,espresso drinks explained,coffee drinks explained,difference between latte and cappuccino,what is a flat white,what is a cortado,espresso macchiato,americano vs long black,cappuccino vs latte vs flat white,coffee menu explained,barista academy,barista tutorial,how to order coffee,coffee for beginners,mocha,caffe latte,coffee zone,barista sunil
+latte vs cappuccino,flat white vs latte,cortado vs flat white,types of coffee drinks,espresso drinks explained,coffee drinks explained,difference between latte and cappuccino,what is a flat white,what is a cortado,espresso macchiato,americano vs long black,cappuccino vs latte vs flat white,barista academy,barista tutorial,how to steam milk,coffee for beginners,mocha,caffe latte,coffee zone,barista sunil
 ```
 
 ---
@@ -134,7 +132,7 @@ Add → **English** → **Upload file** → **With timing** → `CoffeeZone_Vide
 
 ### End screen (5:30 → 5:50)
 The last 20 seconds already show outline boxes. Use the template **"1 video, 1 playlist, 1 subscribe"** and match each element to its box:
-- **Left box, Video:** *How to Dial In Espresso* (Barista Academy Ep. 1). After Monday's video is live, switch it to **Video 3 (Starbucks menu)**.
+- **Left box, Video:** *How to Dial In Espresso* (Barista Academy Ep. 1). When the next episode is live, switch it to **Barista Academy Ep. 3 (How to steam milk)**.
 - **Right box, Playlist:** *Barista Academy: Start Here*
 - **Bottom circle:** Subscribe
 
@@ -164,7 +162,7 @@ Wait for **Copyright: No issues found**. The music is AI-generated for you, and 
 
 And tell me: which drink do you order most?
 
-Next episode (Monday): the Starbucks menu explained, sizes, drinks and how to order like a pro.
+Next episode: how to steam milk into silky microfoam, step by step.
 ```
 Then reply to your own comment: `Answer: the flat white! ☕`
 

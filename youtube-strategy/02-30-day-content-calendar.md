@@ -11,10 +11,10 @@ Nine long videos in four connected series. Each Monday video sets up the Thursda
 | Week | Mon (16:00) | Thu (16:00) | Series |
 |---|---|---|---|
 | 1 | **14 Dec** · Video 1: How to dial in espresso | **17 Dec** · Video 2: Every espresso drink explained | Barista Academy Ep-1, Ep-2 |
-| 2 | **21 Dec** · Video 3: Starbucks menu explained | **24 Dec** · Video 4: 3 holiday café drinks at home | Coffee Culture Ep-1, Ep-2 |
+| 2 | **21 Dec** · Video 3: How to steam milk (silky microfoam) | **24 Dec** · Video 4: 3 holiday café drinks at home | Barista Academy Ep-3 · Coffee Culture Ep-1 |
 | 3 | **28 Dec** · Video 5: Arabica vs Robusta taste test | **31 Dec** · Video 6: The history of coffee | Bean to Cup Ep-1, Ep-2 |
-| 4 | **4 Jan** · Video 7: Latte art for beginners | **7 Jan** · Video 8: Barista interview questions | Barista Academy Ep-3 · Barista Career Ep-1 |
-| 5 | **11 Jan** · Video 9: Why is coffee so expensive? | **14 Jan** · Video 10: decided from the analytics (see the end of this file) | Coffee Industry Ep-1 |
+| 4 | **4 Jan** · Video 7: Latte art for beginners | **7 Jan** · Video 8: Barista interview questions | Barista Academy Ep-4 · Barista Career Ep-1 |
+| 5 | **11 Jan** · Video 9: Barista workflow: faster drinks, same quality | **14 Jan** · Video 10: decided from the analytics (see the end of this file) | Barista Academy Ep-5 |
 
 "Video N" is the upload order. **Video 1 = the Day 1 video** that's already finished (`03-`, `04-`, `05-`, `06-` files). To start the next one, just say **"Video 2"** (or the topic).
 
@@ -60,21 +60,22 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 
 ## WEEK 2 · HOLIDAY COFFEE & CAFÉ CULTURE (Coffee Culture)
 
-### Video 3 · Mon 21 Dec · Starbucks menu explained
-- **Topic:** How the Starbucks menu works: sizes, drink names, how to order and customise (educational, not sponsored)
-- **Title:** Starbucks Menu Explained by a Professional Barista (Sizes, Drinks & How to Order)
-- **Thumbnail:** ORDER LIKE A PRO · cups lined up by size · COFFEE CULTURE | EP-1
-- **Length:** 7 min
-- **Hook:** "Venti hot and venti iced are not the same size. That's just one of the menu secrets most customers never notice."
-- **Film:** the cup sizes lined up, a few popular drinks being made, you at the bar. Use your own graphics, not their logo, as the main design.
-- **Keywords:** how to order coffee (37.2k/mo), how to order coffee in cafe (21.4k/mo), starbucks sizes, starbucks drinks explained, how to be a starbucks barista (4.6k/mo, competition 24)
-- **CTA:** "What's your go-to Starbucks order? I'll tell you how to make it at home."
-- **Accuracy note:** Check the current sizes and menu for Kuwait on the official Starbucks website before recording, because menus differ by country and season. Also check your employer's rules on filming and talking about the company on social media.
+### Video 3 · Mon 21 Dec · How to steam milk (silky microfoam) · Barista Academy Ep-3
+*(Replaces the Starbucks menu video, at Sunil's request on 14 Dec: the channel stays on barista training, not chain menus or market topics.)*
+- **Topic:** Steaming milk step by step: cold milk and a cold pitcher, how much milk, stretching (adding air) vs texturing (rolling), the right temperature, polishing the milk, and the common mistakes (big bubbles, screaming wand, burnt milk). Includes how much air for a flat white, a latte or a cappuccino, so it follows straight on from Video 2.
+- **Title:** How to Steam Milk Like a Barista (Silky Microfoam Step by Step) | Barista Academy Ep. 3
+- **Thumbnail:** SILKY vs BUBBLY · two pitchers side by side · BARISTA ACADEMY | EP-3
+- **Length:** 6–7 min
+- **Hook:** "Same milk, same machine. One pitcher is full of big bubbles, the other looks like wet paint. The difference is the first three seconds."
+- **Film:** close-ups of the steam wand tip at the surface (the "paper-tearing" sound), the whirlpool, a thermometer or your hand on the pitcher, bad vs good milk side by side, a pour into a cup. Your manual steam wand clips work well.
+- **Keywords to check with vidIQ before recording:** how to steam milk, steaming milk for latte art, microfoam, milk frothing for cappuccino
+- **CTA:** "Show me your milk! Describe your foam in the comments and I'll tell you what to change."
+- **Accuracy note:** say temperatures as a range (about 55–65 °C), not one exact number, and note that oat and other plant milks behave differently.
 
 ### Video 4 · Thu 24 Dec · 3 holiday café drinks at home
 - **Topic:** Peppermint mocha, gingerbread latte, and a spiced cinnamon-cardamom latte with a nod to Gulf qahwa spices, made properly at home
 - **Title:** 3 Holiday Coffee Drinks You Can Make at Home (Barista Recipes)
-- **Thumbnail:** CAFÉ DRINKS AT HOME · 3 drinks side by side · COFFEE CULTURE | EP-2
+- **Thumbnail:** CAFÉ DRINKS AT HOME · 3 drinks side by side · COFFEE CULTURE | EP-1
 - **Length:** 6–7 min
 - **Hook:** "No espresso machine? No problem. Three holiday drinks that taste like your favourite café, and one works with a French press."
 - **Film:** filmed at home: ingredients flat-lay, making each syrup, milk, the finished drinks, a tasting
@@ -114,7 +115,7 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 ### Video 7 · Mon 4 Jan · Latte art for beginners
 - **Topic:** Milk steaming (stretching, texturing, temperature), cup position and pour height, through to your first heart
 - **Title:** Latte Art for Beginners: Perfect Milk Steaming to Your First Heart
-- **Thumbnail:** YOUR FIRST HEART · blob ❌ vs heart ✅ · BARISTA ACADEMY | EP-3
+- **Thumbnail:** YOUR FIRST HEART · blob ❌ vs heart ✅ · BARISTA ACADEMY | EP-4
 - **Length:** 7–8 min
 - **Hook:** "90% of latte art happens before you pour, in the steam wand. Fix the milk and the heart almost draws itself."
 - **Film:** ⚠️ **this needs a manual steam wand.** If your bar steams milk automatically, film at home or at a friend's café. Shots: the wand position close up, the milk before and after, slow-motion pours, a bad pour and a good pour.
@@ -134,18 +135,18 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 
 ---
 
-## BRIDGE INTO NEXT MONTH · COFFEE INDUSTRY
+## BRIDGE INTO NEXT MONTH · BARISTA ACADEMY
 
-### Video 9 · Mon 11 Jan · Why is coffee so expensive?
-- **Topic:** Weather in producing countries, futures markets, shipping, café costs (rent, milk, wages), and what it means for coffee lovers
-- **Title:** Why Is Coffee So Expensive Now? A Barista Explains
-- **Thumbnail:** WHY SO EXPENSIVE? · a latte with a price tag · COFFEE INDUSTRY | EP-1
-- **Length:** 7 min
-- **Hook:** "Your latte costs more than it did a few years ago, and it's not just your café's fault. Here's where the money really goes."
-- **Film:** you at the bar for the intro and outro; the rest is charts, maps of Brazil and Vietnam, and a café cost breakdown
-- **Keywords:** why is coffee so expensive (28.6k/mo, **+46%**), coffee prices, coffee price increase
-- **CTA:** "How much does a latte cost where you live? Comment your city and price."
-- **Accuracy note:** Current price figures come from a dated source (ICE coffee futures, International Coffee Organization reports or major financial news), with the source and date shown on screen. No prices from memory.
+### Video 9 · Mon 11 Jan · Barista workflow: faster drinks, same quality · Barista Academy Ep-5
+*(Replaces "Why is coffee so expensive?": market and price topics are off the plan; the channel stays on barista training.)*
+- **Topic:** How a barista works fast without rushing: station setup, the order of steps for a milk drink, steaming while the shot runs, keeping the wand and the bar clean, and handling three drinks at once
+- **Title:** How Baristas Work Fast (Without Ruining the Coffee) | Barista Academy Ep. 5
+- **Thumbnail:** SLOW ❌ vs SMOOTH ✅ · your bar during a rush · BARISTA ACADEMY | EP-5
+- **Length:** 6–7 min
+- **Hook:** "During a rush, a good barista doesn't move faster. They move less. Here's the order of steps that saves the most time."
+- **Film:** a wide shot of your bar during a busy moment (with permission), close-ups of the steps, a timer on screen
+- **Keywords to check with vidIQ before recording:** barista workflow, how to be a faster barista, barista tips for beginners
+- **CTA:** "Baristas: what's your best speed tip? Share it in the comments."
 
 ### Video 10 · Thu 14 Jan · picked from the analytics
 Choose from the list below on **10 Jan**, based on what got the most searches, comments and views in the first four weeks.
@@ -157,10 +158,10 @@ Choose from the list below on **10 Jan**, based on what got the most searches, c
 | | Videos | Release days |
 |---|---|---|
 | Week 1: Espresso Masterclass | 2 | Mon 14, Thu 17 Dec |
-| Week 2: Holiday & Café Culture | 2 | Mon 21, Thu 24 Dec |
+| Week 2: Steaming milk + holiday drinks | 2 | Mon 21, Thu 24 Dec |
 | Week 3: Bean to Cup | 2 | Mon 28, Thu 31 Dec |
 | Week 4: Barista Bootcamp | 2 | Mon 4, Thu 7 Jan |
-| Bridge: Coffee Industry | 1 (+1) | Mon 11 (+ Thu 14) Jan |
+| Bridge: Barista Academy | 1 (+1) | Mon 11 (+ Thu 14) Jan |
 | **Total** | **9 long videos (10 with the analytics pick)** | **Every Mon & Thu, 16:00 GMT+3** |
 
 ### Weekly check (every Sunday, 10 minutes)
