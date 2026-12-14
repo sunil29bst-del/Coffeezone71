@@ -5,7 +5,7 @@ description: Produce and publish a Coffee Zone long-form YouTube video (16:9, 4�
 
 # Coffee Zone · long-form production
 
-Turns a script (from `coffee-longform-package`) plus Sunil's footage into a finished, honest, upload-ready video. The Day 1 video (*How to Dial In Espresso*) was made exactly this way — `references/day1-project.json` is the full worked example and `references/lessons.md` lists what went wrong the first time. Read lessons.md before starting.
+Turns a script (from `coffee-longform-package`) plus Sunil's footage into a finished, honest, upload-ready video. The Day 1 video (*How to Dial In Espresso*) was made exactly this way — `references/day1-project.json` (and `references/video2-project.json`, a drinks explainer mixing his clips, photos and Pexels stock) are full worked examples and `references/lessons.md` lists what went wrong the first time. Read lessons.md before starting.
 
 Tools: Bash (ffmpeg, ffprobe, Python + Pillow, Inter fonts at `/usr/share/fonts/opentype/inter/`), vidIQ MCP tools (voice-over, B-roll search, music), SendUserFile. Work in `production/dayN/` inside the Coffeezone71 repo — that folder is git-ignored (large media); commit only text deliverables to `youtube-strategy/`.
 
@@ -35,7 +35,7 @@ For each upload: `ffprobe` (size, fps, duration, audio) and a contact sheet (`fp
 Write `project.json` (schema at the top of `scripts/edit_video.py`; copy the structure of `references/day1-project.json`):
 - one **segment per voice line**; clip lengths are relative and get scaled to fill the line + pause;
 - change picture every ~3–6 s; Sunil's real footage for anything presented as his, stock for generic technique;
-- overlays: `lower_third` for step titles, `badge` for verdicts (SOUR / BALANCED), `panel` (rows revealed one by one by repeating it with `revealed` 0…n) and `slider` for explainers over a blurred background (`"blur": true`), `x` for mistakes;
+- overlays: `lower_third` for step titles, `badge` for verdicts (SOUR / BALANCED), `panel` (rows revealed one by one by repeating it with `revealed` 0…n; more than 4 rows or `"compact": true` → one line per row, up to ~8) and `slider` for explainers over a blurred background (`"blur": true`), `x` for mistakes;
 - label illustrative numbers on screen ("EXAMPLE DIAL-IN") when the shot isn't his;
 - `section_ends` = lines after which a section changes (longer pause); `end_screen` 20 s; `chapters` = segment index → name; `captions` = spoken text per line (makes the SRT).
 

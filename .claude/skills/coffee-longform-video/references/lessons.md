@@ -10,3 +10,12 @@
 8. **Thumbnail:** the first version let Sunil's photo cover the "good" cup; the fix was a narrower person panel and the cups scaled into a 1540 px sharp panel over a blurred fill. His grimace while tasting a sour shot makes a strong reaction face.
 9. **Credits used for Day 1:** voice-over 70, line fixes 14, B-roll 6, music 25, keyword research 25. Report spend each time.
 10. **Descriptions:** use real video IDs from `data/videos.json` for watch-next links; a placeholder ID slipped in once and had to be replaced.
+
+# Lessons from Video 2 (Every espresso drink explained, Dec 2026)
+
+11. **Ask which cup is which drink** before writing captions: Sunil's tall mug = latte, wide heart cup = flat white, and the clear Starbucks cup was a cappuccino poured over to *show the foam level* (not an iced drink). One AskUserQuestion round settled it.
+12. **Rewrite lines the footage can't show** before generating the voice: the "lift the cappuccino" test became "pour a cappuccino into a clear cup and look how much is foam"; "all 8 side by side" became a lineup graphic (he only had 4 drinks in the lineup).
+13. **People in photos:** a colleague appeared in one photo; ask before showing anyone else (he agreed).
+14. **Stock that worked** for drinks he couldn't film: crema close-up, espresso dripping, hot water into a mug + espresso into a cup (Americano), espresso over chocolate (mocha), whipped-cream drink, latte-art pours, café counter/menu (teaser). Avoid tea/pour-over/filter clips for espresso drinks.
+15. `panel` overlays with more than 4 rows (or `"compact": true`) draw one line per row (label + description), up to ~8 rows.
+16. Credits for Video 2: voice-over 70, B-roll 7 searches (7), music reused (0).

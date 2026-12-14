@@ -1,0 +1,1456 @@
+{
+ "name": "CoffeeZone_Video2_Espresso_Drinks_Explained",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "These two drinks have the same espresso and the same milk. One is a latte. One is a flat white. Can you tell which is which?",
+  "Most people can't, and honestly, a lot of cafés mix them up too. By the end of this video, you'll know eight espresso drinks just by looking at them.",
+  "And stay to the end, because I'll show you a simple trick that tells you what's in almost any cup.",
+  "I'm Sunil, a professional barista, and this is Coffee Zone. Welcome to Barista Academy, Episode 2.",
+  "Last time, we learned how to dial in espresso. Today we build on it, because almost every drink on a café menu starts with that same shot.",
+  "Here's the secret. Most café drinks are made from just three things: espresso, steamed milk and milk foam. What changes is how much of each, and the size of the cup.",
+  "Let's start with the base. An espresso is a small, concentrated coffee, made by pushing hot water through finely ground coffee under pressure.",
+  "A double shot is usually around thirty-six grams in the cup. Strong, rich, with a golden layer of crema on top. Everything else is built on this.",
+  "Number two, the Americano. Espresso plus hot water. No milk at all.",
+  "You get a bigger, longer cup with the flavour of espresso, but lighter in body. There's a popular story that it was named after American soldiers in Italy who added water to their espresso. It's a nice story, but nobody can prove it.",
+  "Barista tip: if the water goes in first and the espresso goes on top, many cafés call that a long black. It keeps more of the crema.",
+  "Number three, the espresso macchiato. Macchiato means \"marked\" or \"stained\" in Italian.",
+  "It's an espresso marked with a small spoonful of milk foam. Tiny cup, strong taste, just a touch of softness.",
+  "Careful, though. On many coffee chain menus, a macchiato is a completely different drink: a tall, milky drink with the espresso poured on top, like a caramel macchiato. Same name, very different cup.",
+  "Number four, the cortado. Cortado comes from the Spanish word for \"cut\". The espresso is cut with about the same amount of warm steamed milk.",
+  "Very little foam, usually served in a small glass of around one hundred and twenty to one hundred and fifty millilitres. Smooth, but you still taste the coffee first.",
+  "Number five, the flat white. Both Australia and New Zealand say they invented it, and coffee people still argue about it.",
+  "It's a double espresso, often a shorter, stronger shot called a ristretto, with steamed milk and a very thin, silky layer of microfoam. The top is flat and glossy, perfect for latte art. The cup is usually around one hundred and fifty to one hundred and eighty millilitres.",
+  "Less milk than a latte means the coffee flavour comes through stronger. That's the whole difference.",
+  "Number six, the cappuccino. Same espresso, but now the milk has much more foam.",
+  "A traditional cappuccino is often described as one third espresso, one third milk and one third foam. Today most cafés use a bit more milk, but you should still see a thick, airy cap of foam, about one to two centimetres.",
+  "Here's an easy way to see it. Pour a cappuccino into a clear cup, and look how much of it is foam.",
+  "Number seven, the caffè latte. Latte simply means \"milk\" in Italian, so if you order just a \"latte\" in Italy, you might get a glass of milk.",
+  "It's espresso with plenty of steamed milk and a thin layer of foam, about one centimetre, in a bigger cup, usually two hundred and forty millilitres or more. It's the mildest, creamiest drink on the list.",
+  "So, latte or flat white? Same ingredients. The latte has more milk and a little more foam, so the coffee tastes softer.",
+  "And number eight, the mocha. Take a latte and add chocolate sauce, often with whipped cream on top.",
+  "Coffee plus chocolate. It's a great first drink for people who don't love the taste of coffee yet.",
+  "So here's the whole family, from the smallest and strongest to the biggest and mildest.",
+  "Now, the trick I promised. When you see any cup, ask two questions. How big is the cup? That tells you how much milk. And how thick is the foam? That tells you which drink.",
+  "Small and no milk: an espresso or a macchiato. A small glass with a little foam: a cortado. Medium with thin foam: a flat white. Medium with thick foam: a cappuccino. Big with thin foam: a latte.",
+  "One more thing: every café has its own recipes and cup sizes, so use this as a guide, not a rulebook.",
+  "Now it's your turn. Which drink do you order most? And if you're a barista, which two drinks do customers mix up the most? Tell me in the comments.",
+  "On Monday, we go behind the menu of the world's most famous coffee chain: how the Starbucks menu really works, and how to order like a pro.",
+  "If this helped, subscribe and turn on notifications so you don't miss the next episode. I'm Sunil, and I'll see you behind the bar."
+ ],
+ "section_ends": [
+  2,
+  5,
+  7,
+  10,
+  13,
+  15,
+  18,
+  21,
+  24,
+  26,
+  27,
+  30
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "sources": {
+  "c01": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f78d53c6-219899.mp4",
+  "c02": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7e928730-219898.mp4",
+  "c03": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e3671f31-219897.mp4",
+  "c04": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/581ea911-219887.mp4",
+  "c05": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/513ad2dc-219886.mp4",
+  "c06": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/684b6c77-219885.mp4",
+  "c07": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/b1248fc7-219884.mp4",
+  "c08": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/5eaad04f-219881.mp4",
+  "c09": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/4ff2a64e-219880.mp4",
+  "c10": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/054c7e49-219879.mp4",
+  "c11": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/c2807e3f-219878.mp4",
+  "c12": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7f82146f-219875.mp4",
+  "c13": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/99c18fea-219872.mp4",
+  "P1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/fd9ae7c6-image.jpg",
+  "P2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/39f79a5e-image.jpg",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "P4": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/ce95ea9c-image.jpg",
+  "P5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/61751e14-image.jpg",
+  "T1": "/home/user/Coffeezone71/youtube-strategy/thumbnails/day1/CoffeeZone_Day1_thumbnail_1920x1080.jpg",
+  "s01": "stock/s01.mp4",
+  "s02": "stock/s02.mp4",
+  "s03": "stock/s03.mp4",
+  "s04": "stock/s04.mp4",
+  "s05": "stock/s05.mp4",
+  "s06": "stock/s06.mp4",
+  "s07": "stock/s07.mp4",
+  "s08": "stock/s08.mp4",
+  "s09": "stock/s09.mp4",
+  "s10": "stock/s10.mp4",
+  "s11": "stock/s11.mp4",
+  "s12": "stock/s12.mp4",
+  "s13": "stock/s13.mp4",
+  "s14": "stock/s14.mp4",
+  "s15": "stock/s15.mp4",
+  "s16": "stock/s16.mp4"
+ },
+ "overlays": {
+  "t_hook": {
+   "type": "lower_third",
+   "title": "LATTE or FLAT WHITE?",
+   "sub": "Same espresso. Same milk.",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_8": {
+   "type": "lower_third",
+   "title": "8 ESPRESSO DRINKS",
+   "sub": "know them just by looking",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_trick": {
+   "type": "lower_third",
+   "title": "STAY TO THE END",
+   "sub": "the 2-question trick",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Professional Barista · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BARISTA ACADEMY · EP. 2",
+   "sub": "Every espresso drink explained",
+   "color": "amber",
+   "pos": "top"
+  },
+  "t_prev": {
+   "type": "lower_third",
+   "title": "EP. 1: DIAL IN ESPRESSO",
+   "sub": "every drink starts with this shot",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n_espresso": {
+   "type": "lower_third",
+   "title": "1 · ESPRESSO",
+   "sub": "small · concentrated · the base",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_espresso": {
+   "type": "lower_third",
+   "title": "ESPRESSO",
+   "sub": "double ≈ 36 g in the cup · no milk",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n_americano": {
+   "type": "lower_third",
+   "title": "2 · AMERICANO",
+   "sub": "espresso + hot water · no milk",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_story": {
+   "type": "lower_third",
+   "title": "A POPULAR STORY",
+   "sub": "American soldiers in Italy? Nobody can prove it.",
+   "color": "brown",
+   "pos": "bl"
+  },
+  "n_macchiato": {
+   "type": "lower_third",
+   "title": "3 · ESPRESSO MACCHIATO",
+   "sub": "macchiato = \"marked\" in Italian",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_macchiato": {
+   "type": "lower_third",
+   "title": "ESPRESSO MACCHIATO",
+   "sub": "espresso + a spoon of foam · tiny cup",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n_cortado": {
+   "type": "lower_third",
+   "title": "4 · CORTADO",
+   "sub": "cortado = \"cut\" in Spanish · ≈ 1 : 1",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_cortado": {
+   "type": "lower_third",
+   "title": "CORTADO",
+   "sub": "little foam · small glass ≈ 120–150 ml",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n_flat": {
+   "type": "lower_third",
+   "title": "5 · FLAT WHITE",
+   "sub": "Australia or New Zealand? Still argued.",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_flat": {
+   "type": "lower_third",
+   "title": "FLAT WHITE",
+   "sub": "double / ristretto · thin microfoam · ≈ 150–180 ml",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_less": {
+   "type": "lower_third",
+   "title": "LESS MILK = STRONGER COFFEE",
+   "sub": "flat white vs latte",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n_capp": {
+   "type": "lower_third",
+   "title": "6 · CAPPUCCINO",
+   "sub": "same espresso · much more foam",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_third": {
+   "type": "lower_third",
+   "title": "TRADITIONAL: ⅓ · ⅓ · ⅓",
+   "sub": "espresso · milk · foam",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_today": {
+   "type": "lower_third",
+   "title": "TODAY",
+   "sub": "a bit more milk · foam cap ≈ 1–2 cm",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_clear": {
+   "type": "lower_third",
+   "title": "SEE THE FOAM",
+   "sub": "a cappuccino poured into a clear cup",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n_latte": {
+   "type": "lower_third",
+   "title": "7 · CAFFÈ LATTE",
+   "sub": "latte = \"milk\" in Italian",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_latte": {
+   "type": "lower_third",
+   "title": "LATTE",
+   "sub": "lots of milk · foam ≈ 1 cm · 240 ml +",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n_mocha": {
+   "type": "lower_third",
+   "title": "8 · MOCHA",
+   "sub": "latte + chocolate sauce",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_mocha": {
+   "type": "lower_third",
+   "title": "COFFEE + CHOCOLATE",
+   "sub": "often topped with whipped cream",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_2q": {
+   "type": "lower_third",
+   "title": "THE 2-QUESTION TRICK",
+   "sub": "How big is the cup? · How thick is the foam?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_guide": {
+   "type": "lower_third",
+   "title": "A GUIDE, NOT A RULEBOOK",
+   "sub": "every café has its own recipes & sizes",
+   "color": "brown",
+   "pos": "bl"
+  },
+  "l_comment": {
+   "type": "lower_third",
+   "title": "TELL ME IN THE COMMENTS",
+   "sub": "Which drink do you order most?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT · MONDAY",
+   "sub": "How the Starbucks menu really works",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "new episodes every Monday & Thursday",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "b_latte": {
+   "type": "badge",
+   "text": "LATTE",
+   "color": "brown",
+   "at": [
+    0.5,
+    0.13
+   ]
+  },
+  "b_flat": {
+   "type": "badge",
+   "text": "FLAT WHITE",
+   "color": "green",
+   "at": [
+    0.5,
+    0.13
+   ]
+  },
+  "x": {
+   "type": "x"
+  },
+  "g1_1": {
+   "type": "panel",
+   "title": "3 INGREDIENTS",
+   "rows": [
+    [
+     "ESPRESSO",
+     "the coffee base",
+     "brown"
+    ],
+    [
+     "STEAMED MILK",
+     "warm, smooth, sweet",
+     "cream"
+    ],
+    [
+     "MILK FOAM",
+     "light, airy cap",
+     "amber"
+    ]
+   ],
+   "revealed": 1
+  },
+  "g1_2": {
+   "type": "panel",
+   "title": "3 INGREDIENTS",
+   "rows": [
+    [
+     "ESPRESSO",
+     "the coffee base",
+     "brown"
+    ],
+    [
+     "STEAMED MILK",
+     "warm, smooth, sweet",
+     "cream"
+    ],
+    [
+     "MILK FOAM",
+     "light, airy cap",
+     "amber"
+    ]
+   ],
+   "revealed": 2
+  },
+  "g1_3": {
+   "type": "panel",
+   "title": "3 INGREDIENTS",
+   "rows": [
+    [
+     "ESPRESSO",
+     "the coffee base",
+     "brown"
+    ],
+    [
+     "STEAMED MILK",
+     "warm, smooth, sweet",
+     "cream"
+    ],
+    [
+     "MILK FOAM",
+     "light, airy cap",
+     "amber"
+    ]
+   ],
+   "revealed": 3
+  },
+  "g3": {
+   "type": "panel",
+   "title": "AMERICANO vs LONG BLACK",
+   "rows": [
+    [
+     "AMERICANO",
+     "espresso first, then hot water",
+     "brown"
+    ],
+    [
+     "LONG BLACK",
+     "hot water first, espresso on top",
+     "amber"
+    ]
+   ]
+  },
+  "g3_1": {
+   "type": "panel",
+   "title": "AMERICANO vs LONG BLACK",
+   "rows": [
+    [
+     "AMERICANO",
+     "espresso first, then hot water",
+     "brown"
+    ],
+    [
+     "LONG BLACK",
+     "hot water first, espresso on top",
+     "amber"
+    ]
+   ],
+   "revealed": 1
+  },
+  "g4": {
+   "type": "panel",
+   "title": "SAME NAME, DIFFERENT CUP",
+   "rows": [
+    [
+     "ESPRESSO MACCHIATO",
+     "espresso + a spoon of foam · tiny cup",
+     "brown"
+    ],
+    [
+     "CHAIN-MENU MACCHIATO",
+     "tall milky drink · espresso on top",
+     "amber"
+    ]
+   ]
+  },
+  "g4_1": {
+   "type": "panel",
+   "title": "SAME NAME, DIFFERENT CUP",
+   "rows": [
+    [
+     "ESPRESSO MACCHIATO",
+     "espresso + a spoon of foam · tiny cup",
+     "brown"
+    ],
+    [
+     "CHAIN-MENU MACCHIATO",
+     "tall milky drink · espresso on top",
+     "amber"
+    ]
+   ],
+   "revealed": 1
+  },
+  "g9": {
+   "type": "panel",
+   "title": "SMALL & STRONG  →  BIG & MILD",
+   "rows": [
+    [
+     "ESPRESSO",
+     "no milk",
+     "brown"
+    ],
+    [
+     "AMERICANO",
+     "+ hot water",
+     "brown"
+    ],
+    [
+     "MACCHIATO",
+     "+ a spoon of foam",
+     "brown"
+    ],
+    [
+     "CORTADO",
+     "≈ 1 : 1 milk",
+     "amber"
+    ],
+    [
+     "FLAT WHITE",
+     "thin microfoam",
+     "amber"
+    ],
+    [
+     "CAPPUCCINO",
+     "thick foam cap",
+     "amber"
+    ],
+    [
+     "LATTE",
+     "lots of milk",
+     "cream"
+    ],
+    [
+     "MOCHA",
+     "latte + chocolate",
+     "cream"
+    ]
+   ],
+   "compact": true
+  },
+  "g10_1": {
+   "type": "panel",
+   "title": "CUP SIZE + FOAM = YOUR DRINK",
+   "rows": [
+    [
+     "SMALL · NO MILK",
+     "espresso / macchiato",
+     "brown"
+    ],
+    [
+     "SMALL GLASS · LITTLE FOAM",
+     "cortado",
+     "amber"
+    ],
+    [
+     "MEDIUM · THIN FOAM",
+     "flat white",
+     "amber"
+    ],
+    [
+     "MEDIUM · THICK FOAM",
+     "cappuccino",
+     "green"
+    ],
+    [
+     "BIG · THIN FOAM",
+     "latte",
+     "cream"
+    ]
+   ],
+   "revealed": 1,
+   "compact": true
+  },
+  "g10_2": {
+   "type": "panel",
+   "title": "CUP SIZE + FOAM = YOUR DRINK",
+   "rows": [
+    [
+     "SMALL · NO MILK",
+     "espresso / macchiato",
+     "brown"
+    ],
+    [
+     "SMALL GLASS · LITTLE FOAM",
+     "cortado",
+     "amber"
+    ],
+    [
+     "MEDIUM · THIN FOAM",
+     "flat white",
+     "amber"
+    ],
+    [
+     "MEDIUM · THICK FOAM",
+     "cappuccino",
+     "green"
+    ],
+    [
+     "BIG · THIN FOAM",
+     "latte",
+     "cream"
+    ]
+   ],
+   "revealed": 2,
+   "compact": true
+  },
+  "g10_3": {
+   "type": "panel",
+   "title": "CUP SIZE + FOAM = YOUR DRINK",
+   "rows": [
+    [
+     "SMALL · NO MILK",
+     "espresso / macchiato",
+     "brown"
+    ],
+    [
+     "SMALL GLASS · LITTLE FOAM",
+     "cortado",
+     "amber"
+    ],
+    [
+     "MEDIUM · THIN FOAM",
+     "flat white",
+     "amber"
+    ],
+    [
+     "MEDIUM · THICK FOAM",
+     "cappuccino",
+     "green"
+    ],
+    [
+     "BIG · THIN FOAM",
+     "latte",
+     "cream"
+    ]
+   ],
+   "revealed": 3,
+   "compact": true
+  },
+  "g10_4": {
+   "type": "panel",
+   "title": "CUP SIZE + FOAM = YOUR DRINK",
+   "rows": [
+    [
+     "SMALL · NO MILK",
+     "espresso / macchiato",
+     "brown"
+    ],
+    [
+     "SMALL GLASS · LITTLE FOAM",
+     "cortado",
+     "amber"
+    ],
+    [
+     "MEDIUM · THIN FOAM",
+     "flat white",
+     "amber"
+    ],
+    [
+     "MEDIUM · THICK FOAM",
+     "cappuccino",
+     "green"
+    ],
+    [
+     "BIG · THIN FOAM",
+     "latte",
+     "cream"
+    ]
+   ],
+   "revealed": 4,
+   "compact": true
+  },
+  "g10_5": {
+   "type": "panel",
+   "title": "CUP SIZE + FOAM = YOUR DRINK",
+   "rows": [
+    [
+     "SMALL · NO MILK",
+     "espresso / macchiato",
+     "brown"
+    ],
+    [
+     "SMALL GLASS · LITTLE FOAM",
+     "cortado",
+     "amber"
+    ],
+    [
+     "MEDIUM · THIN FOAM",
+     "flat white",
+     "amber"
+    ],
+    [
+     "MEDIUM · THICK FOAM",
+     "cappuccino",
+     "green"
+    ],
+    [
+     "BIG · THIN FOAM",
+     "latte",
+     "cream"
+    ]
+   ],
+   "revealed": 5,
+   "compact": true
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "c12",
+     1,
+     3
+    ],
+    [
+     "c13",
+     1,
+     3
+    ]
+   ],
+   "overlays": [
+    [
+     "t_hook",
+     0.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c13",
+     3.4,
+     3
+    ],
+    [
+     "c04",
+     0,
+     3.2
+    ]
+   ],
+   "overlays": [
+    [
+     "t_8",
+     3.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c04",
+     3,
+     3.4
+    ]
+   ],
+   "overlays": [
+    [
+     "t_trick",
+     0.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "P2",
+     0,
+     4
+    ],
+    [
+     "P1",
+     0,
+     3
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     4.2
+    ],
+    [
+     "t_ep",
+     0.3,
+     4.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "T1",
+     0,
+     3
+    ],
+    [
+     "c03",
+     0,
+     5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_prev",
+     0.3,
+     3.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c11",
+     0,
+     4.3
+    ],
+    [
+     "c10",
+     0,
+     5.4
+    ]
+   ],
+   "blur": true,
+   "overlays": [
+    [
+     "g1_1",
+     0.2,
+     4.2
+    ],
+    [
+     "g1_2",
+     4.2,
+     7.5
+    ],
+    [
+     "g1_3",
+     7.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c03",
+     1.5,
+     7.5
+    ]
+   ],
+   "overlays": [
+    [
+     "n_espresso",
+     0.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s01",
+     0,
+     5
+    ],
+    [
+     "s02",
+     0,
+     6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_espresso",
+     4.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s15",
+     0,
+     3
+    ],
+    [
+     "s03",
+     0,
+     3
+    ]
+   ],
+   "overlays": [
+    [
+     "n_americano",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s03",
+     3,
+     5
+    ],
+    [
+     "s12",
+     0,
+     6
+    ],
+    [
+     "s01",
+     2,
+     4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_story",
+     6.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s02",
+     4,
+     9
+    ]
+   ],
+   "blur": true,
+   "overlays": [
+    [
+     "g3_1",
+     0.3,
+     4.5
+    ],
+    [
+     "g3",
+     4.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c02",
+     0,
+     6.5
+    ]
+   ],
+   "overlays": [
+    [
+     "n_macchiato",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c02",
+     6.5,
+     4
+    ],
+    [
+     "c01",
+     0,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_macchiato",
+     1.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c01",
+     0,
+     4.4
+    ],
+    [
+     "c07",
+     6,
+     8
+    ]
+   ],
+   "blur": true,
+   "overlays": [
+    [
+     "g4_1",
+     0.3,
+     6
+    ],
+    [
+     "g4",
+     6,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c06",
+     0,
+     10
+    ]
+   ],
+   "overlays": [
+    [
+     "n_cortado",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c05",
+     0,
+     6.4
+    ],
+    [
+     "c06",
+     8.5,
+     2.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_cortado",
+     0.6,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c13",
+     0,
+     4.6
+    ],
+    [
+     "s10",
+     2,
+     4
+    ]
+   ],
+   "overlays": [
+    [
+     "n_flat",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s10",
+     6,
+     6
+    ],
+    [
+     "s09",
+     0,
+     5
+    ],
+    [
+     "c13",
+     0,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_flat",
+     5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c04",
+     4.2,
+     2.2
+    ],
+    [
+     "P3",
+     0,
+     3.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_less",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c11",
+     0,
+     3
+    ],
+    [
+     "c10",
+     0,
+     3.4
+    ]
+   ],
+   "overlays": [
+    [
+     "n_capp",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c09",
+     0,
+     12.9
+    ],
+    [
+     "c08",
+     0,
+     3.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_third",
+     0.6,
+     7.5
+    ],
+    [
+     "l_today",
+     7.8,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c07",
+     0,
+     8
+    ],
+    [
+     "P4",
+     0,
+     2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_clear",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c12",
+     0,
+     6.2
+    ],
+    [
+     "s08",
+     0,
+     5
+    ]
+   ],
+   "overlays": [
+    [
+     "n_latte",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s08",
+     8,
+     5
+    ],
+    [
+     "P5",
+     0,
+     4
+    ],
+    [
+     "c12",
+     2,
+     4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_latte",
+     3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c13",
+     1.5,
+     3
+    ],
+    [
+     "c12",
+     1.5,
+     3
+    ],
+    [
+     "c04",
+     3,
+     2.4
+    ]
+   ],
+   "overlays": [
+    [
+     "b_flat",
+     0.3,
+     3.2
+    ],
+    [
+     "b_latte",
+     3.6,
+     6.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s11",
+     2,
+     7
+    ]
+   ],
+   "overlays": [
+    [
+     "n_mocha",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s11",
+     30,
+     3
+    ],
+    [
+     "s07",
+     2,
+     5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_mocha",
+     2.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c04",
+     0,
+     6.4
+    ]
+   ],
+   "blur": true,
+   "overlays": [
+    [
+     "g9",
+     0.2,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "P4",
+     0,
+     4
+    ],
+    [
+     "c12",
+     2,
+     4
+    ],
+    [
+     "c05",
+     2,
+     4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_2q",
+     0.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c04",
+     0,
+     6.4
+    ],
+    [
+     "P3",
+     0,
+     6
+    ]
+   ],
+   "blur": true,
+   "overlays": [
+    [
+     "g10_1",
+     0.2,
+     3.6
+    ],
+    [
+     "g10_2",
+     3.6,
+     6.6
+    ],
+    [
+     "g10_3",
+     6.6,
+     9.4
+    ],
+    [
+     "g10_4",
+     9.4,
+     12.4
+    ],
+    [
+     "g10_5",
+     12.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "P2",
+     0,
+     5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_guide",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "P1",
+     0,
+     4
+    ],
+    [
+     "c06",
+     0,
+     4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_comment",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s13",
+     0,
+     4
+    ],
+    [
+     "s14",
+     4,
+     5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "P3",
+     0,
+     3.5
+    ],
+    [
+     "P2",
+     0,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_sub",
+     0.4,
+     null
+    ]
+   ]
+  }
+ ],
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Barista Academy"
+ },
+ "chapters": {
+  "0": "Latte or flat white?",
+  "3": "Intro: 3 ingredients",
+  "6": "1. Espresso",
+  "8": "2. Americano & long black",
+  "11": "3. Espresso macchiato",
+  "14": "4. Cortado",
+  "16": "5. Flat white",
+  "19": "6. Cappuccino",
+  "22": "7. Caffè latte",
+  "25": "8. Mocha",
+  "27": "All 8 side by side",
+  "28": "The 2-question trick",
+  "31": "Your turn & next episode"
+ }
+}

@@ -75,6 +75,15 @@ def draw_overlay(spec, path):
         d.rounded_rectangle([140, 110, W - 140, H - 110], 36, fill=(14, 9, 6, 215))
         d.text((210, 165), spec["title"], font=font("xb", 72), fill=COL["amber"])
         rh = (H - 500) / max(len(rows), 1)
+        if spec.get("compact") or len(rows) > 4:   # one line per row: label, then description to its right
+            rh = min(110, (H - 420) / max(len(rows), 1)); fl, fd = font("xb", 52), font("m", 40)
+            lw = max(d.textlength(r[0], font=fl) for r in rows) + 60
+            for i, (lab, desc, col) in enumerate(rows[:rev]):
+                yy = int(290 + i * rh)
+                d.rounded_rectangle([210, yy + 8, 234, yy + rh - 18], 8, fill=c(col))
+                d.text((270, yy + 8), lab, font=fl, fill="white")
+                d.text((270 + lw, yy + 18), desc, font=fd, fill=COL["cream"])
+            rows = []
         for i, (lab, desc, col) in enumerate(rows[:rev]):
             yy = int(300 + i * rh)
             d.rounded_rectangle([210, yy + 10, 240, yy + rh - 25], 10, fill=c(col))
