@@ -208,6 +208,38 @@ d.text((bx + lw / 2, (by0 + by1) // 2), l, font=fb, fill=(0,0,0), anchor="mm")
 d.text((bx + lw + rw / 2, (by0 + by1) // 2), r, font=fb, fill=(255,255,255), anchor="mm")
 save(img, "F_facebook_barista_academy_ep1")
 
+# ---------- G · vertical 9:16 version of F (Facebook reel / Shorts cover) ----------
+VW, VH = 1080, 1920
+img = ImageEnhance.Brightness(cover(cups, VW, VH).filter(ImageFilter.GaussianBlur(30))).enhance(.36).convert("RGBA")
+d = ImageDraw.Draw(img)
+d.rectangle([0, 0, VW, 84], fill=AMBER)
+d.text((VW//2, 42), "BARISTA LEARNING SERIES · EPISODE 1", font=font(40, "Black"), fill=DARK, anchor="mm")
+text(d, (VW//2, 120), "DIAL IN", font(190), CREAM, 12, anchor="ma")
+text(d, (VW//2, 310), "ESPRESSO", font(176), AMBER, 12, anchor="ma")
+tw, th, ty = 470, 430, 540
+lx, rx = 40, VW - 40 - tw - 12
+img.alpha_composite(tile(cover(sour, tw, th, .42, .55), tw, th, bcol=RED), (lx, ty))
+img.alpha_composite(tile(cover(good, tw, th, .5, .55), tw, th, bcol=GREEN), (rx, ty))
+d = ImageDraw.Draw(img)
+pill(d, (lx + 30, ty + th - 64, lx + tw - 18, ty + th + 6), RED, "BAD SHOT", font(50, "Black"), (255,255,255))
+pill(d, (rx + 30, ty + th - 64, rx + tw - 18, ty + th + 6), GREEN, "GOOD SHOT", font(50, "Black"), (255,255,255))
+d.rounded_rectangle([40, 1010, VW - 40, 1086], 38, fill=(0,0,0,210), outline=AMBER, width=4)
+d.text((VW//2, 1048), "DOSE · RATIO · PUCK PREP · TIME · GRIND", font=font(38, "ExtraBold"), fill=CREAM, anchor="mm")
+g = person("grim_cut.png", 760); shadow_paste(img, g, (-110, VH - g.height + 20))
+u = person("up_cut.png", 760); shadow_paste(img, u, (VW - u.width + 120, VH - u.height + 20))
+d = ImageDraw.Draw(img)
+mark(d, (120, 1180), 62, False); mark(d, (VW - 120, 1180), 62, True)
+fb = font(46, "Black"); l = "BARISTA ACADEMY"; r = "EP-1"
+lw = d.textlength(l, font=fb) + 64; rw = d.textlength(r, font=fb) + 56
+bx = (VW - lw - rw) // 2; by0, by1 = VH - 150, VH - 62
+d.rounded_rectangle([bx - 5, by0 - 5, bx + lw + rw + 5, by1 + 5], 49, fill=CREAM)
+d.rounded_rectangle([bx, by0, bx + lw + rw, by1], 44, fill=AMBER)
+d.rounded_rectangle([bx + lw, by0, bx + lw + rw, by1], 44, fill=RED)
+d.rectangle([bx + lw, by0, bx + lw + 44, by1], fill=RED)
+d.text((bx + lw / 2, (by0 + by1) // 2), l, font=fb, fill=(0,0,0), anchor="mm")
+d.text((bx + lw + rw / 2, (by0 + by1) // 2), r, font=fb, fill=(255,255,255), anchor="mm")
+img.convert("RGB").save(os.path.join(OUT, "G_vertical_9x16_barista_academy_ep1_1080x1920.jpg"), quality=92)
+
 # ---------- overview sheet ----------
 names = ["A_sour_to_perfect", "B_goal_numbers", "C_sour_fix_grind", "D_five_steps"]
 sheet = Image.new("RGB", (2 * 640 + 30, 2 * 360 + 30), (255,255,255))
