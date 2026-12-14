@@ -19,6 +19,7 @@ export const site = {
   social: [
     { name: "YouTube", handle: "@Coffeezone71", url: "https://www.youtube.com/@coffeezone71" },
     { name: "Instagram", handle: "@barista.sunil", url: "https://www.instagram.com/barista.sunil" },
+    { name: "TikTok", handle: "@barista.sunil", url: "https://www.tiktok.com/@barista.sunil" },
     { name: "Facebook", handle: "@barista.sunil", url: "https://www.facebook.com/barista.sunil" },
   ],
 };

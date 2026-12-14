@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const ways = [
   { title: "Business inquiries", text: "Coffee shops, roasters and equipment brands: consulting, menu development and content." },
-  { title: "Collaborations", text: "Sponsored videos, product reviews, YouTube and Instagram partnerships, and creator collabs." },
+  { title: "Collaborations", text: "Sponsored videos, product reviews, YouTube, Instagram and TikTok partnerships, and creator collabs." },
   { title: "Barista training", text: "One-to-one or team sessions on espresso, milk, latte art and bar workflow." },
 ];
 
