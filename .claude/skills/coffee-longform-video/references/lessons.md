@@ -23,3 +23,10 @@
 18. **"Remove the voice"** = mute the uploaded clips' own sound; only the AI voice-over and music play (the editor never maps clip audio).
 19. **Cinematic explainers:** `scripts/cup_anims.py` renders animated cup diagrams (layers filling, labels, brackets) timed to the voice line; `"split"` segments in `edit_video.py` show two shots side by side with labels. Sunil asked for both; use them for every comparison.
 20. Phone clips often carry 90° rotation metadata; `dims()` now swaps width/height so vertical clips get the blurred-fill frame.
+
+# Lessons from Video 3 (How to steam milk, Dec 2026)
+
+21. **Reuse earlier uploads first:** Sunil's older clips covered most steps: pouring milk from the carton (N5 0–3 s), wiping the wand with a cloth (N5 19–25 s), a purge burst (N6 3–5 s), a plant-milk steaming reel (N3, oat carton + top-down whirlpool), and the latte-art pour. Make contact sheets of every earlier upload before searching stock.
+22. `scripts/milk_anims.py` (built on cup_anims helpers) renders the steaming explainers: microfoam vs foam magnifiers, pitcher fill line, stretch / texture wand diagrams, how much air per drink, and thermometers (sweet spot, too hot). Draw ✕ marks as lines: Inter has no ✕ glyph.
+23. Short clips (3–4 s) in a long line are slowed by the editor to fill the segment; for a big-bubbles close-up this reads as a nice slow-motion.
+24. Voice-over pricing: 4,900 characters in 35 lines cost 70 credits (charged per 1,000 characters of the whole job, at a lower rate than the quoted maximum). Stock searches: 6 credits. Music reused from Video 2.

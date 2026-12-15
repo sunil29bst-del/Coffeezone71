@@ -1,0 +1,1352 @@
+{
+ "name": "CoffeeZone_Video3_How_To_Steam_Milk",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Same milk. Same machine. One pitcher is full of big, soapy bubbles. The other looks like wet paint.",
+  "The difference happens in the first few seconds of steaming, and once you hear it, you'll never forget it.",
+  "And stay to the end, because I'll show you how to rescue milk that came out a little bubbly, and when it's better to start again.",
+  "I'm Sunil, a professional barista, and this is Coffee Zone. Welcome to Barista Academy, Episode 3.",
+  "In the last episode, we saw that a flat white, a latte and a cappuccino are the same espresso with different milk. Today, you'll learn to make that milk yourself.",
+  "The goal is something baristas call microfoam: milk full of bubbles so tiny you can't see them. It's glossy, it pours smoothly, and it tastes sweeter and creamier than plain hot milk.",
+  "Step one: start cold. Use milk straight from the fridge, and if you can, a cold pitcher too.",
+  "Cold milk gives you more time to add air and build texture before it gets too hot. Warm milk rushes you.",
+  "How much milk? Fill the pitcher to just below where the spout begins, roughly a third to halfway. The milk grows as you add air, so leave it room.",
+  "For beginners, whole milk is the easiest to learn with. Its fat and protein make a creamy, stable foam. We'll talk about plant milks at the end.",
+  "Step two: purge the steam wand. Open it for a second or two into a cloth, to blow out the water sitting inside. Otherwise that water ends up in your milk.",
+  "Step three is the most important part: stretching. This is where you add air.",
+  "Put the tip of the wand just under the surface, a little off-centre, then open the steam fully.",
+  "Now listen. You want a gentle \"tss, tss\" sound, like paper tearing. That's air being pulled into the milk, a little at a time.",
+  "As the milk rises, lower the pitcher slowly, so the tip stays just under the surface.",
+  "How long do you stretch? It depends on the drink. For a flat white, just a few seconds, so the milk grows only a little. For a latte, a bit longer. For a cappuccino, the longest, because you want that thick cap of foam.",
+  "Here's the key rule: finish adding air while the milk is still cool, before the pitcher feels warm in your hand. Air added late makes stiff, dry foam that just sits on top.",
+  "Step four: texturing. Raise the pitcher a little, so the tip sinks just below the surface and the hissing stops.",
+  "Now the milk spins in a whirlpool. That spin breaks big bubbles into tiny ones and folds the foam into the milk. This is where it turns silky.",
+  "Step five: know when to stop. Most baristas aim for roughly fifty-five to sixty-five degrees Celsius.",
+  "No thermometer? Keep one hand on the side of the pitcher. When it's too hot to hold for more than a second or two, you're about there. Close the steam first, then take the wand out.",
+  "Go much hotter, above about seventy degrees, and the milk starts to taste cooked, loses its natural sweetness, and the foam starts to break down.",
+  "Step six: wipe the wand with a damp cloth straight away, and purge it again. Milk dries on a hot wand very quickly, and then it's much harder to clean.",
+  "Then polish the milk. Tap the pitcher on the counter once or twice to pop any surface bubbles, and swirl it in circles.",
+  "It should look shiny and smooth, like wet paint. Keep swirling until you pour, and pour soon, because the foam and milk start to separate as they sit.",
+  "Now, the three most common mistakes. Number one: big bubbles. The tip was too high, so it gulped big pockets of air. Keep it just under the surface, with a gentle sound, not a slurp.",
+  "Number two: a loud, high scream and almost no foam. The tip is too deep, so no air gets in. Bring it up until you hear that paper-tearing sound.",
+  "Number three: burnt milk. Once it's too hot, you can't undo it. Stop a little earlier, and always start with cold milk.",
+  "A quick word on plant milks. Oat, soy and almond milk all behave differently from dairy, and from each other. \"Barista\" versions usually foam best. Many need less air and a slightly lower temperature, so go gently and practise a few times.",
+  "And if your machine has an automatic steam wand, the basics still matter: cold milk, the right amount in the pitcher, and polishing before you pour.",
+  "Now, the rescue I promised. If your milk came out a little bubbly, tap the pitcher firmly two or three times, then swirl it hard. Small bubbles pop and blend back in. But if it's stiff like shaving foam, or it's too hot, don't fight it. Start again with fresh, cold milk.",
+  "So: cold milk, purge, stretch early with that paper-tearing sound, spin it in a whirlpool, stop around sixty, wipe the wand, and polish.",
+  "Now it's your turn. Show me your milk! Describe your foam in the comments, big bubbles, too thin or too stiff, and I'll tell you what to change.",
+  "In the next Barista Academy episode, we take this silky milk and pour your first latte art heart, step by step.",
+  "If this helped, subscribe and turn on notifications so you don't miss it. I'm Sunil, and I'll see you behind the bar."
+ ],
+ "section_ends": [
+  2,
+  5,
+  9,
+  10,
+  16,
+  18,
+  21,
+  24,
+  27,
+  29,
+  31
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "sources": {
+  "C1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7f1758df-220173.mp4",
+  "C2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a8f2f71b-220174.mp4",
+  "C3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/0eebf853-220176.mp4",
+  "C4": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/79b0827a-220177.mp4",
+  "T2": "/home/user/Coffeezone71/youtube-strategy/thumbnails/video2/CoffeeZone_Video2_thumbnail_v2_1920x1080.jpg",
+  "AFW": "/home/user/Coffeezone71/production/video2/anim/a_fw_latte.mp4",
+  "N3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/44c25a60-209333.mp4",
+  "N5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/606db215-191325.mp4",
+  "N6": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2217c5c4-191148.mp4",
+  "P2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/39f79a5e-image.jpg",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "P5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/61751e14-image.jpg",
+  "s01": "stock/s01.mp4",
+  "s02": "stock/s02.mp4",
+  "s03": "stock/s03.mp4",
+  "s04": "stock/s04.mp4",
+  "s05": "stock/s05.mp4",
+  "s06": "stock/s06.mp4",
+  "s07": "stock/s07.mp4",
+  "s08": "stock/s08.mp4",
+  "s09": "stock/s09.mp4",
+  "s10": "stock/s10.mp4",
+  "s11": "stock/s11.mp4",
+  "s12": "stock/s12.mp4",
+  "s13": "stock/s13.mp4",
+  "s14": "stock/s14.mp4",
+  "M_microfoam": "anim/m_microfoam.mp4",
+  "M_pitcher": "anim/m_pitcher.mp4",
+  "M_stretch": "anim/m_stretch.mp4",
+  "M_air": "anim/m_air.mp4",
+  "M_texture": "anim/m_texture.mp4",
+  "M_temp": "anim/m_temp.mp4",
+  "M_hot": "anim/m_hot.mp4"
+ },
+ "overlays": {
+  "t_hook": {
+   "type": "lower_third",
+   "title": "SAME MILK. SAME MACHINE.",
+   "sub": "big bubbles vs wet paint",
+   "color": "amber",
+   "pos": "top"
+  },
+  "t_first": {
+   "type": "lower_third",
+   "title": "THE FIRST FEW SECONDS",
+   "sub": "that's where the difference happens",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_end": {
+   "type": "lower_third",
+   "title": "STAY TO THE END",
+   "sub": "how to rescue bubbly milk",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Professional Barista · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BARISTA ACADEMY · EP. 3",
+   "sub": "How to steam silky microfoam",
+   "color": "amber",
+   "pos": "top"
+  },
+  "t_prev": {
+   "type": "lower_third",
+   "title": "EP. 2: ESPRESSO DRINKS EXPLAINED",
+   "sub": "same espresso · different milk",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n1": {
+   "type": "lower_third",
+   "title": "STEP 1 · START COLD",
+   "sub": "fridge-cold milk · a cold pitcher",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_cold": {
+   "type": "lower_third",
+   "title": "COLD MILK = MORE TIME",
+   "sub": "to add air and build texture",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_whole": {
+   "type": "lower_third",
+   "title": "WHOLE MILK",
+   "sub": "easiest to learn with · creamy, stable foam",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n2": {
+   "type": "lower_third",
+   "title": "STEP 2 · PURGE THE WAND",
+   "sub": "1–2 s into a cloth · blows out the water",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n3": {
+   "type": "lower_third",
+   "title": "STEP 3 · STRETCH",
+   "sub": "this is where you add air",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_tss": {
+   "type": "lower_third",
+   "title": "tss… tss…",
+   "sub": "like paper tearing = air going in",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_lower": {
+   "type": "lower_third",
+   "title": "LOWER THE PITCHER SLOWLY",
+   "sub": "keep the tip just under the surface",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_rule": {
+   "type": "lower_third",
+   "title": "THE KEY RULE",
+   "sub": "finish adding air while the milk is still cool",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_late": {
+   "type": "lower_third",
+   "title": "AIR ADDED LATE",
+   "sub": "= stiff, dry foam that sits on top",
+   "color": "red",
+   "pos": "bl"
+  },
+  "l_swirl": {
+   "type": "lower_third",
+   "title": "THE WHIRLPOOL",
+   "sub": "big bubbles → tiny ones · the milk turns silky",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_hand": {
+   "type": "lower_third",
+   "title": "NO THERMOMETER?",
+   "sub": "too hot to hold for 1–2 s ≈ about there",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_close": {
+   "type": "lower_third",
+   "title": "CLOSE THE STEAM FIRST",
+   "sub": "then take the wand out",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n6": {
+   "type": "lower_third",
+   "title": "STEP 6 · WIPE + PURGE",
+   "sub": "straight away, with a damp cloth",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_polish": {
+   "type": "lower_third",
+   "title": "POLISH THE MILK",
+   "sub": "tap once or twice · swirl in circles",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_paint": {
+   "type": "lower_third",
+   "title": "LIKE WET PAINT",
+   "sub": "keep swirling · pour soon",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "m1": {
+   "type": "lower_third",
+   "title": "MISTAKE 1 · BIG BUBBLES",
+   "sub": "tip too high → keep it just under the surface",
+   "color": "red",
+   "pos": "bl"
+  },
+  "m2": {
+   "type": "lower_third",
+   "title": "MISTAKE 2 · SCREAMING, NO FOAM",
+   "sub": "tip too deep → bring it up to the surface",
+   "color": "red",
+   "pos": "bl"
+  },
+  "m3": {
+   "type": "lower_third",
+   "title": "MISTAKE 3 · BURNT MILK",
+   "sub": "can't be undone → stop earlier, start cold",
+   "color": "red",
+   "pos": "bl"
+  },
+  "l_plant": {
+   "type": "lower_third",
+   "title": "PLANT MILKS",
+   "sub": "\"barista\" versions · less air · a bit cooler",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_auto": {
+   "type": "lower_third",
+   "title": "AUTOMATIC STEAM WAND?",
+   "sub": "cold milk · right amount · polish before you pour",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_rescue": {
+   "type": "lower_third",
+   "title": "THE RESCUE",
+   "sub": "tap firmly · swirl hard",
+   "color": "green",
+   "pos": "bl"
+  },
+  "l_restart": {
+   "type": "lower_third",
+   "title": "STIFF OR TOO HOT?",
+   "sub": "start again with fresh, cold milk",
+   "color": "red",
+   "pos": "bl"
+  },
+  "l_comment": {
+   "type": "lower_third",
+   "title": "SHOW ME YOUR MILK!",
+   "sub": "describe your foam in the comments",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "your first latte art heart",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "new Barista Academy episodes every week",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "x": {
+   "type": "x"
+  },
+  "g10_1": {
+   "type": "panel",
+   "title": "SILKY MILK CHECKLIST",
+   "rows": [
+    [
+     "COLD",
+     "fridge-cold milk & pitcher",
+     "cream"
+    ],
+    [
+     "PURGE",
+     "blow out the water",
+     "cream"
+    ],
+    [
+     "STRETCH EARLY",
+     "tss… tss… while it's cool",
+     "amber"
+    ],
+    [
+     "WHIRLPOOL",
+     "tip a little deeper",
+     "amber"
+    ],
+    [
+     "STOP 55–65 °C",
+     "too hot to hold ≈ done",
+     "green"
+    ],
+    [
+     "WIPE",
+     "damp cloth + purge",
+     "cream"
+    ],
+    [
+     "POLISH",
+     "tap · swirl · pour soon",
+     "green"
+    ]
+   ],
+   "revealed": 1,
+   "compact": true
+  },
+  "g10_2": {
+   "type": "panel",
+   "title": "SILKY MILK CHECKLIST",
+   "rows": [
+    [
+     "COLD",
+     "fridge-cold milk & pitcher",
+     "cream"
+    ],
+    [
+     "PURGE",
+     "blow out the water",
+     "cream"
+    ],
+    [
+     "STRETCH EARLY",
+     "tss… tss… while it's cool",
+     "amber"
+    ],
+    [
+     "WHIRLPOOL",
+     "tip a little deeper",
+     "amber"
+    ],
+    [
+     "STOP 55–65 °C",
+     "too hot to hold ≈ done",
+     "green"
+    ],
+    [
+     "WIPE",
+     "damp cloth + purge",
+     "cream"
+    ],
+    [
+     "POLISH",
+     "tap · swirl · pour soon",
+     "green"
+    ]
+   ],
+   "revealed": 2,
+   "compact": true
+  },
+  "g10_3": {
+   "type": "panel",
+   "title": "SILKY MILK CHECKLIST",
+   "rows": [
+    [
+     "COLD",
+     "fridge-cold milk & pitcher",
+     "cream"
+    ],
+    [
+     "PURGE",
+     "blow out the water",
+     "cream"
+    ],
+    [
+     "STRETCH EARLY",
+     "tss… tss… while it's cool",
+     "amber"
+    ],
+    [
+     "WHIRLPOOL",
+     "tip a little deeper",
+     "amber"
+    ],
+    [
+     "STOP 55–65 °C",
+     "too hot to hold ≈ done",
+     "green"
+    ],
+    [
+     "WIPE",
+     "damp cloth + purge",
+     "cream"
+    ],
+    [
+     "POLISH",
+     "tap · swirl · pour soon",
+     "green"
+    ]
+   ],
+   "revealed": 3,
+   "compact": true
+  },
+  "g10_4": {
+   "type": "panel",
+   "title": "SILKY MILK CHECKLIST",
+   "rows": [
+    [
+     "COLD",
+     "fridge-cold milk & pitcher",
+     "cream"
+    ],
+    [
+     "PURGE",
+     "blow out the water",
+     "cream"
+    ],
+    [
+     "STRETCH EARLY",
+     "tss… tss… while it's cool",
+     "amber"
+    ],
+    [
+     "WHIRLPOOL",
+     "tip a little deeper",
+     "amber"
+    ],
+    [
+     "STOP 55–65 °C",
+     "too hot to hold ≈ done",
+     "green"
+    ],
+    [
+     "WIPE",
+     "damp cloth + purge",
+     "cream"
+    ],
+    [
+     "POLISH",
+     "tap · swirl · pour soon",
+     "green"
+    ]
+   ],
+   "revealed": 4,
+   "compact": true
+  },
+  "g10_5": {
+   "type": "panel",
+   "title": "SILKY MILK CHECKLIST",
+   "rows": [
+    [
+     "COLD",
+     "fridge-cold milk & pitcher",
+     "cream"
+    ],
+    [
+     "PURGE",
+     "blow out the water",
+     "cream"
+    ],
+    [
+     "STRETCH EARLY",
+     "tss… tss… while it's cool",
+     "amber"
+    ],
+    [
+     "WHIRLPOOL",
+     "tip a little deeper",
+     "amber"
+    ],
+    [
+     "STOP 55–65 °C",
+     "too hot to hold ≈ done",
+     "green"
+    ],
+    [
+     "WIPE",
+     "damp cloth + purge",
+     "cream"
+    ],
+    [
+     "POLISH",
+     "tap · swirl · pour soon",
+     "green"
+    ]
+   ],
+   "revealed": 5,
+   "compact": true
+  },
+  "g10_6": {
+   "type": "panel",
+   "title": "SILKY MILK CHECKLIST",
+   "rows": [
+    [
+     "COLD",
+     "fridge-cold milk & pitcher",
+     "cream"
+    ],
+    [
+     "PURGE",
+     "blow out the water",
+     "cream"
+    ],
+    [
+     "STRETCH EARLY",
+     "tss… tss… while it's cool",
+     "amber"
+    ],
+    [
+     "WHIRLPOOL",
+     "tip a little deeper",
+     "amber"
+    ],
+    [
+     "STOP 55–65 °C",
+     "too hot to hold ≈ done",
+     "green"
+    ],
+    [
+     "WIPE",
+     "damp cloth + purge",
+     "cream"
+    ],
+    [
+     "POLISH",
+     "tap · swirl · pour soon",
+     "green"
+    ]
+   ],
+   "revealed": 6,
+   "compact": true
+  },
+  "g10_7": {
+   "type": "panel",
+   "title": "SILKY MILK CHECKLIST",
+   "rows": [
+    [
+     "COLD",
+     "fridge-cold milk & pitcher",
+     "cream"
+    ],
+    [
+     "PURGE",
+     "blow out the water",
+     "cream"
+    ],
+    [
+     "STRETCH EARLY",
+     "tss… tss… while it's cool",
+     "amber"
+    ],
+    [
+     "WHIRLPOOL",
+     "tip a little deeper",
+     "amber"
+    ],
+    [
+     "STOP 55–65 °C",
+     "too hot to hold ≈ done",
+     "green"
+    ],
+    [
+     "WIPE",
+     "damp cloth + purge",
+     "cream"
+    ],
+    [
+     "POLISH",
+     "tap · swirl · pour soon",
+     "green"
+    ]
+   ],
+   "revealed": 7,
+   "compact": true
+  }
+ },
+ "segments": [
+  {
+   "split": [
+    [
+     "C3",
+     0,
+     "BUBBLY"
+    ],
+    [
+     "C2",
+     4,
+     "SILKY"
+    ]
+   ],
+   "overlays": [
+    [
+     "t_hook",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C1",
+     16,
+     5.9
+    ]
+   ],
+   "overlays": [
+    [
+     "t_first",
+     0.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     38,
+     4
+    ],
+    [
+     "N3",
+     36.5,
+     3
+    ]
+   ],
+   "overlays": [
+    [
+     "t_end",
+     0.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     10,
+     4
+    ],
+    [
+     "P2",
+     0,
+     3.5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "T2",
+     0,
+     4
+    ],
+    [
+     "AFW",
+     2,
+     6.4
+    ]
+   ],
+   "overlays": [
+    [
+     "t_prev",
+     0.4,
+     4.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "M_microfoam",
+     0,
+     13.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     0,
+     3
+    ],
+    [
+     "C1",
+     3,
+     3.8
+    ]
+   ],
+   "overlays": [
+    [
+     "n1",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s02",
+     0,
+     3.5
+    ],
+    [
+     "C1",
+     6,
+     3.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_cold",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "M_pitcher",
+     0,
+     10.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C1",
+     9,
+     3.5
+    ],
+    [
+     "s11",
+     2,
+     5.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_whole",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N6",
+     3,
+     3.5
+    ],
+    [
+     "s04",
+     0.5,
+     6.5
+    ]
+   ],
+   "overlays": [
+    [
+     "n2",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s06",
+     0,
+     5.7
+    ]
+   ],
+   "overlays": [
+    [
+     "n3",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "M_stretch",
+     0,
+     7.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C1",
+     11,
+     4.5
+    ],
+    [
+     "s02",
+     3,
+     4.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_tss",
+     0.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s05",
+     2,
+     5.9
+    ]
+   ],
+   "overlays": [
+    [
+     "l_lower",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "M_air",
+     0,
+     14.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s05",
+     9,
+     5
+    ],
+    [
+     "s08",
+     6,
+     6.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_rule",
+     0.4,
+     6.2
+    ],
+    [
+     "l_late",
+     6.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "M_texture",
+     0,
+     8.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C1",
+     17,
+     5
+    ],
+    [
+     "N3",
+     14,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_swirl",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "M_temp",
+     0,
+     9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s05",
+     6,
+     5
+    ],
+    [
+     "C1",
+     22,
+     5.7
+    ]
+   ],
+   "overlays": [
+    [
+     "l_hand",
+     0.4,
+     7.2
+    ],
+    [
+     "l_close",
+     7.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "M_hot",
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     19,
+     6
+    ],
+    [
+     "N6",
+     3.5,
+     3.5
+    ]
+   ],
+   "overlays": [
+    [
+     "n6",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C2",
+     0,
+     7.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_polish",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C2",
+     4,
+     4
+    ],
+    [
+     "N5",
+     27,
+     3
+    ],
+    [
+     "N3",
+     28,
+     3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_paint",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C3",
+     0,
+     5
+    ],
+    [
+     "s07",
+     2,
+     4
+    ],
+    [
+     "C4",
+     0,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "m1",
+     0.4,
+     null
+    ],
+    [
+     "x",
+     0.4,
+     4.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s08",
+     0,
+     5.5
+    ],
+    [
+     "s07",
+     12,
+     5.5
+    ]
+   ],
+   "overlays": [
+    [
+     "m2",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s11",
+     8,
+     4.4
+    ],
+    [
+     "C1",
+     22,
+     4.4
+    ]
+   ],
+   "overlays": [
+    [
+     "m3",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N3",
+     3.5,
+     3.5
+    ],
+    [
+     "N3",
+     8,
+     3
+    ],
+    [
+     "s09",
+     5,
+     5
+    ],
+    [
+     "N3",
+     33,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_plant",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C1",
+     3,
+     4.5
+    ],
+    [
+     "C1",
+     13,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_auto",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C3",
+     0,
+     4
+    ],
+    [
+     "C2",
+     0,
+     6
+    ],
+    [
+     "C2",
+     6,
+     4.3
+    ],
+    [
+     "s13",
+     0,
+     4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_rescue",
+     0.5,
+     9.6
+    ],
+    [
+     "l_restart",
+     10.0,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C2",
+     2,
+     10.6
+    ]
+   ],
+   "blur": true,
+   "overlays": [
+    [
+     "g10_1",
+     0.3,
+     1.2
+    ],
+    [
+     "g10_2",
+     1.2,
+     2.2
+    ],
+    [
+     "g10_3",
+     2.2,
+     4.2
+    ],
+    [
+     "g10_4",
+     4.2,
+     5.6
+    ],
+    [
+     "g10_5",
+     5.6,
+     7.4
+    ],
+    [
+     "g10_6",
+     7.4,
+     8.6
+    ],
+    [
+     "g10_7",
+     8.6,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     10,
+     4
+    ],
+    [
+     "P5",
+     0,
+     4.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_comment",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     40,
+     4
+    ],
+    [
+     "N3",
+     36,
+     3.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     50,
+     3.5
+    ],
+    [
+     "P3",
+     0,
+     3.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_sub",
+     0.4,
+     null
+    ]
+   ]
+  }
+ ],
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Barista Academy"
+ },
+ "chapters": {
+  "0": "Bubbly vs silky milk",
+  "3": "Intro: what is microfoam?",
+  "6": "Step 1: Start cold",
+  "10": "Step 2: Purge the wand",
+  "11": "Step 3: Stretch (add air)",
+  "17": "Step 4: The whirlpool",
+  "19": "Step 5: When to stop",
+  "22": "Step 6: Wipe & polish",
+  "25": "3 common mistakes",
+  "28": "Plant milks & automatic wands",
+  "30": "How to rescue bubbly milk",
+  "32": "Your turn & next episode"
+ }
+}
