@@ -71,7 +71,7 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 - **Keywords to check with vidIQ before recording:** how to steam milk, steaming milk for latte art, microfoam, milk frothing for cappuccino
 - **CTA:** "Show me your milk! Describe your foam in the comments and I'll tell you what to change."
 - **Accuracy note:** say temperatures as a range (about 55–65 °C), not one exact number, and note that oat and other plant milks behave differently.
-- **Status:** 📦 package and script ready: `10-video3-steam-milk-package.md`. Next step: film the shot list.
+- **Status:** ✅ video (6:05), thumbnail, subtitles and upload guide finished: `11-video3-youtube-upload-package.md`.
 
 ### Video 4 · Thu 24 Dec · 3 holiday café drinks at home
 - **Topic:** Peppermint mocha, gingerbread latte, and a spiced cinnamon-cardamom latte with a nod to Gulf qahwa spices, made properly at home
