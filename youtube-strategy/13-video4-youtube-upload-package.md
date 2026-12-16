@@ -89,10 +89,10 @@ Narration in this video uses an AI-generated voice.
 > Before publishing, replace `[VIDEO 2 LINK]` and `[VIDEO 3 LINK]` with the real links (YouTube Studio → Content → ⋮ → Get shareable link).
 
 ### Thumbnail
-Upload `CoffeeZone_Video4_thumbnail_1280x720.jpg` (version 2, 16 Dec):
+Upload `CoffeeZone_Video4_thumbnail_1280x720.jpg` (version 3, 16 Dec):
 - **HOW TO MAKE YOUR FIRST LATTE ART HEART**;
 - **THIS ❌ → THIS ✅**: a flat foam blob, then a layered heart;
-- you on the left, pointing at them (cut out from your counter photo);
+- you on the left, holding a latte (cut out from your photo);
 - **HIGH · LOW · LIFT**;
 - the badge **BARISTA ACADEMY | EP-4**.
 

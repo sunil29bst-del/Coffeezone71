@@ -1,4 +1,4 @@
-"""Video 4 thumbnail v2: Sunil pointing, "This -> This" (blob -> heart). Run: python3 thumb_v4.py <assets_dir> <out_dir>"""
+"""Video 4 thumbnail v3: Sunil holding a latte, "This -> This" (blob -> heart). Run: python3 thumb_v4.py <assets_dir> <out_dir>"""
 import sys, os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance
 
@@ -74,8 +74,9 @@ def save(img, name):
 
 
 # --- v2 (Sunil's request): "This -> This" with his pointing photo ---
-raw = load("point_cut_raw.png"); a = raw.getchannel("A")
-ImageDraw.Draw(a).rectangle([0, 0, 150, 1150], fill=0)          # stray bits of the cup stack behind him
+raw = load("hold_isnet-general-use.png"); a = raw.getchannel("A")
+ImageDraw.Draw(a).rectangle([1380, 980, 1648, 1648], fill=0)    # steel pitcher and red bits on the right
+ImageDraw.Draw(a).rectangle([1450, 0, 1648, 980], fill=0)       # chalk doodle top right
 raw.putalpha(a); raw = raw.crop(raw.getbbox())
 blob = load("blob.jpg"); heart = load("heart2.jpg")
 bg = ImageEnhance.Brightness(cover(load("heart2.jpg"), W, H).filter(ImageFilter.GaussianBlur(34))).enhance(.30)
@@ -91,11 +92,14 @@ def badge(d, cx, y0, y1, fs):
     d.text((bx + lw / 2, (y0 + y1) // 2), l, font=fb, fill=(0,0,0), anchor="mm")
     d.text((bx + lw + rw / 2, (y0 + y1) // 2), r, font=fb, fill=(255,255,255), anchor="mm")
 
-img = bg.copy(); d = ImageDraw.Draw(img)
-X0 = 400                                                         # right-hand column starts here
+img = bg.copy()
+s = 600 / raw.height; p = raw.resize((round(raw.width * s), 600), Image.LANCZOS)
+shadow_paste(img, p, (-40, H - p.height))
+d = ImageDraw.Draw(img)
+X0 = 440                                                         # right-hand column starts here
 text(d, (X0 + (W - X0) // 2, 30), "HOW TO MAKE YOUR FIRST", font(56), (255,255,255), 8, anchor="ma")
 text(d, (X0 + (W - X0) // 2, 98), "LATTE ART HEART", font(84), AMBER, 10, anchor="ma")
-tw, th, ty = 340, 300, 236
+tw, th, ty = 318, 300, 236
 lx, rx = X0 + 20, W - 30 - tw - 12
 img.alpha_composite(tile(cover(blob, tw, th, .50, .42, 1.55), tw, th, bcol=RED), (lx, ty))
 img.alpha_composite(tile(cover(heart, tw, th, .52, .50, 1.12), tw, th, bcol=GREEN), (rx, ty))
@@ -104,8 +108,6 @@ arrow(d, lx + tw + 22, ty + th // 2 + 6, rx - 4, AMBER, 22)
 pill(d, (lx + 40, ty + th - 50, lx + tw - 28, ty + th + 6), RED, "THIS", font(44, "Black"), (255,255,255))
 pill(d, (rx + 40, ty + th - 50, rx + tw - 28, ty + th + 6), GREEN, "THIS", font(44, "Black"), (255,255,255))
 mark(d, (lx + tw - 6, ty + 14), 42, False); mark(d, (rx + tw - 6, ty + 14), 42, True)
-s = 760 / raw.height; p = outline_cut(raw.resize((round(raw.width * s), 760), Image.LANCZOS))
-shadow_paste(img, p, (-58, H - p.height + 40))
 d = ImageDraw.Draw(img)
 words = [("HIGH", (255,255,255)), ("  ·  ", AMBER), ("LOW", (255,255,255)), ("  ·  ", AMBER), ("LIFT", AMBER)]; f2 = font(52)
 tot = sum(d.textlength(s_, font=f2) for s_, _ in words); cx = X0 + 20 + (W - X0 - 50) // 2; x = cx - tot // 2
