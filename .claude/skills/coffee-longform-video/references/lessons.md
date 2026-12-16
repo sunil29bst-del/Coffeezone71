@@ -43,3 +43,4 @@
 32. **Maps:** download Natural Earth 1:110m countries GeoJSON from raw.githubusercontent.com (public domain) and draw with `species_anims.Map`/`draw_map`; for native ranges that don't follow borders, draw a soft region and mark it "simplified" instead of colouring whole countries.
 33. **Facts on screen carry their source** (caffeine: chemistry reviews; Vietnam: USDA FAS; Excelsa: Davis et al. 2025 / Kew) and illustrations that aren't to scale say so.
 34. Thumbnail for species/beans videos: `scripts/thumbnail_four_beans.py` (drawn bean tiles in each species' colour + Sunil's pointing cut-out). Credits for Video 5: voice-over 70, B-roll 9 searches (9).
+35. **Video 5 thumbnail v2 (Sunil's choice):** his own photos, a hand holding a coffee cherry, plus 2×2 bean photos cut from a labelled collage and relabelled in the species colours. Text: "4 COFFEE VARIETIES / YOU MUST KNOW", badge "BARISTA ACADEMY | BEAN TO CUP · EP-1". Script: `scripts/thumbnail_photo_tiles.py`.

@@ -89,11 +89,11 @@ Narration in this video uses an AI-generated voice.
 > Before publishing, replace `[VIDEO 4 LINK]` with the real link (YouTube Studio → Content → ⋮ → Get shareable link).
 
 ### Thumbnail
-Upload `CoffeeZone_Video5_thumbnail_1280x720.jpg`:
-- **4 COFFEE BEANS / YOU SHOULD KNOW**;
-- four bean tiles in each species' colour: Arabica, Robusta, Liberica, Excelsa (drawn, the same beans as in the video);
-- you on the left, pointing at them;
-- the badge **BEAN TO CUP | EP-1**.
+Upload `CoffeeZone_Video5_thumbnail_1280x720.jpg` (version 2, 16 Dec, your photos):
+- **4 COFFEE VARIETIES / YOU MUST KNOW**;
+- a hand holding a ripe coffee cherry on the left, over a blurred cherry branch;
+- four bean photos with coloured labels: **Arabica, Robusta, Liberica, Excelsa**;
+- the badge **BARISTA ACADEMY | BEAN TO CUP · EP-1**.
 
 ### Playlists
 - ✅ **Bean to Cup** (create it now; this is Episode 1)
