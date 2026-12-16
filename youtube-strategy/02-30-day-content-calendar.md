@@ -11,9 +11,9 @@ Nine long videos in four connected series. Each Monday video sets up the Thursda
 | Week | Mon (16:00) | Thu (16:00) | Series |
 |---|---|---|---|
 | 1 | **14 Dec** · Video 1: How to dial in espresso | **17 Dec** · Video 2: Every espresso drink explained | Barista Academy Ep-1, Ep-2 |
-| 2 | **21 Dec** · Video 3: How to steam milk (silky microfoam) | **24 Dec** · Video 4: 3 holiday café drinks at home | Barista Academy Ep-3 · Coffee Culture Ep-1 |
+| 2 | **21 Dec** · Video 3: How to steam milk (silky microfoam) | **24 Dec** · Video 4: Latte art for beginners (your first heart) | Barista Academy Ep-3 · Ep-4 |
 | 3 | **28 Dec** · Video 5: Arabica vs Robusta taste test | **31 Dec** · Video 6: The history of coffee | Bean to Cup Ep-1, Ep-2 |
-| 4 | **4 Jan** · Video 7: Latte art for beginners | **7 Jan** · Video 8: Barista interview questions | Barista Academy Ep-4 · Barista Career Ep-1 |
+| 4 | **4 Jan** · Video 7: holiday drinks at home (or a new training topic) | **7 Jan** · Video 8: Barista interview questions | Coffee Culture Ep-1 · Barista Career Ep-1 |
 | 5 | **11 Jan** · Video 9: Barista workflow: faster drinks, same quality | **14 Jan** · Video 10: decided from the analytics (see the end of this file) | Barista Academy Ep-5 |
 
 "Video N" is the upload order. **Video 1 = the Day 1 video** that's already finished (`03-`, `04-`, `05-`, `06-` files). To start the next one, just say **"Video 2"** (or the topic).
@@ -73,7 +73,10 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 - **Accuracy note:** say temperatures as a range (about 55–65 °C), not one exact number, and note that oat and other plant milks behave differently.
 - **Status:** ✅ video (6:05), thumbnail, subtitles and upload guide finished: `11-video3-youtube-upload-package.md`.
 
-### Video 4 · Thu 24 Dec · 3 holiday café drinks at home
+### Video 4 · Thu 24 Dec · Latte art for beginners: your first heart · Barista Academy Ep-4 (moved forward on 16 Dec at Sunil's request; package: `12-video4-latte-art-heart-package.md`)
+*The holiday-drinks plan below moves to Mon 4 Jan. The season will be over by then, so it may be better to swap it for another barista-training topic.*
+
+### Video 7 · Mon 4 Jan · 3 holiday café drinks at home (was Video 4)
 - **Topic:** Peppermint mocha, gingerbread latte, and a spiced cinnamon-cardamom latte with a nod to Gulf qahwa spices, made properly at home
 - **Title:** 3 Holiday Coffee Drinks You Can Make at Home (Barista Recipes)
 - **Thumbnail:** CAFÉ DRINKS AT HOME · 3 drinks side by side · COFFEE CULTURE | EP-1
@@ -113,7 +116,7 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 
 ## WEEK 4 · NEW YEAR BARISTA BOOTCAMP
 
-### Video 7 · Mon 4 Jan · Latte art for beginners
+### (moved to Video 4) Latte art for beginners: original plan
 - **Topic:** Milk steaming (stretching, texturing, temperature), cup position and pour height, through to your first heart
 - **Title:** Latte Art for Beginners: Perfect Milk Steaming to Your First Heart
 - **Thumbnail:** YOUR FIRST HEART · blob ❌ vs heart ✅ · BARISTA ACADEMY | EP-4
