@@ -38,3 +38,4 @@
 27. **Leave out uploads branded by another business** (another academy's reel with its logo and notes), even if Sunil sends them. Say so in the upload guide.
 28. **Thumbnail without a fake:** there was no real "blob" photo, so the thumbnail shows his real pour → his real heart, not an invented failure image.
 29. Credits for Video 4: voice-over 70 (4,696 characters, 30 lines), B-roll 3 searches (3), music reused.
+30. **Thumbnail v2 (Sunil's choice):** "HOW TO MAKE YOUR FIRST LATTE ART HEART" with a "THIS ❌ → THIS ✅" pair of cup photos he supplied and his pointing photo cut out with `rembg` (`u2net_human_seg` model, installed) — `scripts/thumbnail_this_to_this.py`. Clear stray background bits from the alpha before cropping to the bbox.
