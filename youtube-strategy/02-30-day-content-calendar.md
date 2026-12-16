@@ -91,7 +91,7 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 
 ## WEEK 3 · BEAN TO CUP
 
-### Video 5 · Mon 28 Dec · Arabica vs Robusta
+### Video 5 · Mon 28 Dec · Arabica vs Robusta (package: `14-video5-arabica-vs-robusta-package.md`)
 - **Topic:** A blind taste test, plus caffeine, growing conditions, price, and when Robusta is the right choice (espresso blends)
 - **Title:** Arabica vs Robusta: A Barista's Blind Taste Test (Which Is Really Better?)
 - **Thumbnail:** ARABICA vs ROBUSTA · two bean piles · BEAN TO CUP | EP-1
