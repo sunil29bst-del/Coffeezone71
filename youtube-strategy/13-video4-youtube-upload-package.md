@@ -4,7 +4,7 @@
 ## Files to upload
 | File | Where it goes |
 |---|---|
-| `CoffeeZone_Video4_Latte_Art_First_Heart.mp4` (5:53, 1080p) | Upload button |
+| `CoffeeZone_Video4_Latte_Art_First_Heart.mp4` (5:55, 1080p) | Upload button |
 | `CoffeeZone_Video4_thumbnail_1280x720.jpg` | Details → Thumbnail |
 | `CoffeeZone_Video4_subtitles_EN.srt` | Video elements → Subtitles → English → Upload file → "With timing" |
 
@@ -28,7 +28,7 @@
   - the cut-through that makes the point;
   - all 5 mistakes, each with WHY and FIX.
 - **Other on-screen text:** step titles, and a 7-line **Your First Heart Checklist** that builds line by line.
-- **Next-video tease:** Arabica vs Robusta, in a blind taste test. No day is named.
+- **Next-video tease:** "Arabica, Robusta, Liberica and Excelsa, the four coffees you should know." No day is named.
 
 ---
 
@@ -128,9 +128,9 @@ latte art for beginners,how to make latte art,latte art heart,latte art tutorial
 ### Subtitles
 Add → **English** → **Upload file** → **With timing** → `CoffeeZone_Video4_subtitles_EN.srt` → Publish.
 
-### End screen (5:33 → 5:53)
+### End screen (5:35 → 5:55)
 The last 20 seconds already show outline boxes. Use the template **"1 video, 1 playlist, 1 subscribe"**:
-- **Left box, Video:** Ep. 3, *How to Steam Milk*. When the Arabica vs Robusta video is live, switch to it.
+- **Left box, Video:** Ep. 3, *How to Steam Milk*. When the 4 coffee species video is live, switch to it.
 - **Right box, Playlist:** *Barista Academy: Start Here*
 - **Bottom circle:** Subscribe
 
@@ -187,7 +187,7 @@ Same espresso, same milk: one cup is a white blob, the other is a heart. ☕ The
 In Barista Academy Episode 4, I break the latte art heart into three moves: HIGH, LOW, LIFT. Plus the 5 most common beginner mistakes and how to fix them.
 
 📸 Pour a heart and tag @barista.sunil. I'd love to see it!
-🔔 Follow for the next video: Arabica vs Robusta, blind taste test.
+🔔 Follow for the next video: the 4 coffee species, Arabica, Robusta, Liberica and Excelsa.
 
 ▶️ YouTube: Coffee Zone, youtube.com/@coffeezone71 · 📸 Instagram: @barista.sunil
 

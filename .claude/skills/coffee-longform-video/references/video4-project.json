@@ -32,7 +32,7 @@
   "Film your pours from the side with your phone. You'll see straight away if you were too high, too low, or too slow. Then compare your video with the three moves in this episode.",
   "So: fresh espresso, silky milk, tilt the cup, then high, low, lift. Those three words are your first heart.",
   "Your turn. Pour a heart, take a photo and tag me on Instagram at barista dot sunil. And tell me in the comments: which step is the hardest for you, high, low or lift?",
-  "In the next video, we go back to the beans: Arabica versus Robusta, in a blind taste test.",
+  "In the next video, we go back to the beans: Arabica, Robusta, Liberica and Excelsa, the four coffees you should know.",
   "If this helped, subscribe and turn on notifications so you don't miss it. I'm Sunil, and I'll see you behind the bar."
  ],
  "section_ends": [
@@ -232,7 +232,7 @@
   "l_next": {
    "type": "lower_third",
    "title": "NEXT VIDEO",
-   "sub": "Arabica vs Robusta · blind taste test",
+   "sub": "Arabica · Robusta · Liberica · Excelsa",
    "color": "amber",
    "pos": "bl"
   },
@@ -1041,12 +1041,12 @@
     [
      "s07",
      0,
-     3.5
+     4.5
     ],
     [
      "s08",
      2,
-     3.6
+     4.5
     ]
    ],
    "overlays": [

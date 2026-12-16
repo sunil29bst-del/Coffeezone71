@@ -12,7 +12,7 @@ Nine long videos in four connected series. Each Monday video sets up the Thursda
 |---|---|---|---|
 | 1 | **14 Dec** · Video 1: How to dial in espresso | **17 Dec** · Video 2: Every espresso drink explained | Barista Academy Ep-1, Ep-2 |
 | 2 | **21 Dec** · Video 3: How to steam milk (silky microfoam) | **24 Dec** · Video 4: Latte art for beginners (your first heart) | Barista Academy Ep-3 · Ep-4 |
-| 3 | **28 Dec** · Video 5: Arabica vs Robusta taste test | **31 Dec** · Video 6: The history of coffee | Bean to Cup Ep-1, Ep-2 |
+| 3 | **28 Dec** · Video 5: The 4 coffee species | **31 Dec** · Video 6: The history of coffee | Bean to Cup Ep-1, Ep-2 |
 | 4 | **4 Jan** · Video 7: holiday drinks at home (or a new training topic) | **7 Jan** · Video 8: Barista interview questions | Coffee Culture Ep-1 · Barista Career Ep-1 |
 | 5 | **11 Jan** · Video 9: Barista workflow: faster drinks, same quality | **14 Jan** · Video 10: decided from the analytics (see the end of this file) | Barista Academy Ep-5 |
 
@@ -74,7 +74,7 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 - **Status:** ✅ video (6:05), thumbnail, subtitles and upload guide finished: `11-video3-youtube-upload-package.md`.
 
 ### Video 4 · Thu 24 Dec · Latte art for beginners: your first heart · Barista Academy Ep-4 (moved forward on 16 Dec at Sunil's request; package: `12-video4-latte-art-heart-package.md`)
-✅ **Finished 16 Dec:** video, thumbnail, subtitles and upload guide (`13-video4-youtube-upload-package.md`). Next video teased: Arabica vs Robusta, blind taste test.
+✅ **Finished 16 Dec:** video, thumbnail, subtitles and upload guide (`13-video4-youtube-upload-package.md`). Next video teased (re-voiced 16 Dec): the 4 coffee species.
 *The holiday-drinks plan below moves to Mon 4 Jan. The season will be over by then, so it may be better to swap it for another barista-training topic.*
 
 ### Video 7 · Mon 4 Jan · 3 holiday café drinks at home (was Video 4)
@@ -91,16 +91,12 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 
 ## WEEK 3 · BEAN TO CUP
 
-### Video 5 · Mon 28 Dec · Arabica vs Robusta (package: `14-video5-arabica-vs-robusta-package.md`)
-- **Topic:** A blind taste test, plus caffeine, growing conditions, price, and when Robusta is the right choice (espresso blends)
-- **Title:** Arabica vs Robusta: A Barista's Blind Taste Test (Which Is Really Better?)
-- **Thumbnail:** ARABICA vs ROBUSTA · two bean piles · BEAN TO CUP | EP-1
-- **Length:** 7 min
-- **Hook:** "One of these coffees has roughly double the caffeine. Can you guess which, just by looking at the beans?"
-- **Film:** both beans side by side (green and roasted if possible), brewing both the same way, a blind tasting with a friend or co-worker and their reactions
-- **Keywords:** arabica vs robusta, robusta coffee, arabica coffee, difference between arabica and robusta
-- **CTA:** "Team Arabica or Team Robusta? Comment."
-- **Accuracy note:** Caffeine and production-share figures come from a named source (e.g. the International Coffee Organization or USDA), and that source is shown on screen.
+### Video 5 · Mon 28 Dec · The 4 coffee species: Arabica, Robusta, Liberica & Excelsa · Bean to Cup Ep-1 (package: `14-video5-four-coffee-species-package.md`)
+*Changed on 16 Dec at Sunil's request: no blind taste test (can't be filmed). It is an explainer of all four species, made from animations, stock and earlier footage. Video 4's ending tease was re-voiced to match.*
+- **Title:** 4 Types of Coffee Beans Explained: Arabica, Robusta, Liberica & Excelsa
+- **Thumbnail:** 4 COFFEE BEANS · YOU SHOULD KNOW · four bean tiles · BEAN TO CUP | EP-1
+- **Keywords:** types of coffee beans, arabica vs robusta, liberica coffee, excelsa coffee
+- **Accuracy note:** caffeine only for Arabica vs Robusta (up to ~2×, sourced); Excelsa's 2025 reclassification sourced; no production percentages.
 
 ### Video 6 · Thu 31 Dec · The history of coffee
 - **Topic:** From Ethiopian forests → Yemen and Mocha → Ottoman coffeehouses → Europe's "penny universities" → plantations → the three waves → modern café chains
