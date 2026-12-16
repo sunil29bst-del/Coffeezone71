@@ -30,3 +30,11 @@
 22. `scripts/milk_anims.py` (built on cup_anims helpers) renders the steaming explainers: microfoam vs foam magnifiers, pitcher fill line, stretch / texture wand diagrams, how much air per drink, and thermometers (sweet spot, too hot). Draw ✕ marks as lines: Inter has no ✕ glyph.
 23. Short clips (3–4 s) in a long line are slowed by the editor to fill the segment; for a big-bubbles close-up this reads as a nice slow-motion.
 24. Voice-over pricing: 4,900 characters in 35 lines cost 70 credits (charged per 1,000 characters of the whole job, at a lower rate than the quoted maximum). Stock searches: 6 credits. Music reused from Video 2.
+
+# Lessons from Video 4 (Latte art, your first heart, Dec 2026)
+
+25. **Match footage to the words, second by second.** Sunil's own heart pour (a3b8c5ba) splits cleanly: cup tilted with espresso 0–1.5 s, HIGH (surface stays brown) 1.3–5 s, LOW (white appears) 5.5–8 s, heart forms 8–10.5 s, lift ~10.7 s. Cut that one clip into the matching step lines instead of using stock pours of other patterns (tulips/rosettas) over heart-specific lines.
+26. `scripts/latte_anims.py`: side-view pours (tilted bowl cup with a level liquid surface, a solid steel pitcher rotated around its spout lip, a stream), a top-down cup whose white shape morphs from a circle into a heart (parametric heart curve), and a reusable `mistake()` card (bad result + WHY + FIX with per-line timing). Run `--stills` first: it saves two frames per scene in seconds, and a full render of 16 scenes takes ~9 min.
+27. **Leave out uploads branded by another business** (another academy's reel with its logo and notes), even if Sunil sends them. Say so in the upload guide.
+28. **Thumbnail without a fake:** there was no real "blob" photo, so the thumbnail shows his real pour → his real heart, not an invented failure image.
+29. Credits for Video 4: voice-over 70 (4,696 characters, 30 lines), B-roll 3 searches (3), music reused.

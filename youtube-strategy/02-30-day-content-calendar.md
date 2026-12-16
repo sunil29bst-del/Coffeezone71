@@ -74,6 +74,7 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 - **Status:** ✅ video (6:05), thumbnail, subtitles and upload guide finished: `11-video3-youtube-upload-package.md`.
 
 ### Video 4 · Thu 24 Dec · Latte art for beginners: your first heart · Barista Academy Ep-4 (moved forward on 16 Dec at Sunil's request; package: `12-video4-latte-art-heart-package.md`)
+✅ **Finished 16 Dec:** video, thumbnail, subtitles and upload guide (`13-video4-youtube-upload-package.md`). Next video teased: Arabica vs Robusta, blind taste test.
 *The holiday-drinks plan below moves to Mon 4 Jan. The season will be over by then, so it may be better to swap it for another barista-training topic.*
 
 ### Video 7 · Mon 4 Jan · 3 holiday café drinks at home (was Video 4)

@@ -1,0 +1,1100 @@
+{
+ "name": "CoffeeZone_Video4_Latte_Art_First_Heart",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Same espresso. Same milk. One cup is a white blob. The other is a heart.",
+  "The difference isn't talent. It's where your pitcher is, and when it moves.",
+  "And stay to the end for the five mistakes almost every beginner makes, and a simple way to practise.",
+  "I'm Sunil, a professional barista, and this is Coffee Zone. Welcome to Barista Academy, Episode 4: your first latte art heart.",
+  "In the last episode, we made silky microfoam. Today, we pour it. If you missed it, watch that one first, because good latte art starts with good milk.",
+  "Here's the idea behind all latte art. When milk falls from high up, it dives under the crema, and the top stays brown. When the pitcher is low and close, the foam floats on top, and you see white. High hides the milk. Low shows it. Every pattern you'll ever pour, hearts, tulips and rosettas, uses this one idea.",
+  "Step one: start with a fresh espresso with good crema. Pour within a minute or so, before the crema fades.",
+  "For your first hearts, use a wide, round cup, around two hundred and forty to three hundred millilitres. A wide surface gives you more room to draw. Tall, narrow mugs are harder, because the surface is small and deep.",
+  "Step two: get your milk ready. It should be glossy, like wet paint, with no big bubbles. Swirl it right before you pour, so the foam and milk stay mixed. For learning, latte-style milk is the easiest: a little more foam than a flat white, and much less than a cappuccino.",
+  "Hold the pitcher in your strong hand and the cup in the other. Tilt the cup towards the pitcher, about forty-five degrees, so the espresso pools near the edge. The tilt brings the surface closer to your spout, which makes the next steps easier.",
+  "Step three, the first word: high. Hold the pitcher a few centimetres above the cup and pour a thin, steady stream into the centre of the crema.",
+  "The milk dives under and mixes with the espresso. The surface stays brown. This builds your canvas.",
+  "Keep going until the cup is about half full. As it fills, start bringing the cup slowly back towards level. If you level the cup too early, the surface rises fast and you run out of room to draw.",
+  "Step four, the second word: low. Bring the spout down until it almost touches the surface, and pour a little faster.",
+  "Now the foam floats on top, and a white circle appears. Keep pouring in the same spot, and keep the pitcher still. The circle grows on its own. Think of it like a puddle spreading: you don't push it, you just feed it.",
+  "Don't chase it. Let the cup level out under it as it fills. If the circle drifts to one side, bring the pitcher back to the centre with tiny moves, not big ones.",
+  "Step five, the last word: lift. When the cup is nearly full, raise the pitcher a little so the stream gets thin, and move it forward, straight through the circle to the far edge. Don't lift too high, or the stream breaks through the foam and the line disappears.",
+  "That thin stream pulls the circle into a point. And that's your heart.",
+  "High. Low. Lift. That's the whole move.",
+  "Now, the mistakes almost everyone makes at the start. Number one: no white ever appears. You stayed too high. Get the spout closer, almost touching.",
+  "Number two: a big white blob that covers the whole cup. You went low too early, before the cup was half full. Spend longer in the \"high\" phase. Your circle needs a canvas to sit on.",
+  "Number three: a lopsided heart. Your pitcher drifted, or the cup moved. Keep both steady and pour into the centre.",
+  "Number four: a heart with no point, like a round blob with a dent. Your cut-through was too low or too slow. Lift a little, keep the stream thin, and move straight through in one go. And as you reach the edge, lift the pitcher away, so you don't drag a tail across the cup.",
+  "Number five: the white sinks or fades away. Usually the milk was too thin, or it sat too long and separated. Go back to Episode 3, and pour right after you swirl.",
+  "Now, how to practise. Don't try every pattern. Pour only hearts, and change one thing at a time. A few focused hearts every shift will teach you more than trying a new pattern every day.",
+  "Film your pours from the side with your phone. You'll see straight away if you were too high, too low, or too slow. Then compare your video with the three moves in this episode.",
+  "So: fresh espresso, silky milk, tilt the cup, then high, low, lift. Those three words are your first heart.",
+  "Your turn. Pour a heart, take a photo and tag me on Instagram at barista dot sunil. And tell me in the comments: which step is the hardest for you, high, low or lift?",
+  "In the next video, we go back to the beans: Arabica versus Robusta, in a blind taste test.",
+  "If this helped, subscribe and turn on notifications so you don't miss it. I'm Sunil, and I'll see you behind the bar."
+ ],
+ "section_ends": [
+  2,
+  4,
+  5,
+  7,
+  9,
+  12,
+  15,
+  18,
+  23,
+  25,
+  27,
+  28
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "sources": {
+  "P": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a3b8c5ba-219858.mp4",
+  "E": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dde332c5-219855.mp4",
+  "R": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8e7a0367-173308.mp4",
+  "ST": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/076df913-barista-steaming-milk-with-espresso-machine-105942-720.mp4",
+  "INTRO": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/6511b80f-lv_7684298851179564289_20261025081645.mp4",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "C1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7f1758df-220173.mp4",
+  "C2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a8f2f71b-220174.mp4",
+  "N5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/606db215-191325.mp4",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "P5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/61751e14-image.jpg",
+  "T3": "/home/user/Coffeezone71/youtube-strategy/thumbnails/video3/CoffeeZone_Video3_thumbnail_1920x1080.jpg",
+  "HT": "photos/heart_top.jpg",
+  "TWO": "photos/two_cups.jpg",
+  "HZ": "photos/heart_cup_zoom.jpg",
+  "s01": "stock/s01.mp4",
+  "s02": "stock/s02.mp4",
+  "s03": "stock/s03.mp4",
+  "s04": "stock/s04.mp4",
+  "s05": "stock/s05.mp4",
+  "s06": "stock/s06.mp4",
+  "s07": "stock/s07.mp4",
+  "s08": "stock/s08.mp4",
+  "L_hook": "anim/l_hook.mp4",
+  "L_physics": "anim/l_physics.mp4",
+  "L_cup": "anim/l_cup.mp4",
+  "L_tilt": "anim/l_tilt.mp4",
+  "L_high": "anim/l_high.mp4",
+  "L_level": "anim/l_level.mp4",
+  "L_low": "anim/l_low.mp4",
+  "L_circle": "anim/l_circle.mp4",
+  "L_drift": "anim/l_drift.mp4",
+  "L_lift": "anim/l_lift.mp4",
+  "L_cut": "anim/l_cut.mp4",
+  "L_m1": "anim/l_m1.mp4",
+  "L_m2": "anim/l_m2.mp4",
+  "L_m3": "anim/l_m3.mp4",
+  "L_m4": "anim/l_m4.mp4",
+  "L_m5": "anim/l_m5.mp4"
+ },
+ "overlays": {
+  "t_end": {
+   "type": "lower_third",
+   "title": "STAY TO THE END",
+   "sub": "5 beginner mistakes + how to practise",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Professional Barista · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BARISTA ACADEMY · EP. 4",
+   "sub": "Your first latte art heart",
+   "color": "amber",
+   "pos": "top"
+  },
+  "t_prev": {
+   "type": "lower_third",
+   "title": "EP. 3: HOW TO STEAM MILK",
+   "sub": "good latte art starts with good milk",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_every": {
+   "type": "lower_third",
+   "title": "HEARTS · TULIPS · ROSETTAS",
+   "sub": "all use the same idea: high hides, low shows",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n1": {
+   "type": "lower_third",
+   "title": "STEP 1 · FRESH ESPRESSO",
+   "sub": "good crema · pour within a minute or so",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "n2": {
+   "type": "lower_third",
+   "title": "STEP 2 · SILKY MILK",
+   "sub": "glossy like wet paint · no big bubbles",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_swirl": {
+   "type": "lower_third",
+   "title": "SWIRL RIGHT BEFORE YOU POUR",
+   "sub": "latte-style milk is the easiest to learn with",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_hold": {
+   "type": "lower_third",
+   "title": "STRONG HAND = PITCHER",
+   "sub": "the other hand holds and tilts the cup",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_high": {
+   "type": "lower_third",
+   "title": "HIGH",
+   "sub": "a few cm above · thin, steady stream",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_mix": {
+   "type": "lower_third",
+   "title": "THE MILK DIVES UNDER",
+   "sub": "the surface stays brown = your canvas",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_low": {
+   "type": "lower_third",
+   "title": "LOW",
+   "sub": "spout almost touching · pour a little faster",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_white": {
+   "type": "lower_third",
+   "title": "WHITE APPEARS",
+   "sub": "keep pouring in the same spot",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_lift": {
+   "type": "lower_third",
+   "title": "LIFT",
+   "sub": "a little higher · thin stream · forward",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_toohigh": {
+   "type": "lower_third",
+   "title": "DON'T LIFT TOO HIGH",
+   "sub": "the stream breaks through and the line disappears",
+   "color": "red",
+   "pos": "bl"
+  },
+  "l_3": {
+   "type": "lower_third",
+   "title": "HIGH · LOW · LIFT",
+   "sub": "that's the whole move",
+   "color": "green",
+   "pos": "bl"
+  },
+  "l_practise": {
+   "type": "lower_third",
+   "title": "PRACTISE HEARTS ONLY",
+   "sub": "change one thing at a time",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_film": {
+   "type": "lower_third",
+   "title": "FILM YOUR POURS FROM THE SIDE",
+   "sub": "too high? too low? too slow?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_tag": {
+   "type": "lower_third",
+   "title": "TAG @barista.sunil",
+   "sub": "on Instagram · which step is hardest for you?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT VIDEO",
+   "sub": "Arabica vs Robusta · blind taste test",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "new Barista Academy episodes every week",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "g_1": {
+   "type": "panel",
+   "title": "YOUR FIRST HEART · CHECKLIST",
+   "rows": [
+    [
+     "FRESH ESPRESSO",
+     "good crema · pour within a minute",
+     "cream"
+    ],
+    [
+     "WIDE CUP",
+     "≈ 240–300 ml",
+     "cream"
+    ],
+    [
+     "SILKY MILK",
+     "glossy · swirl right before",
+     "cream"
+    ],
+    [
+     "TILT ≈ 45°",
+     "surface closer to the spout",
+     "amber"
+    ],
+    [
+     "HIGH",
+     "to half full · builds the canvas",
+     "amber"
+    ],
+    [
+     "LOW",
+     "almost touching · circle grows",
+     "amber"
+    ],
+    [
+     "LIFT",
+     "thin stream · straight through",
+     "green"
+    ]
+   ],
+   "revealed": 1,
+   "compact": true
+  },
+  "g_2": {
+   "type": "panel",
+   "title": "YOUR FIRST HEART · CHECKLIST",
+   "rows": [
+    [
+     "FRESH ESPRESSO",
+     "good crema · pour within a minute",
+     "cream"
+    ],
+    [
+     "WIDE CUP",
+     "≈ 240–300 ml",
+     "cream"
+    ],
+    [
+     "SILKY MILK",
+     "glossy · swirl right before",
+     "cream"
+    ],
+    [
+     "TILT ≈ 45°",
+     "surface closer to the spout",
+     "amber"
+    ],
+    [
+     "HIGH",
+     "to half full · builds the canvas",
+     "amber"
+    ],
+    [
+     "LOW",
+     "almost touching · circle grows",
+     "amber"
+    ],
+    [
+     "LIFT",
+     "thin stream · straight through",
+     "green"
+    ]
+   ],
+   "revealed": 2,
+   "compact": true
+  },
+  "g_3": {
+   "type": "panel",
+   "title": "YOUR FIRST HEART · CHECKLIST",
+   "rows": [
+    [
+     "FRESH ESPRESSO",
+     "good crema · pour within a minute",
+     "cream"
+    ],
+    [
+     "WIDE CUP",
+     "≈ 240–300 ml",
+     "cream"
+    ],
+    [
+     "SILKY MILK",
+     "glossy · swirl right before",
+     "cream"
+    ],
+    [
+     "TILT ≈ 45°",
+     "surface closer to the spout",
+     "amber"
+    ],
+    [
+     "HIGH",
+     "to half full · builds the canvas",
+     "amber"
+    ],
+    [
+     "LOW",
+     "almost touching · circle grows",
+     "amber"
+    ],
+    [
+     "LIFT",
+     "thin stream · straight through",
+     "green"
+    ]
+   ],
+   "revealed": 3,
+   "compact": true
+  },
+  "g_4": {
+   "type": "panel",
+   "title": "YOUR FIRST HEART · CHECKLIST",
+   "rows": [
+    [
+     "FRESH ESPRESSO",
+     "good crema · pour within a minute",
+     "cream"
+    ],
+    [
+     "WIDE CUP",
+     "≈ 240–300 ml",
+     "cream"
+    ],
+    [
+     "SILKY MILK",
+     "glossy · swirl right before",
+     "cream"
+    ],
+    [
+     "TILT ≈ 45°",
+     "surface closer to the spout",
+     "amber"
+    ],
+    [
+     "HIGH",
+     "to half full · builds the canvas",
+     "amber"
+    ],
+    [
+     "LOW",
+     "almost touching · circle grows",
+     "amber"
+    ],
+    [
+     "LIFT",
+     "thin stream · straight through",
+     "green"
+    ]
+   ],
+   "revealed": 4,
+   "compact": true
+  },
+  "g_5": {
+   "type": "panel",
+   "title": "YOUR FIRST HEART · CHECKLIST",
+   "rows": [
+    [
+     "FRESH ESPRESSO",
+     "good crema · pour within a minute",
+     "cream"
+    ],
+    [
+     "WIDE CUP",
+     "≈ 240–300 ml",
+     "cream"
+    ],
+    [
+     "SILKY MILK",
+     "glossy · swirl right before",
+     "cream"
+    ],
+    [
+     "TILT ≈ 45°",
+     "surface closer to the spout",
+     "amber"
+    ],
+    [
+     "HIGH",
+     "to half full · builds the canvas",
+     "amber"
+    ],
+    [
+     "LOW",
+     "almost touching · circle grows",
+     "amber"
+    ],
+    [
+     "LIFT",
+     "thin stream · straight through",
+     "green"
+    ]
+   ],
+   "revealed": 5,
+   "compact": true
+  },
+  "g_6": {
+   "type": "panel",
+   "title": "YOUR FIRST HEART · CHECKLIST",
+   "rows": [
+    [
+     "FRESH ESPRESSO",
+     "good crema · pour within a minute",
+     "cream"
+    ],
+    [
+     "WIDE CUP",
+     "≈ 240–300 ml",
+     "cream"
+    ],
+    [
+     "SILKY MILK",
+     "glossy · swirl right before",
+     "cream"
+    ],
+    [
+     "TILT ≈ 45°",
+     "surface closer to the spout",
+     "amber"
+    ],
+    [
+     "HIGH",
+     "to half full · builds the canvas",
+     "amber"
+    ],
+    [
+     "LOW",
+     "almost touching · circle grows",
+     "amber"
+    ],
+    [
+     "LIFT",
+     "thin stream · straight through",
+     "green"
+    ]
+   ],
+   "revealed": 6,
+   "compact": true
+  },
+  "g_7": {
+   "type": "panel",
+   "title": "YOUR FIRST HEART · CHECKLIST",
+   "rows": [
+    [
+     "FRESH ESPRESSO",
+     "good crema · pour within a minute",
+     "cream"
+    ],
+    [
+     "WIDE CUP",
+     "≈ 240–300 ml",
+     "cream"
+    ],
+    [
+     "SILKY MILK",
+     "glossy · swirl right before",
+     "cream"
+    ],
+    [
+     "TILT ≈ 45°",
+     "surface closer to the spout",
+     "amber"
+    ],
+    [
+     "HIGH",
+     "to half full · builds the canvas",
+     "amber"
+    ],
+    [
+     "LOW",
+     "almost touching · circle grows",
+     "amber"
+    ],
+    [
+     "LIFT",
+     "thin stream · straight through",
+     "green"
+    ]
+   ],
+   "revealed": 7,
+   "compact": true
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "L_hook",
+     0,
+     6.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "P",
+     5.6,
+     5.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s02",
+     2,
+     3.2
+    ],
+    [
+     "R",
+     80,
+     3.2
+    ]
+   ],
+   "overlays": [
+    [
+     "t_end",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     3,
+     5
+    ],
+    [
+     "TWO",
+     0,
+     4.8
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "T3",
+     0,
+     4
+    ],
+    [
+     "C2",
+     4,
+     6.3
+    ]
+   ],
+   "overlays": [
+    [
+     "t_prev",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_physics",
+     0,
+     16.8
+    ],
+    [
+     "s03",
+     6,
+     5.8
+    ]
+   ],
+   "overlays": [
+    [
+     "t_every",
+     17.2,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "E",
+     0,
+     7.6
+    ]
+   ],
+   "overlays": [
+    [
+     "n1",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "HZ",
+     0,
+     4
+    ],
+    [
+     "L_cup",
+     0,
+     10.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C2",
+     0,
+     9
+    ],
+    [
+     "ST",
+     0,
+     4.5
+    ],
+    [
+     "C2",
+     9,
+     5
+    ]
+   ],
+   "overlays": [
+    [
+     "n2",
+     0.3,
+     8.6
+    ],
+    [
+     "l_swirl",
+     9.0,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "P",
+     0,
+     1.6
+    ],
+    [
+     "L_tilt",
+     0,
+     11.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_hold",
+     0.2,
+     2.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_high",
+     0,
+     6.0
+    ],
+    [
+     "P",
+     1.4,
+     3.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s02",
+     0,
+     3.8
+    ],
+    [
+     "P",
+     3.0,
+     2.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_mix",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_level",
+     0,
+     12.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_low",
+     0,
+     5.4
+    ],
+    [
+     "P",
+     5.4,
+     2.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_low",
+     5.6,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "P",
+     6.2,
+     3.2
+    ],
+    [
+     "L_circle",
+     0,
+     10.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_white",
+     0.3,
+     3.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_drift",
+     0,
+     10.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_lift",
+     0,
+     11.6
+    ],
+    [
+     "P",
+     8.6,
+     3.0
+    ]
+   ],
+   "overlays": [
+    [
+     "l_toohigh",
+     11.0,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_cut",
+     0,
+     5.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "HT",
+     0,
+     4.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_3",
+     0.2,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_m1",
+     0,
+     11.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_m2",
+     0,
+     13.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_m3",
+     0,
+     8.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_m4",
+     0,
+     18.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_m5",
+     0,
+     12.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s06",
+     20,
+     5.5
+    ],
+    [
+     "P",
+     5.8,
+     5.2
+    ],
+    [
+     "HZ",
+     0,
+     2.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_practise",
+     5.6,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     62,
+     5
+    ],
+    [
+     "P",
+     1,
+     5.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_film",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "HT",
+     0,
+     9.6
+    ]
+   ],
+   "blur": true,
+   "overlays": [
+    [
+     "g_1",
+     0.2,
+     1.1
+    ],
+    [
+     "g_2",
+     1.1,
+     2.0
+    ],
+    [
+     "g_3",
+     2.0,
+     3.1
+    ],
+    [
+     "g_4",
+     3.1,
+     4.3
+    ],
+    [
+     "g_5",
+     4.3,
+     5.4
+    ],
+    [
+     "g_6",
+     5.4,
+     6.4
+    ],
+    [
+     "g_7",
+     6.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "HT",
+     0,
+     5
+    ],
+    [
+     "N5",
+     10,
+     6.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_tag",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s07",
+     0,
+     3.5
+    ],
+    [
+     "s08",
+     2,
+     3.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SUB",
+     0,
+     6.3
+    ],
+    [
+     "P3",
+     0,
+     1.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_sub",
+     0.4,
+     null
+    ]
+   ]
+  }
+ ],
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Barista Academy"
+ },
+ "chapters": {
+  "0": "Blob vs heart",
+  "3": "Intro",
+  "5": "The idea behind all latte art",
+  "6": "Step 1: Espresso & cup",
+  "8": "Step 2: Milk & tilt",
+  "10": "Step 3: High",
+  "13": "Step 4: Low",
+  "16": "Step 5: Lift",
+  "19": "5 beginner mistakes",
+  "24": "How to practise",
+  "26": "Checklist & your turn"
+ }
+}
