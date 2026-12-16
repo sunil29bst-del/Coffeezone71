@@ -1,0 +1,628 @@
+{
+ "name": "CoffeeZone_Video5_4_Coffee_Species",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Almost every coffee you've ever had came from one of two plants.",
+  "But there are four coffees worth knowing, and one of them, scientists are still arguing about.",
+  "Stay to the end, and I'll tell you which one to try first, depending on how you drink your coffee.",
+  "I'm Sunil, a professional barista, and this is Coffee Zone. Welcome to a new series, Bean to Cup, Episode 1: the four coffee species.",
+  "First, a quick idea. A coffee bean is really the seed of a fruit called a coffee cherry. Different coffee plants give different seeds, and that changes everything: the shape, the caffeine and the taste.",
+  "Number one: Arabica. It first grew wild in the highland forests of Ethiopia and South Sudan, and today it's grown across Latin America, Africa and Asia.",
+  "Arabica likes it high and cool, often more than a thousand metres up. It's a delicate plant. It gets sick easily, especially from a fungus called leaf rust, and it gives a smaller harvest.",
+  "Its beans are oval, with a curvy line down the middle.",
+  "In the cup, Arabica is sweeter, with more acidity: think fruit, flowers, caramel or chocolate. Most of the world's coffee is Arabica, and most specialty cafés serve it only.",
+  "Number two: Robusta. Its scientific name is Coffea canephora, and it comes from the lowland forests of Central and West Africa.",
+  "As the name suggests, it's tough. It grows in hotter, lower land, resists pests and disease better, and gives more coffee per plant. It also has up to about twice the caffeine of Arabica, and caffeine helps protect the plant from insects.",
+  "Its beans are smaller and rounder, with a straighter line.",
+  "The taste is stronger and more bitter, with nutty, earthy, dark chocolate flavours. A little Robusta in an espresso blend gives thicker crema and more body, which is why many Italian-style blends use some.",
+  "It's also widely used in instant coffee, and it's the heart of Vietnamese coffee. Vietnam is the world's biggest Robusta producer.",
+  "Number three: Liberica. Named after Liberia in West Africa, where it was found, it's a giant.",
+  "The plant can grow into a real tree, many metres tall, with big leaves, big cherries, and the largest beans of all four.",
+  "The beans are big and irregular, often shaped like a teardrop, with one side longer than the other.",
+  "In the late eighteen hundreds, leaf rust destroyed Arabica farms in parts of Asia, and some farmers planted Liberica instead. Later, most of them switched to Robusta.",
+  "Today, Liberica is a tiny share of the world's coffee, grown mostly in Southeast Asia. In the Philippines, it's famous as \"Kapeng Barako\".",
+  "People describe its taste as bold, smoky and woody, sometimes with a floral or ripe-fruit aroma. You either love it or you don't.",
+  "Number four: Excelsa, the one scientists argue about. For years, it was officially grouped with Liberica as a variety of the same plant.",
+  "But a genetic study in 2025 argued that Excelsa is its own species, so you might see either name on a label.",
+  "Its beans are smaller than Liberica's and almond-shaped. It's grown mainly in Southeast Asia, including Vietnam and the Philippines.",
+  "The flavour is unusual: tart and fruity, but also dark and roasty at the same time. Roasters often add a little to blends to give them more depth.",
+  "Quick recap. Arabica: high-altitude, oval beans, sweet and fruity. Robusta: low-altitude, round beans, bitter, more caffeine. Liberica: a giant tree, huge uneven beans, smoky and bold. Excelsa: almond-shaped beans, tart and fruity, but dark too.",
+  "So, which one should you try first? If you drink your coffee black, start with a good Arabica. If you love strong espresso drinks with milk, try a blend with some Robusta.",
+  "And if you ever travel to Southeast Asia, look for Liberica or Excelsa. They're hard to find anywhere else.",
+  "Tell me in the comments: which of these four have you tasted? And check your coffee bag: does it say \"100% Arabica\", or is it a blend?",
+  "In the next Bean to Cup episode, we go back in time: the history of coffee, from a forest in Ethiopia to the cup in your hand.",
+  "If you enjoyed this, subscribe and turn on notifications so you don't miss it. I'm Sunil, and I'll see you behind the bar."
+ ],
+ "section_ends": [
+  2,
+  3,
+  4,
+  8,
+  13,
+  19,
+  23,
+  24,
+  26,
+  28
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Bean to Cup"
+ },
+ "chapters": {
+  "0": "4 coffees, 2 plants",
+  "3": "Intro",
+  "4": "A coffee bean is a seed",
+  "5": "1. Arabica",
+  "9": "2. Robusta",
+  "14": "3. Liberica",
+  "20": "4. Excelsa",
+  "24": "Quick recap",
+  "25": "Which one to try first",
+  "27": "Your turn"
+ },
+ "sources": {
+  "R": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8e7a0367-173308.mp4",
+  "E": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dde332c5-219855.mp4",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "b1": "stock/b1.mp4",
+  "b2": "stock/b2.mp4",
+  "s01": "stock/s01.mp4",
+  "s02": "stock/s02.mp4",
+  "s03": "stock/s03.mp4",
+  "s04": "stock/s04.mp4",
+  "s05": "stock/s05.mp4",
+  "s06": "stock/s06.mp4",
+  "s07": "stock/s07.mp4",
+  "s08": "stock/s08.mp4",
+  "s09": "stock/s09.mp4",
+  "s10": "stock/s10.mp4",
+  "s11": "stock/s11.mp4",
+  "s12": "stock/s12.mp4",
+  "s13": "stock/s13.mp4",
+  "s14": "stock/s14.mp4",
+  "s15": "stock/s15.mp4",
+  "s16": "stock/s16.mp4",
+  "L_hook1": "anim/s_hook1.mp4",
+  "L_hook2": "anim/s_hook2.mp4",
+  "L_cherry": "anim/s_cherry.mp4",
+  "L_arabica": "anim/s_arabica.mp4",
+  "L_b_arabica": "anim/s_b_arabica.mp4",
+  "L_f_arabica": "anim/s_f_arabica.mp4",
+  "L_robusta": "anim/s_robusta.mp4",
+  "L_caffeine": "anim/s_caffeine.mp4",
+  "L_b_robusta": "anim/s_b_robusta.mp4",
+  "L_f_robusta": "anim/s_f_robusta.mp4",
+  "L_vietnam": "anim/s_vietnam.mp4",
+  "L_liberica": "anim/s_liberica.mp4",
+  "L_tree": "anim/s_tree.mp4",
+  "L_b_liberica": "anim/s_b_liberica.mp4",
+  "L_history": "anim/s_history.mp4",
+  "L_sea_lib": "anim/s_sea_lib.mp4",
+  "L_f_liberica": "anim/s_f_liberica.mp4",
+  "L_exc1": "anim/s_exc1.mp4",
+  "L_exc2": "anim/s_exc2.mp4",
+  "L_b_excelsa": "anim/s_b_excelsa.mp4",
+  "L_sea_exc": "anim/s_sea_exc.mp4",
+  "L_f_excelsa": "anim/s_f_excelsa.mp4",
+  "L_recap": "anim/s_recap.mp4",
+  "L_pick": "anim/s_pick.mp4",
+  "L_sea_travel": "anim/s_sea_travel.mp4"
+ },
+ "overlays": {
+  "t_end": {
+   "type": "lower_third",
+   "title": "STAY TO THE END",
+   "sub": "which one to try first, for how you drink coffee",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Professional Barista · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BEAN TO CUP · EP. 1",
+   "sub": "the 4 coffee species",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_high": {
+   "type": "lower_third",
+   "title": "HIGH & COOL",
+   "sub": "often more than 1,000 m up",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_del": {
+   "type": "lower_third",
+   "title": "A DELICATE PLANT",
+   "sub": "gets leaf rust easily · smaller harvest",
+   "color": "red",
+   "pos": "bl"
+  },
+  "l_most": {
+   "type": "lower_third",
+   "title": "MOST OF THE WORLD'S COFFEE IS ARABICA",
+   "sub": "most specialty cafés serve only Arabica",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_tough": {
+   "type": "lower_third",
+   "title": "ROBUSTA IS TOUGH",
+   "sub": "hotter, lower land · resists pests & disease · more coffee per plant",
+   "color": "green",
+   "pos": "bl"
+  },
+  "l_blend": {
+   "type": "lower_third",
+   "title": "A LITTLE ROBUSTA IN THE BLEND",
+   "sub": "thicker crema · more body · common in Italian-style blends",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_instant": {
+   "type": "lower_third",
+   "title": "INSTANT COFFEE",
+   "sub": "Robusta is widely used in it",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_roast": {
+   "type": "lower_third",
+   "title": "ROASTERS ADD A LITTLE EXCELSA",
+   "sub": "to give blends more depth",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_comment": {
+   "type": "lower_third",
+   "title": "WHICH HAVE YOU TASTED?",
+   "sub": "check your bag: \"100% Arabica\" or a blend?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT ON BEAN TO CUP",
+   "sub": "the history of coffee: from a forest in Ethiopia to your cup",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "new Coffee Zone episodes every week",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "L_hook1",
+     0,
+     4.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_hook2",
+     0,
+     6.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "b1",
+     0,
+     5.2
+    ]
+   ],
+   "overlays": [
+    [
+     "t_end",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     3,
+     5
+    ],
+    [
+     "b2",
+     0,
+     5.4
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_cherry",
+     0,
+     13.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_arabica",
+     0,
+     11.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s01",
+     0,
+     6.2
+    ],
+    [
+     "s03",
+     5,
+     6.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_high",
+     0.3,
+     5.8
+    ],
+    [
+     "l_del",
+     6.1,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_b_arabica",
+     0,
+     3.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_f_arabica",
+     0,
+     6.8
+    ],
+    [
+     "s09",
+     1,
+     5.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_most",
+     7.0,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_robusta",
+     0,
+     9.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s11",
+     0,
+     8.5
+    ],
+    [
+     "L_caffeine",
+     0,
+     7.1
+    ]
+   ],
+   "overlays": [
+    [
+     "l_tough",
+     0.3,
+     8.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_b_robusta",
+     0,
+     4.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_f_robusta",
+     0,
+     5.6
+    ],
+    [
+     "E",
+     0,
+     6.4
+    ],
+    [
+     "b1",
+     4,
+     1.1
+    ]
+   ],
+   "overlays": [
+    [
+     "l_blend",
+     5.8,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s05",
+     3,
+     4.6
+    ],
+    [
+     "L_vietnam",
+     0,
+     4.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_instant",
+     0.3,
+     4.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_liberica",
+     0,
+     7.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_tree",
+     0,
+     8.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_b_liberica",
+     0,
+     6.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_history",
+     0,
+     11.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_sea_lib",
+     0,
+     9.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_f_liberica",
+     0,
+     9.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_exc1",
+     0,
+     10.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_exc2",
+     0,
+     8.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_b_excelsa",
+     0,
+     4.5
+    ],
+    [
+     "L_sea_exc",
+     0,
+     3.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_f_excelsa",
+     0,
+     5.6
+    ],
+    [
+     "s07",
+     2,
+     4.9
+    ]
+   ],
+   "overlays": [
+    [
+     "l_roast",
+     5.8,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_recap",
+     0,
+     22.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_pick",
+     0,
+     10.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "L_sea_travel",
+     0,
+     7.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "b2",
+     0,
+     4.5
+    ],
+    [
+     "s14",
+     3,
+     4.9
+    ]
+   ],
+   "overlays": [
+    [
+     "l_comment",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "s08",
+     2,
+     8.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SUB",
+     0,
+     6.3
+    ],
+    [
+     "P3",
+     0,
+     1.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_sub",
+     0.4,
+     null
+    ]
+   ]
+  }
+ ]
+}

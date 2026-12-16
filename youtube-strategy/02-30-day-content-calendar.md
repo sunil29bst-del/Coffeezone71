@@ -93,6 +93,7 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 
 ### Video 5 · Mon 28 Dec · The 4 coffee species: Arabica, Robusta, Liberica & Excelsa · Bean to Cup Ep-1 (package: `14-video5-four-coffee-species-package.md`)
 *Changed on 16 Dec at Sunil's request: no blind taste test (can't be filmed). It is an explainer of all four species, made from animations, stock and earlier footage. Video 4's ending tease was re-voiced to match.*
+✅ **Finished 16 Dec:** video (5:10), thumbnail, subtitles and upload guide (`15-video5-youtube-upload-package.md`). Next episode teased: the history of coffee.
 - **Title:** 4 Types of Coffee Beans Explained: Arabica, Robusta, Liberica & Excelsa
 - **Thumbnail:** 4 COFFEE BEANS · YOU SHOULD KNOW · four bean tiles · BEAN TO CUP | EP-1
 - **Keywords:** types of coffee beans, arabica vs robusta, liberica coffee, excelsa coffee
