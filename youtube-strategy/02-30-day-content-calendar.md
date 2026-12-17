@@ -101,10 +101,11 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 
 ### Video 6 · Thu 31 Dec · The history of coffee · Bean to Cup Ep-2 (package: `16-video6-history-of-coffee-package.md`)
 *Package written 17 Dec: no filming, best title "How Coffee Conquered the World (The History of Coffee)". No café chains in the script (Sunil's rule); it ends with the three waves.*
-- **Topic:** From Ethiopian forests → Yemen and Mocha → Ottoman coffeehouses → Europe's "penny universities" → plantations → the three waves → modern café chains
-- **Title:** The History of Coffee in 7 Minutes: From Ethiopian Forests to Your Café
+✅ **Finished 17 Dec:** video (4:55), thumbnail, subtitles and upload guide (`17-video6-youtube-upload-package.md`). Next episode teased generically: "back behind the bar with a new Barista Academy lesson" (topic for Video 7 still open).
+- **Topic:** From Ethiopian forests → Yemen and Mocha → Ottoman coffeehouses → Europe's "penny universities" → plantations → espresso → the three waves
+- **Title:** How Coffee Conquered the World (The History of Coffee)
 - **Thumbnail:** HOW COFFEE CONQUERED THE WORLD · map + cup · BEAN TO CUP | EP-2
-- **Length:** 7–8 min
+- **Length:** 4:55
 - **Hook:** "Coffee was banned in Mecca in 1511, and people kept drinking it anyway. This is how a wild Ethiopian shrub took over the world."
 - **Film:** very little: an intro and outro of you at the bar, plus a few coffee shots. The rest is maps, public-domain art and an animated timeline. This is a good week to rest.
 - **Keywords:** history of coffee, coffee history, where did coffee come from, origin of coffee
@@ -119,7 +120,7 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 - **Topic:** Milk steaming (stretching, texturing, temperature), cup position and pour height, through to your first heart
 - **Title:** Latte Art for Beginners: Perfect Milk Steaming to Your First Heart
 - **Thumbnail:** YOUR FIRST HEART · blob ❌ vs heart ✅ · BARISTA ACADEMY | EP-4
-- **Length:** 7–8 min
+- **Length:** 4:55
 - **Hook:** "90% of latte art happens before you pour, in the steam wand. Fix the milk and the heart almost draws itself."
 - **Film:** ⚠️ **this needs a manual steam wand.** If your bar steams milk automatically, film at home or at a friend's café. Shots: the wand position close up, the milk before and after, slow-motion pours, a bad pour and a good pour.
 - **Keywords:** latte art for beginners (8.4k/mo, **+92%**), how to make latte art (24.3k/mo, **+84%**), latte art heart (17.6k/mo, competition **15**), how to steam milk for latte art

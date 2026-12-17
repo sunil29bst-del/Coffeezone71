@@ -1,0 +1,564 @@
+{
+ "name": "CoffeeZone_Video6_History_of_Coffee",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "In 1511, in the city of Mecca, officials and scholars put coffee on trial, and banned it.",
+  "People kept drinking it anyway, and soon the ban was overturned.",
+  "So how did a wild plant from the forests of Ethiopia end up in almost every city on Earth? Let's follow the journey.",
+  "I'm Sunil, a professional barista, and this is Coffee Zone. Welcome to Bean to Cup, Episode 2: the history of coffee.",
+  "Our story starts where Arabica still grows wild: the highland forests of Ethiopia.",
+  "You might know the story of Kaldi, a goat herder whose goats started dancing after eating red coffee cherries.",
+  "It's a lovely story, but it's a legend. It was first written down in the sixteen hundreds, centuries after it was supposed to have happened.",
+  "Nobody knows exactly when people first used the coffee plant. The first reliable records of coffee as a drink come from across the Red Sea.",
+  "In Yemen, in the fourteen hundreds, Sufi religious communities drank coffee to stay awake during night-time prayers.",
+  "Yemen began to farm coffee, and its port, Mocha, shipped it across the region. That's why \"mocha\" is still a coffee word today.",
+  "Even the word \"coffee\" comes from this journey: from the Arabic qahwa, to the Turkish kahve, the Italian caffè, and finally, coffee.",
+  "By the early fifteen hundreds, coffee had reached Mecca and Cairo. Coffeehouses became places to talk, play games and share the news.",
+  "That's exactly what made some rulers nervous. Coffee and coffeehouses were banned several times, and the bans never lasted.",
+  "In the fifteen fifties, coffeehouses opened in Istanbul, the capital of the Ottoman Empire.",
+  "And here in the Gulf, coffee became a symbol of generosity and welcome. In 2015, Arabic coffee was added to UNESCO's list of the world's intangible cultural heritage.",
+  "In the sixteen hundreds, traders brought coffee to Europe through port cities like Venice. By the middle of the century, coffeehouses were opening in Oxford and London.",
+  "In England, people called them \"penny universities\": for the price of a cup, you could sit down and join the conversation.",
+  "Some became famous businesses. Lloyd's of London, the insurance market, began in Edward Lloyd's coffeehouse in the sixteen eighties.",
+  "For a long time, almost all coffee came from Yemen. Then, according to a famous story, a pilgrim named Baba Budan carried seven coffee seeds from Yemen to India.",
+  "Around 1700, the Dutch began growing coffee on the island of Java, in today's Indonesia. That's why some people still call coffee \"java\".",
+  "Coffee plants were then shipped from Europe to colonies in the Caribbean and South America, and coffee spread across Latin America during the seventeen hundreds.",
+  "By the eighteen hundreds, Brazil had become the world's biggest coffee producer, and it still is today.",
+  "But we should be honest: much of that coffee was grown by enslaved people and forced labour, especially in the Caribbean and Brazil. That's part of coffee's story too.",
+  "In 1884, in Turin, an Italian inventor named Angelo Moriondo patented one of the first espresso machines. Over the next decades, Italian machines made coffee fast, and later, with rich crema.",
+  "Today, coffee people often talk about three \"waves\" of coffee.",
+  "The first wave brought coffee into almost every home: cheap, easy, and often instant. The second wave made the café a place to meet, with espresso drinks like lattes and cappuccinos. The third wave treats coffee like wine: where it was grown, how it was processed, and how it was roasted.",
+  "And that's where baristas like me come in. Every cup you order today carries more than five hundred years of history.",
+  "Quick recap: the forests of Ethiopia, Yemen's night prayers and the port of Mocha, the coffeehouses of Mecca, Cairo and Istanbul, Europe's penny universities, the plantations, espresso, and the three waves.",
+  "Tell me in the comments: where does coffee's story start in your country, and how do people drink it there?",
+  "In the next episode, we're back behind the bar with a new Barista Academy lesson.",
+  "If you enjoyed this, subscribe and turn on notifications so you don't miss it. I'm Sunil, and I'll see you behind the bar."
+ ],
+ "section_ends": [
+  2,
+  3,
+  7,
+  10,
+  14,
+  17,
+  22,
+  26,
+  27,
+  30
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Bean to Cup"
+ },
+ "chapters": {
+  "0": "Coffee was banned",
+  "3": "Intro",
+  "4": "Ethiopia & the Kaldi legend",
+  "8": "Yemen and the port of Mocha",
+  "10": "Where the word 'coffee' comes from",
+  "11": "The first coffeehouses & the bans",
+  "15": "Coffee reaches Europe",
+  "18": "Coffee goes global",
+  "22": "The dark side of the plantations",
+  "23": "Espresso is born",
+  "24": "The three waves",
+  "27": "Quick recap",
+  "28": "Your turn"
+ },
+ "sources": {
+  "R": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8e7a0367-173308.mp4",
+  "E": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dde332c5-219855.mp4",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "c2": "stock/c2.mp4",
+  "d1": "stock/d1.mp4",
+  "e2": "stock/e2.mp4",
+  "sh1": "stock/sh1.mp4",
+  "t1": "stock/t1.mp4",
+  "t2": "stock/t2.mp4",
+  "v5_b2": "stock/v5_b2.mp4",
+  "H_ban": "anim/h_ban.mp4",
+  "H_ban2": "anim/h_ban2.mp4",
+  "H_route": "anim/h_route.mp4",
+  "H_ethiopia": "anim/h_ethiopia.mp4",
+  "H_kaldi": "anim/h_kaldi.mp4",
+  "H_legend": "anim/h_legend.mp4",
+  "H_redsea": "anim/h_redsea.mp4",
+  "H_mocha": "anim/h_mocha.mp4",
+  "H_words": "anim/h_words.mp4",
+  "H_coffeehouse": "anim/h_coffeehouse.mp4",
+  "H_bans": "anim/h_bans.mp4",
+  "H_istanbul": "anim/h_istanbul.mp4",
+  "H_unesco": "anim/h_unesco.mp4",
+  "H_europe": "anim/h_europe.mp4",
+  "H_penny": "anim/h_penny.mp4",
+  "H_budan": "anim/h_budan.mp4",
+  "H_java": "anim/h_java.mp4",
+  "H_americas": "anim/h_americas.mp4",
+  "H_brazil": "anim/h_brazil.mp4",
+  "H_dark": "anim/h_dark.mp4",
+  "H_espresso": "anim/h_espresso.mp4",
+  "H_waves1": "anim/h_waves1.mp4",
+  "H_waves2": "anim/h_waves2.mp4",
+  "H_recap": "anim/h_recap.mp4"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Professional Barista · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BEAN TO CUP · EP. 2",
+   "sub": "the history of coffee",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_sufi": {
+   "type": "lower_third",
+   "title": "YEMEN · 1400s",
+   "sub": "Sufi communities: coffee to stay awake for night-time prayers",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_gulf": {
+   "type": "lower_third",
+   "title": "HERE IN THE GULF",
+   "sub": "coffee: a symbol of generosity and welcome",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_lloyds": {
+   "type": "lower_third",
+   "title": "LLOYD'S OF LONDON",
+   "sub": "the insurance market began in Edward Lloyd's coffeehouse, 1680s",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_italy": {
+   "type": "lower_third",
+   "title": "ITALIAN ESPRESSO MACHINES",
+   "sub": "made coffee fast… and later, with rich crema",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_500": {
+   "type": "lower_third",
+   "title": "500+ YEARS OF HISTORY",
+   "sub": "in every cup you order today",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_comment": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "where does coffee's story start in your country?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar · a new Barista Academy lesson",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "new Coffee Zone episodes every week",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "H_ban",
+     0,
+     7.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_ban2",
+     0,
+     5.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_route",
+     0,
+     8.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     3,
+     5
+    ],
+    [
+     "t1",
+     0,
+     4
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_ethiopia",
+     0,
+     6.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_kaldi",
+     0,
+     7.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_legend",
+     0,
+     9.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_redsea",
+     0,
+     9.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "c2",
+     0,
+     7.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_sufi",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_mocha",
+     0,
+     9.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_words",
+     0,
+     10.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_coffeehouse",
+     0,
+     9.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_bans",
+     0,
+     9.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_istanbul",
+     0,
+     3.4
+    ],
+    [
+     "t2",
+     2,
+     2.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "d1",
+     0,
+     5.0
+    ],
+    [
+     "H_unesco",
+     0,
+     7.0
+    ]
+   ],
+   "overlays": [
+    [
+     "l_gulf",
+     0.4,
+     4.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_europe",
+     0,
+     10.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_penny",
+     0,
+     7.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "sh1",
+     0,
+     8.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_lloyds",
+     0.6,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_budan",
+     0,
+     12.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_java",
+     0,
+     10.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_americas",
+     0,
+     9.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_brazil",
+     0,
+     7.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_dark",
+     0,
+     11.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_espresso",
+     0,
+     7.0
+    ],
+    [
+     "E",
+     0,
+     7.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_italy",
+     7.6,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_waves1",
+     0,
+     5.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_waves2",
+     0,
+     19.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     20,
+     7.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_500",
+     0.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "H_recap",
+     0,
+     16.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "v5_b2",
+     0,
+     3.5
+    ],
+    [
+     "t1",
+     4,
+     3.0
+    ]
+   ],
+   "overlays": [
+    [
+     "l_comment",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "e2",
+     0,
+     5.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SUB",
+     0,
+     6.3
+    ],
+    [
+     "P3",
+     0,
+     1.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_sub",
+     0.4,
+     null
+    ]
+   ]
+  }
+ ]
+}
