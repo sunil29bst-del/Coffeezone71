@@ -99,7 +99,8 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 - **Keywords:** types of coffee beans, arabica vs robusta, liberica coffee, excelsa coffee
 - **Accuracy note:** caffeine only for Arabica vs Robusta (up to ~2×, sourced); Excelsa's 2025 reclassification sourced; no production percentages.
 
-### Video 6 · Thu 31 Dec · The history of coffee
+### Video 6 · Thu 31 Dec · The history of coffee · Bean to Cup Ep-2 (package: `16-video6-history-of-coffee-package.md`)
+*Package written 17 Dec: no filming, best title "How Coffee Conquered the World (The History of Coffee)". No café chains in the script (Sunil's rule); it ends with the three waves.*
 - **Topic:** From Ethiopian forests → Yemen and Mocha → Ottoman coffeehouses → Europe's "penny universities" → plantations → the three waves → modern café chains
 - **Title:** The History of Coffee in 7 Minutes: From Ethiopian Forests to Your Café
 - **Thumbnail:** HOW COFFEE CONQUERED THE WORLD · map + cup · BEAN TO CUP | EP-2
