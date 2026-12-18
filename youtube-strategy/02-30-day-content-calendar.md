@@ -131,7 +131,8 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 - **Keywords:** latte art for beginners (8.4k/mo, **+92%**), how to make latte art (24.3k/mo, **+84%**), latte art heart (17.6k/mo, competition **15**), how to steam milk for latte art
 - **CTA:** "Post your first heart and tag @barista.sunil. I'll feature the best ones."
 
-### Video 8 · Thu 7 Jan · Barista interview questions
+### Video 8 · Thu 7 Jan · Barista interview questions (package: `20-video8-barista-interview-package.md`)
+*18 Dec: Sunil records his own voice (no AI credits). Two formats: 16:9 long video (~4.5 min) + a 9:16 cut (≤ 90 s) for Reels / Facebook / Shorts, posted Sat 9 Jan as a pointer to the long video.*
 - **Topic:** The 10 most common questions and how to answer them; what to wear; the practical bar test; what managers look for
 - **Title:** Barista Interview Questions & Answers (From a Professional Barista)
 - **Thumbnail:** GET HIRED · you + a question-mark graphic · BARISTA CAREER | EP-1
