@@ -5,7 +5,7 @@
 | File | Where it goes |
 |---|---|
 | `CoffeeZone_Video7_Barista_Workflow.mp4` (4:06, 1080p) | Upload button |
-| `CoffeeZone_Video7_thumbnail_1280x720.jpg` | Details → Thumbnail |
+| `CoffeeZone_Video7_thumbnail_rush_1280x720.jpg` | Details → Thumbnail |
 | `CoffeeZone_Video7_subtitles_EN.srt` | Video elements → Subtitles → English → Upload file → "With timing" |
 
 ### What's in the edit
@@ -75,11 +75,13 @@ Narration in this video uses an AI-generated voice.
 ```
 
 ### Thumbnail
-Upload `CoffeeZone_Video7_thumbnail_1280x720.jpg`:
-- **WORK FAST** at the top;
-- left: a drawn messy bar (cups everywhere, a dirty wand), with **SLOW ❌**;
-- right: you at your bar, with **SMOOTH ✅** (branded cups blurred);
-- the badge **BARISTA ACADEMY | EP-5**.
+Upload `CoffeeZone_Video7_thumbnail_rush_1280x720.jpg` (main, new 18 Dec):
+- you at your bar, smiling and pointing down the full bar, cut out with an amber glow;
+- **HOW TO HANDLE / RUSH HOURS / BAR WORKFLOW**, with two flying order tickets;
+- the badge **BARISTA ACADEMY | EP-5**;
+- branded cups, cap and apron print blurred.
+
+Test & Compare (thumbnail test): `CoffeeZone_Video7_thumbnail_1280x720.jpg` (WORK FAST · SLOW ❌ / SMOOTH ✅).
 
 ### Playlists
 - ✅ **Barista Academy** (Episode 5)
