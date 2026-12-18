@@ -99,208 +99,266 @@ A milk drink has two slow parts:
 the espresso and the milk.
 
 24
-00:01:08,997 --> 00:01:11,731
+00:01:08,997 --> 00:01:12,076
 If you do them one
 after the other, you wait.
 
 25
-00:01:11,771 --> 00:01:16,846
-If you start the shot first, and steam
-the milk while it runs, both finish at about
+00:01:12,116 --> 00:01:15,057
+So at my bar,
+we follow a beverage routine:
 
 26
-00:01:16,886 --> 00:01:17,708
-the same time.
+00:01:15,097 --> 00:01:17,552
+six steps, always in the same order.
 
 27
-00:01:18,048 --> 00:01:18,214
-So:
+00:01:17,892 --> 00:01:18,205
+One:
 
 28
-00:01:18,254 --> 00:01:22,057
-start the shot first, because
-the machine does the work.
+00:01:18,245 --> 00:01:19,441
+pour the milk.
 
 29
-00:01:22,397 --> 00:01:24,787
-While it pours, steam your milk.
+00:01:19,481 --> 00:01:19,794
+Two:
 
 30
-00:01:25,127 --> 00:01:27,733
-When the milk is ready, the shot is ready.
+00:01:19,834 --> 00:01:21,119
+steam the milk.
 
 31
-00:01:27,773 --> 00:01:31,199
-No waiting, and no shot
-sitting there losing its crema.
+00:01:21,159 --> 00:01:21,649
+Three:
 
 32
-00:01:31,539 --> 00:01:32,933
-Right after steaming:
+00:01:21,689 --> 00:01:25,976
+queue the shot, so it
+runs while the milk steams.
 
 33
-00:01:32,973 --> 00:01:35,868
+00:01:26,316 --> 00:01:26,682
+Four:
+
+34
+00:01:26,722 --> 00:01:27,820
+add the syrup.
+
+35
+00:01:27,860 --> 00:01:28,227
+Five:
+
+36
+00:01:28,267 --> 00:01:29,934
+clean the steam wand.
+
+37
+00:01:29,974 --> 00:01:30,259
+Six:
+
+38
+00:01:30,299 --> 00:01:34,243
+finish the drink, and
+connect with your customer.
+
+39
+00:01:34,583 --> 00:01:37,257
+The milk takes longest,
+so it starts first.
+
+40
+00:01:37,297 --> 00:01:42,432
+The shot is ready right when the milk
+is, so it never sits there losing its crema.
+
+41
+00:01:42,772 --> 00:01:44,165
+Right after steaming:
+
+42
+00:01:44,205 --> 00:01:47,100
 purge the steam wand,
 wipe it, purge again.
 
-34
-00:01:35,908 --> 00:01:37,847
+43
+00:01:47,140 --> 00:01:49,080
 It takes about three seconds.
 
-35
-00:01:38,787 --> 00:01:41,114
+44
+00:01:50,020 --> 00:01:52,346
 Skip it, and milk dries on the wand.
 
-36
-00:01:41,154 --> 00:01:46,242
+45
+00:01:52,386 --> 00:01:57,474
 Then it's harder to clean, it's unhygienic,
 and the next jug of milk can taste
 
-37
-00:01:46,282 --> 00:01:46,636
+46
+00:01:57,514 --> 00:01:57,869
 burnt.
 
-38
-00:01:46,976 --> 00:01:48,393
+47
+00:01:58,209 --> 00:01:59,626
 Same with the counter.
 
-39
-00:01:48,433 --> 00:01:51,969
+48
+00:01:59,666 --> 00:02:03,202
 Wipe drips as they happen, not
 at the end of the rush.
 
-40
-00:01:52,009 --> 00:01:56,340
+49
+00:02:03,242 --> 00:02:07,573
 A clean bar is a faster bar,
 because you never stop to fix a mess.
 
-41
-00:01:56,680 --> 00:01:59,831
+50
+00:02:07,913 --> 00:02:11,063
 When orders come in, don't
 read only the first one.
 
-42
-00:01:59,871 --> 00:02:01,708
+51
+00:02:11,103 --> 00:02:12,940
 Look at the next two or three.
 
-43
-00:02:02,648 --> 00:02:07,173
-If the next drinks use the same milk,
-you can often steam for two drinks in one
+52
+00:02:13,880 --> 00:02:17,615
+With more than one
+drink, we use beverage sequencing.
 
-44
-00:02:07,213 --> 00:02:10,236
-bigger pitcher, as long as
-the foam fits both drinks.
+53
+00:02:17,655 --> 00:02:18,256
+Rule one:
 
-45
-00:02:10,576 --> 00:02:15,961
-Different milks, or very different foam, like
-a dry cappuccino and a flat white,
+54
+00:02:18,296 --> 00:02:20,606
+two drinks at a time, never more.
 
-46
-00:02:16,001 --> 00:02:17,928
-still need their own pitcher.
+55
+00:02:20,946 --> 00:02:21,573
+Rule two:
 
-47
-00:02:18,268 --> 00:02:20,707
-With three drinks, the same rule works.
+56
+00:02:21,613 --> 00:02:23,202
+replace like for like.
 
-48
-00:02:20,747 --> 00:02:25,856
-Start the shots, steam while they run,
-pour in order, and hand them out together.
+57
+00:02:23,242 --> 00:02:27,274
+A pitcher comes off the
+wand, the next pitcher goes on.
 
-49
-00:02:26,796 --> 00:02:29,188
+58
+00:02:27,314 --> 00:02:30,310
+A shot finishes, the next shot is queued.
+
+59
+00:02:30,650 --> 00:02:31,413
+Rule three:
+
+60
+00:02:31,453 --> 00:02:33,385
+start second, finish first.
+
+61
+00:02:33,425 --> 00:02:39,080
+Start the second drink, then finish the
+first one, so the machine never stands
+
+62
+00:02:39,120 --> 00:02:39,518
+still.
+
+63
+00:02:40,458 --> 00:02:42,850
 Never skip the pour to save time.
 
-50
-00:02:29,228 --> 00:02:32,947
+64
+00:02:42,890 --> 00:02:46,609
 A rushed pour is the
 one thing every customer sees.
 
-51
-00:02:33,287 --> 00:02:36,427
+65
+00:02:46,949 --> 00:02:50,089
 Being fast isn't about
 moving your hands faster.
 
-52
-00:02:36,467 --> 00:02:39,673
+66
+00:02:50,129 --> 00:02:53,335
 It's about doing fewer
 steps, in the right order.
 
-53
-00:02:40,613 --> 00:02:43,159
+67
+00:02:54,275 --> 00:02:56,821
 So, the number-one habit I promised?
 
-54
-00:02:43,499 --> 00:02:46,052
+68
+00:02:57,161 --> 00:02:59,714
 Reset your station after every drink.
 
-55
-00:02:46,092 --> 00:02:50,538
+69
+00:02:59,754 --> 00:03:04,200
 Pitcher rinsed, wand clean, cloth
 back in its place, cups ready.
 
-56
-00:02:50,878 --> 00:02:53,242
+70
+00:03:04,540 --> 00:03:06,904
 It feels slower for the first few days.
 
-57
-00:02:53,282 --> 00:02:58,359
+71
+00:03:06,944 --> 00:03:12,021
 But after a week, your next drink always
 starts from a clean, ready bar, and that's
 
-58
-00:02:58,399 --> 00:03:00,086
+72
+00:03:12,061 --> 00:03:13,748
 where real speed comes from.
 
-59
-00:03:00,426 --> 00:03:01,272
+73
+00:03:14,088 --> 00:03:14,871
 Quick recap:
 
-60
-00:03:01,312 --> 00:03:07,258
-set up your station, start the shot first,
-clean as you go, read ahead, and reset
+74
+00:03:14,911 --> 00:03:20,294
+set up your station, follow the beverage
+routine, clean as you go, sequence two
 
-61
-00:03:07,298 --> 00:03:08,588
-after every drink.
+75
+00:03:20,334 --> 00:03:23,452
+drinks at a time,
+and reset after every drink.
 
-62
-00:03:09,528 --> 00:03:11,838
+76
+00:03:24,392 --> 00:03:26,701
 Baristas, what's your best speed tip?
 
-63
-00:03:11,878 --> 00:03:12,981
+77
+00:03:26,741 --> 00:03:27,845
 And if you're new:
 
-64
-00:03:13,021 --> 00:03:14,886
+78
+00:03:27,885 --> 00:03:29,750
 which step is hardest for you?
 
-65
-00:03:14,926 --> 00:03:16,410
+79
+00:03:29,790 --> 00:03:31,274
 Tell me in the comments.
 
-66
-00:03:17,350 --> 00:03:20,445
+80
+00:03:32,214 --> 00:03:35,309
 In the next episode, we
 leave the bar for a moment:
 
-67
-00:03:20,485 --> 00:03:24,625
+81
+00:03:35,349 --> 00:03:39,488
 the most common barista interview
 questions, and how to answer them.
 
-68
-00:03:24,965 --> 00:03:28,185
+82
+00:03:39,828 --> 00:03:43,048
 If this helped, subscribe
 and turn on notifications.
 
-69
-00:03:28,225 --> 00:03:30,881
+83
+00:03:43,088 --> 00:03:45,744
 I'm Sunil, and I'll
 see you behind the bar.

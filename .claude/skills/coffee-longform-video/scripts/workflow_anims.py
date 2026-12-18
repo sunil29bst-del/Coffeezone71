@@ -184,7 +184,7 @@ def sc_less(d, t):  # V02 (1.3 s)
 
 def sc_steps(d, t):  # V03: the steps of one milk drink, then the one habit
     text(d, (960, 200), "THE ORDER OF STEPS", 70, AMBER, "Black", anchor="mm", a=ramp(t, 1.2, 0.4))
-    steps = ["CUP", "SHOT", "MILK", "WIPE", "POUR", "SERVE"]
+    steps = ["MILK", "STEAM", "SHOT", "SYRUP", "CLEAN", "FINISH"]
     for i, s in enumerate(steps):
         x = 260 + i * 280; t0 = 1.6 + i * 0.35; a = ramp(t, t0, 0.3)
         if a <= 0: continue
@@ -391,7 +391,7 @@ def sc_reset(d, t):  # V25
 
 def sc_recap(d, t):  # V27
     text(d, (960, 120), "QUICK RECAP", 70, AMBER, "Black", anchor="mm", a=ramp(t, 0.1, 0.4))
-    items = [("1", "Set up your station", 0.8), ("2", "Start the shot first", 2.4), ("3", "Clean as you go", 4.0), ("4", "Read ahead", 5.2), ("5", "Reset after every drink", 6.4)]
+    items = [("1", "Set up your station", 0.8), ("2", "Follow the beverage routine", 2.4), ("3", "Clean as you go", 4.4), ("4", "Sequence two drinks at a time", 5.7), ("5", "Reset after every drink", 8.1)]
     for i, (n, s, t0) in enumerate(items):
         a = ramp(t, t0, 0.35); y = 270 + i * 150
         if a <= 0: continue
@@ -400,12 +400,139 @@ def sc_recap(d, t):  # V27
         text(d, (550, y), n, 56, (20, 14, 8), "Black", anchor="mm", a=a)
         text(d, (650, y), s, 60, (255, 255, 255), "ExtraBold", anchor="lm", a=a)
 
+# ---------------- beverage routine & sequencing (v2, Sunil's bar standard) ----------------
+ROUTINE = [("POUR THE MILK", "into the pitcher"), ("STEAM THE MILK", "pitcher on the wand"),
+           ("QUEUE THE SHOT", "it runs while the milk steams"), ("ADD SYRUP", "into the cup"),
+           ("CLEAN THE WAND", "purge · wipe · purge"), ("FINISH & CONNECT", "name, smile, hand it over")]
+
+def routine_cards(d, t, shows, done_before=None, active=None, y0=420):
+    """3x2 grid of the six routine steps. shows: {i: t_show} (i hidden before); done_before: dim cards < n"""
+    for i, (lab, sub) in enumerate(ROUTINE):
+        cx = 400 + (i % 3) * 560; cy = y0 + (i // 3) * 300
+        slot = ramp(t, 0.0, 0.3) if shows.get("slots") is not None and t >= shows["slots"] else 0
+        a = ramp(t, shows[i], 0.35) if i in shows else 0
+        dim = 0.45 if (done_before is not None and i < done_before) else 1.0
+        if a <= 0 and slot <= 0: continue
+        on = (active is not None and active(t) == i)
+        col = GREEN if on else AMBER
+        base = max(a, 0.35 * ramp(t, shows.get("slots", 99), 0.4))
+        d.rounded_rectangle(P(cx - 265, cy - 115, cx + 265, cy + 115), radius=26 * S,
+                            fill=col + (int((70 if a > 0 else 20) * base * dim),), outline=col + (int(255 * base * dim),), width=(6 if on else 4) * S)
+        d.ellipse(P(cx - 240, cy - 95, cx - 160, cy - 15), fill=col + (int(255 * base * dim),))
+        text(d, (cx - 200, cy - 55), str(i + 1), 50, (20, 14, 8), "Black", anchor="mm", a=base * dim)
+        if a > 0:
+            text(d, (cx - 140, cy - 55), lab, 36, (255, 255, 255), "Black", anchor="lm", a=a * dim)
+            text(d, (cx, cy + 50), sub, 32, CREAM, "SemiBold", anchor="mm", a=a * dim)
+
+def sc_routine0(d, t):  # V11: one after the other → our beverage routine, six steps
+    a0 = 1 - ramp(t, 2.8, 0.4)
+    if a0 > 0:
+        text(d, (960, 200), "ONE AFTER THE OTHER", 56, RED, "Black", anchor="mm", a=ramp(t, 0.3, 0.4) * a0)
+        gantt(d, t if t < 2.8 else 99, [("MILK", 0, 7, MILK_C, 0.4), ("SHOT", 7, 6, ESP_C, 0.8)], X0, 420, SX)
+        if t > 1.9:
+            x = X0 + 13 * SX; aa = ramp(t, 1.9, 0.3) * a0
+            d.line(P(x, 400, x, 620), fill=RED + (int(255 * aa),), width=5 * S)
+            text(d, (x - 10, 680), "you wait…", 44, RED, "Black", anchor="rm", a=aa)
+        return
+    text(d, (960, 120), "THE BEVERAGE ROUTINE", 72, AMBER, "Black", anchor="mm", a=ramp(t, 4.6, 0.4))
+    text(d, (960, 200), "six steps · always in the same order", 44, CREAM, "SemiBold", anchor="mm", a=ramp(t, 6.0, 0.4))
+    routine_cards(d, t, {"slots": 6.0})
+
+def sc_routine1(d, t):  # V12: steps 1–3
+    text(d, (960, 120), "THE BEVERAGE ROUTINE", 72, AMBER, "Black", anchor="mm")
+    routine_cards(d, t, {"slots": 0, 0: 0.1, 1: 1.7, 2: 3.4},
+                  active=lambda t: 0 if t < 1.7 else 1 if t < 3.4 else 2)
+    if t > 5.3:
+        chip(d, t, 5.3, (960, 990), "MILK STEAMS + SHOT RUNS = AT THE SAME TIME", GREEN, 40, anchor="m")
+
+def sc_routine2(d, t):  # V13: steps 4–6
+    text(d, (960, 120), "THE BEVERAGE ROUTINE", 72, AMBER, "Black", anchor="mm")
+    routine_cards(d, t, {"slots": 0, 0: -1, 1: -1, 2: -1, 3: 0.1, 4: 1.6, 5: 3.9}, done_before=3,
+                  active=lambda t: 3 if t < 1.6 else 4 if t < 3.9 else 5)
+    chip(d, t, 6.1, (960, 990), "CONNECT = say their name, smile, hand it over", AMBER, 40, anchor="m")
+
+def sc_milkfirst(d, t):  # V14
+    text(d, (960, 150), "WHY MILK FIRST?", 72, AMBER, "Black", anchor="mm", a=ramp(t, 0.1, 0.4))
+    gantt(d, t, [("MILK", 0, 8, MILK_C, 0.3), ("SHOT", 1.5, 6.5, ESP_C, 2.7)], X0, 330, SX)
+    text(d, (X0 + 4.0 * SX, 300), "takes longest → starts first", 34, CREAM, "SemiBold", anchor="mm", a=ramp(t, 1.0, 0.4))
+    a = ramp(t, 3.8, 0.4)
+    if a > 0:
+        x = X0 + 8 * SX
+        d.line(P(x, 310, x, 530), fill=GREEN + (int(255 * a),), width=5 * S)
+        check(d, x, 590, a)
+        text(d, (x + 60, 590), "shot ready = milk ready", 44, GREEN, "Black", anchor="lm", a=a)
+    chip(d, t, 5.3, (960, 780), "THE SHOT NEVER SITS AND LOSES ITS CREMA", AMBER, 44, anchor="m")
+    text(d, (960, 1010), "Bar lengths are an example, not a timing standard", 26, CREAM, "Medium", anchor="mm", a=ramp(t, 0.5, 0.4) * .8)
+
+def sc_seq1(d, t):  # V19: beverage sequencing, rule 1: two drinks at a time
+    text(d, (960, 140), "BEVERAGE SEQUENCING", 72, AMBER, "Black", anchor="mm", a=ramp(t, 1.8, 0.4))
+    chip(d, t, 3.4, (960, 250), "RULE 1 · TWO DRINKS AT A TIME", GREEN, 46, anchor="m")
+    labs = ["LATTE", "CAPPUCCINO", "MOCHA", "FLAT WHITE"]
+    for i, lab in enumerate(labs):
+        x = 420 + i * 360; a = ramp(t, 0.3 + i * 0.2, 0.3)
+        hl = i < 2 and t > 4.1
+        if i >= 2 and t > 4.1: a *= 1 - 0.55 * ramp(t, 4.1, 0.4)
+        ticket(d, x, 560, a, lab, hl=hl, w=300, h=200)
+    a = ramp(t, 4.3, 0.4)
+    if a > 0:
+        d.rounded_rectangle(P(250, 430, 950, 690), radius=24 * S, outline=GREEN + (int(255 * a),), width=6 * S)
+        text(d, (600, 750), "working now", 40, GREEN, "Black", anchor="mm", a=a)
+        text(d, (1320, 750), "wait their turn", 40, CREAM, "SemiBold", anchor="mm", a=a)
+    chip(d, t, 5.9, (960, 900), "NEVER MORE THAN TWO", RED, 44, anchor="m")
+
+def sc_seq2(d, t):  # V20: rule 2: replace like for like
+    text(d, (960, 130), "RULE 2 · REPLACE LIKE FOR LIKE", 64, GREEN, "Black", anchor="mm", a=ramp(t, 0.2, 0.4))
+    # steam wand station (left) and espresso station (right)
+    for cx, lab in [(560, "STEAM WAND"), (1360, "ESPRESSO")]:
+        a = ramp(t, 0.5, 0.4)
+        d.rounded_rectangle(P(cx - 300, 260, cx + 300, 820), radius=28 * S, fill=(60, 44, 34, int(220 * a)), outline=(150, 130, 110, int(255 * a)), width=3 * S)
+        text(d, (cx, 310), lab, 40, CREAM, "Black", anchor="mm", a=a)
+    # wand: pitcher 1 slides off left, pitcher 2 slides on
+    d.line(P(560, 360, 560, 560), fill=STEEL + (255,), width=12 * S)
+    m1 = ease((t - 2.5) / 0.9); m2 = ease((t - 4.0) / 0.9)
+    pitcher(d, 560 - 210 * m1, 720 + 0 * m1, 1 - 0.4 * m1, 1.0, milk=0.75)
+    if t > 3.6: pitcher(d, 560 + 210 * (1 - m2), 720, ramp(t, 3.6, 0.3), 1.0, milk=0.75)
+    if m1 > 0.5: text(d, (350, 780), "done", 32, CREAM, "SemiBold", anchor="mm", a=m1)
+    if m2 > 0.9: text(d, (560, 780), "next pitcher on", 32, GREEN, "Black", anchor="mm", a=m2)
+    # espresso: cup 1 slides off, next shot queued
+    def cupshape(x, y, a, fill_k):
+        if a <= 0: return
+        d.polygon([tuple(P(*q)) for q in ((x - 60, y - 90), (x + 60, y - 90), (x + 45, y + 20), (x - 45, y + 20))], fill=(245, 238, 225, int(255 * a)))
+        if fill_k > 0: d.polygon([tuple(P(*q)) for q in ((x - 55, y - 90 + 100 * (1 - fill_k) + 5), (x + 55, y - 90 + 100 * (1 - fill_k) + 5), (x + 45, y + 15), (x - 45, y + 15))], fill=ESP_C + (int(255 * a),))
+    n1 = ease((t - 5.8) / 0.9); n2 = ease((t - 6.8) / 0.8)
+    d.rounded_rectangle(P(1300, 380, 1420, 440), radius=10 * S, fill=(30, 30, 32, 255))
+    cupshape(1360 + 210 * n1, 690, 1 - 0.4 * n1, 1.0)
+    if t > 6.5:
+        cupshape(1360 - 210 * (1 - n2), 690, ramp(t, 6.5, 0.3), max(0, (t - 7.4) / 2.0))
+    chip(d, t, 7.2, (1360, 870), "NEXT SHOT QUEUED", GREEN, 36, anchor="m")
+    chip(d, t, 4.4, (560, 870), "NEXT MILK ON", GREEN, 36, anchor="m")
+
+def sc_seq3(d, t):  # V21: rule 3: start second, finish first
+    text(d, (960, 110), "RULE 3 · START SECOND, FINISH FIRST", 60, GREEN, "Black", anchor="mm", a=ramp(t, 0.3, 0.4))
+    sx = 62; x0 = 470
+    rows = [("MILK 1", 0, 6, MILK_C, 0.9), ("SHOT 1", 1.5, 4.5, ESP_C, 1.2),
+            ("MILK 2", 6.2, 6, MILK_C, 2.9), ("SHOT 2", 7.7, 4.5, ESP_C, 3.3),
+            ("FINISH 1", 6.8, 2.6, AMBER, 4.6), ("FINISH 2", 12.4, 2.6, AMBER, 6.0)]
+    gantt(d, t, rows, x0, 210, sx, rh=58, gap=22)
+    a = ramp(t, 2.9, 0.4)
+    if a > 0:
+        x = x0 + 6.2 * sx; d.line(P(x, 190, x, 700), fill=GREEN + (int(255 * a),), width=4 * S)
+        text(d, (x - 12, 740), "1 · START THE 2nd", 34, GREEN, "Black", anchor="rm", a=a)
+    a = ramp(t, 4.6, 0.4)
+    if a > 0:
+        x = x0 + 6.8 * sx; d.line(P(x, 190, x, 700), fill=AMBER + (int(255 * a),), width=4 * S)
+        text(d, (x + 12, 740), "2 · FINISH THE 1st", 34, AMBER, "Black", anchor="lm", a=a)
+    chip(d, t, 6.8, (960, 880), "THE MACHINE NEVER STANDS STILL", AMBER, 44, anchor="m")
+    text(d, (960, 1010), "An example order, not a timing standard", 26, CREAM, "Medium", anchor="mm", a=ramp(t, 0.5, 0.4) * .8)
+
 SCENES = {
     "w_less": (sc_less, 1.7), "w_steps": (sc_steps, 7.7), "w_tease": (sc_tease, 4.0), "w_define": (sc_define, 8.2),
     "w_chef": (sc_chef, 9.7), "w_station": (sc_station, 8.7), "w_walk": (sc_walk, 7.8), "w_twoslow": (sc_twoslow, 7.3),
     "w_overlap": (sc_overlap, 9.2), "w_together": (sc_together, 6.6), "w_dirty": (sc_dirty, 8.4), "w_tickets": (sc_tickets, 5.6),
     "w_onepitcher": (sc_onepitcher, 8.1), "w_twopitchers": (sc_twopitchers, 7.9), "w_three": (sc_three, 8.1), "w_fewer": (sc_fewer, 6.9),
-    "w_habit": (sc_habit, 3.1), "w_reset": (sc_reset, 7.6), "w_recap": (sc_recap, 8.7),
+    "w_habit": (sc_habit, 3.1), "w_reset": (sc_reset, 7.6), "w_recap": (sc_recap, 9.8),
+    "w_routine0": (sc_routine0, 9.0), "w_routine1": (sc_routine1, 8.5), "w_routine2": (sc_routine2, 8.4),
+    "w_milkfirst": (sc_milkfirst, 8.3), "w_seq1": (sc_seq1, 7.2), "w_seq2": (sc_seq2, 9.8), "w_seq3": (sc_seq3, 9.3),
 }
 
 def still(name, t, out):

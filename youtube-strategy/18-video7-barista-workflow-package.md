@@ -1,6 +1,18 @@
 # Video Package · Video 7 · Barista Workflow: Faster Drinks, Same Quality
 Publish: **Mon 4 Jan 2027, 16:00 Kuwait** · Series: **Barista Academy Ep. 5** · Target: 4–5 min
 
+> **Updated 18 Dec (v2), Sunil's bar standard:** the section "start the shot first" was replaced by the **beverage routine** (pour the milk, steam the milk, queue the shot, add syrup, clean the wand, finish & connect) and **beverage sequencing** (two drinks at a time, replace like for like, start second, finish first). These 8 lines replace the ones below; the final upload copy is in `19-video7-youtube-upload-package.md`.
+>
+> `V11` If you do them one after the other, you wait. So at my bar, we follow a beverage routine: six steps, always in the same order.
+> `V12` One: pour the milk. Two: steam the milk. Three: queue the shot, so it runs while the milk steams.
+> `V13` Four: add the syrup. Five: clean the steam wand. Six: finish the drink, and connect with your customer.
+> `V14` The milk takes longest, so it starts first. The shot is ready right when the milk is, so it never sits there losing its crema.
+> `V19` With more than one drink, we use beverage sequencing. Rule one: two drinks at a time, never more.
+> `V20` Rule two: replace like for like. A pitcher comes off the wand, the next pitcher goes on. A shot finishes, the next shot is queued.
+> `V21` Rule three: start second, finish first. Start the second drink, then finish the first one, so the machine never stands still.
+> `V27` Quick recap: set up your station, follow the beverage routine, clean as you go, sequence two drinks at a time, and reset after every drink.
+
+
 *Moved up from Video 9 because Video 6 ends with "back behind the bar with a new Barista Academy lesson". Video 9 (11 Jan) is now open: Holiday drinks would be out of date by then, so pick it from the analytics.*
 *Made without new filming: animations, your earlier bar clips (R, E, C1–C4, P) and stock. Every step is said in a way that fits an automatic café machine (no portafilter, tamper or grinder shown), so nothing claims more than the footage shows. No café chains, menus or market talk.*
 
