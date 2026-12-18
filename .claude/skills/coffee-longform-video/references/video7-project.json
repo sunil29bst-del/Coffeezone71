@@ -1,0 +1,541 @@
+{
+ "name": "CoffeeZone_Video7_Barista_Workflow",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "During a rush, the fastest baristas don't move faster.",
+  "They move less.",
+  "Today I'll show you the order of steps that saves the most time, and the one habit that keeps every drink just as good.",
+  "Stay to the end for that one. Most new baristas skip it.",
+  "I'm Sunil, a professional barista, and this is Coffee Zone. Welcome to Barista Academy, Episode 5: barista workflow.",
+  "Workflow simply means the order you do things in, and where everything is. Get those two right, and speed comes by itself.",
+  "Think of a chef's kitchen. Before service, everything they need is within one step. Chefs call it \"mise en place\": everything in its place.",
+  "Do the same at your bar. Cups stacked by size next to the machine, clean pitchers ready, one cloth for the steam wand, one for the counter.",
+  "Every time you walk away to find a cup or a pitcher, you lose a few seconds. In a rush, those seconds become minutes.",
+  "Here's the most important idea. A milk drink has two slow parts: the espresso and the milk.",
+  "If you do them one after the other, you wait. If you start the shot first, and steam the milk while it runs, both finish at about the same time.",
+  "So: start the shot first, because the machine does the work.",
+  "While it pours, steam your milk.",
+  "When the milk is ready, the shot is ready. No waiting, and no shot sitting there losing its crema.",
+  "Right after steaming: purge the steam wand, wipe it, purge again. It takes about three seconds.",
+  "Skip it, and milk dries on the wand. Then it's harder to clean, it's unhygienic, and the next jug of milk can taste burnt.",
+  "Same with the counter. Wipe drips as they happen, not at the end of the rush. A clean bar is a faster bar, because you never stop to fix a mess.",
+  "When orders come in, don't read only the first one. Look at the next two or three.",
+  "If the next drinks use the same milk, you can often steam for two drinks in one bigger pitcher, as long as the foam fits both drinks.",
+  "Different milks, or very different foam, like a dry cappuccino and a flat white, still need their own pitcher.",
+  "With three drinks, the same rule works. Start the shots, steam while they run, pour in order, and hand them out together.",
+  "Never skip the pour to save time. A rushed pour is the one thing every customer sees.",
+  "Being fast isn't about moving your hands faster. It's about doing fewer steps, in the right order.",
+  "So, the number-one habit I promised?",
+  "Reset your station after every drink. Pitcher rinsed, wand clean, cloth back in its place, cups ready.",
+  "It feels slower for the first few days. But after a week, your next drink always starts from a clean, ready bar, and that's where real speed comes from.",
+  "Quick recap: set up your station, start the shot first, clean as you go, read ahead, and reset after every drink.",
+  "Baristas, what's your best speed tip? And if you're new: which step is hardest for you? Tell me in the comments.",
+  "In the next episode, we leave the bar for a moment: the most common barista interview questions, and how to answer them.",
+  "If this helped, subscribe and turn on notifications. I'm Sunil, and I'll see you behind the bar."
+ ],
+ "section_ends": [
+  4,
+  5,
+  9,
+  14,
+  17,
+  20,
+  22,
+  26,
+  27,
+  30
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Barista Academy"
+ },
+ "chapters": {
+  "0": "Fast baristas move less",
+  "4": "Intro",
+  "5": "Workflow & mise en place",
+  "9": "Start the shot first",
+  "14": "Clean as you go",
+  "17": "Read ahead",
+  "20": "Three drinks at once",
+  "22": "The #1 habit",
+  "26": "Recap & your turn"
+ },
+ "sources": {
+  "R": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8e7a0367-173308.mp4",
+  "E": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dde332c5-219855.mp4",
+  "C1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7f1758df-220173.mp4",
+  "P": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a3b8c5ba-219858.mp4",
+  "N5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/606db215-191325.mp4",
+  "N6": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2217c5c4-191148.mp4",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "W_less": "anim/w_less.mp4",
+  "W_steps": "anim/w_steps.mp4",
+  "W_tease": "anim/w_tease.mp4",
+  "W_define": "anim/w_define.mp4",
+  "W_chef": "anim/w_chef.mp4",
+  "W_station": "anim/w_station.mp4",
+  "W_walk": "anim/w_walk.mp4",
+  "W_twoslow": "anim/w_twoslow.mp4",
+  "W_overlap": "anim/w_overlap.mp4",
+  "W_together": "anim/w_together.mp4",
+  "W_dirty": "anim/w_dirty.mp4",
+  "W_tickets": "anim/w_tickets.mp4",
+  "W_onepitcher": "anim/w_onepitcher.mp4",
+  "W_twopitchers": "anim/w_twopitchers.mp4",
+  "W_three": "anim/w_three.mp4",
+  "W_fewer": "anim/w_fewer.mp4",
+  "W_habit": "anim/w_habit.mp4",
+  "W_reset": "anim/w_reset.mp4",
+  "W_recap": "anim/w_recap.mp4"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Professional Barista · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BARISTA ACADEMY · EP. 5",
+   "sub": "barista workflow",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_shot": {
+   "type": "lower_third",
+   "title": "1 · START THE SHOT FIRST",
+   "sub": "the machine does the work",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_steam": {
+   "type": "lower_third",
+   "title": "2 · STEAM WHILE IT RUNS",
+   "sub": "both finish at about the same time",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_purge": {
+   "type": "lower_third",
+   "title": "PURGE · WIPE · PURGE",
+   "sub": "about 3 seconds, every time",
+   "color": "green",
+   "pos": "bl"
+  },
+  "l_counter": {
+   "type": "lower_third",
+   "title": "CLEAN AS YOU GO",
+   "sub": "wipe drips as they happen",
+   "color": "green",
+   "pos": "bl"
+  },
+  "l_pour": {
+   "type": "lower_third",
+   "title": "NEVER SKIP THE POUR",
+   "sub": "the one thing every customer sees",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_week": {
+   "type": "lower_third",
+   "title": "FEELS SLOWER AT FIRST",
+   "sub": "after a week, your bar is always ready",
+   "color": "green",
+   "pos": "bl"
+  },
+  "l_comment": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "what's your best speed tip?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "barista interview questions",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "new Coffee Zone episodes every week",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "N6",
+     12,
+     4.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_less",
+     0,
+     1.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_steps",
+     0,
+     7.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_tease",
+     0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     3,
+     5
+    ],
+    [
+     "N5",
+     0,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_define",
+     0,
+     8.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_chef",
+     0,
+     9.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_station",
+     0,
+     8.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_walk",
+     0,
+     7.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_twoslow",
+     0,
+     7.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_overlap",
+     0,
+     9.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "E",
+     0,
+     4.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_shot",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C1",
+     3,
+     3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_steam",
+     0.2,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_together",
+     0,
+     6.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     35,
+     7
+    ]
+   ],
+   "overlays": [
+    [
+     "l_purge",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_dirty",
+     0,
+     8.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     16,
+     10
+    ]
+   ],
+   "overlays": [
+    [
+     "l_counter",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_tickets",
+     0,
+     5.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_onepitcher",
+     0,
+     8.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_twopitchers",
+     0,
+     7.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_three",
+     0,
+     8.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "P",
+     5.6,
+     6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_pour",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_fewer",
+     0,
+     6.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_habit",
+     0,
+     3.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_reset",
+     0,
+     7.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     44,
+     5
+    ],
+    [
+     "N6",
+     64,
+     5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_week",
+     0.5,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "W_recap",
+     0,
+     8.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     40,
+     7
+    ]
+   ],
+   "overlays": [
+    [
+     "l_comment",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N6",
+     40,
+     8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SUB",
+     0,
+     6.3
+    ],
+    [
+     "P3",
+     0,
+     1.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_sub",
+     0.4,
+     null
+    ]
+   ]
+  }
+ ]
+}

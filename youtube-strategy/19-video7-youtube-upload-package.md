@@ -1,0 +1,190 @@
+# Video 7 · Complete YouTube Upload Package
+**How Baristas Work Fast (Without Ruining the Coffee), Barista Academy Ep. 5** · release **Mon 4 Jan 2027, 16:00 Kuwait (GMT+3)**
+
+## Files to upload
+| File | Where it goes |
+|---|---|
+| `CoffeeZone_Video7_Barista_Workflow.mp4` (3:51, 1080p) | Upload button |
+| `CoffeeZone_Video7_thumbnail_1280x720.jpg` | Details → Thumbnail |
+| `CoffeeZone_Video7_subtitles_EN.srt` | Video elements → Subtitles → English → Upload file → "With timing" |
+
+### What's in the edit
+- **Voice-over:** the AI "Chris" voice, 30 lines. Every clip's own sound is muted, and the music is quiet underneath. No new filming was needed.
+- **Animated explainers (19):**
+  - **Hook:** "they move less"; the order of steps (CUP › SHOT › MILK › WIPE › POUR › SERVE); a "#1 habit ?" teaser.
+  - **Station:** "workflow = order + place"; a chef's kitchen with everything within one step ("mise en place"); your bar laid out from above (cups by size, clean pitchers, two cloths); the walk to the stock room, where every trip adds seconds.
+  - **Start the shot first:** two slow parts, one after the other versus at the same time (a timeline); "milk ready = shot ready".
+  - **Clean as you go:** a steam wand with milk drying on it (harder to clean, unhygienic, burnt taste).
+  - **Read ahead:** order tickets; same milk = one bigger pitcher (if the foam fits both); different milk or foam = separate pitchers; three drinks, same rule.
+  - **The #1 habit:** "not faster hands → fewer steps"; reset your station after every drink.
+  - **Quick recap:** a 5-point checklist.
+- **Your footage:** the bar at work (hook, intro, "feels slower at first", end), your espresso pour, steaming, wiping the wand, wiping the counter, your heart pour ("never skip the pour"), your subscribe animation and photo.
+- **Accuracy notes on screen:** the timelines are marked "an example order, not a timing standard".
+- **Brands:** no brand is named. Branded cups are visible in some of your bar shots, as in earlier episodes. On the thumbnail they are blurred.
+- **Next-episode tease:** "barista interview questions". No day or date is named.
+
+---
+
+## STEP 1 · DETAILS
+
+### Title (copy)
+```
+How Baristas Work Fast (Without Ruining the Coffee)
+```
+Test & Compare (title test): *Why Good Baristas Don't Rush (Barista Workflow Tips)*
+
+### Description (copy everything inside the box)
+Replace `[VIDEO 3 LINK]` and `[VIDEO 4 LINK]` with the links of Barista Academy Ep. 3 and Ep. 4, or delete those two lines.
+```
+How do baristas work so fast without ruining the coffee? In this barista workflow lesson, a professional barista shows the order of steps that saves the most time: station setup, starting the shot first, steaming while it runs, cleaning as you go, and handling three drinks at once.
+
+In Barista Academy Episode 5 you'll learn:
+🧰 How to set up your station ("mise en place")
+⏱️ Why you start the shot first, and steam while it runs
+🧽 Purge, wipe, purge: clean as you go
+🧾 How to read ahead and plan the next drinks
+☕☕☕ How to handle three drinks at once
+✅ The #1 habit that makes you faster
+
+⏱️ CHAPTERS
+0:00 Fast baristas move less
+0:17 Intro
+0:27 Workflow & mise en place
+1:01 Start the shot first
+1:31 Clean as you go
+1:56 Read ahead
+2:18 Three drinks at once
+2:33 The #1 habit
+3:00 Recap & your turn
+
+💬 Baristas: what's your best speed tip? Tell me in the comments.
+
+▶️ WATCH NEXT
+• Barista Academy Ep. 3: How to Steam Milk → [VIDEO 3 LINK]
+• Barista Academy Ep. 4: Your First Latte Art Heart → [VIDEO 4 LINK]
+• The Complete Barista Guide: Before Your First Shift → https://youtu.be/UE4Id_OsiNw
+• Think You Could Be a Barista? Watch This First! → https://youtu.be/ZApmCPwOHoE
+
+🔔 Subscribe to Coffee Zone: https://www.youtube.com/@coffeezone71?sub_confirmation=1
+Instagram: https://www.instagram.com/barista.sunil
+
+📝 NOTES
+Timings shown are examples; every bar, machine and café standard is different. Follow your café's own hygiene and recipe standards.
+This is an independent educational channel. Opinions are my own. Not sponsored by or affiliated with any coffee company or brand shown.
+Narration in this video uses an AI-generated voice.
+
+#barista #baristatips #coffee
+```
+
+### Thumbnail
+Upload `CoffeeZone_Video7_thumbnail_1280x720.jpg`:
+- **WORK FAST** at the top;
+- left: a drawn messy bar (cups everywhere, a dirty wand), with **SLOW ❌**;
+- right: you at your bar, with **SMOOTH ✅** (branded cups blurred);
+- the badge **BARISTA ACADEMY | EP-5**.
+
+### Playlists
+- ✅ **Barista Academy** (Episode 5)
+- ✅ **Barista Tips**
+
+### Audience
+- ✅ **No, it's not made for kids** · Age restriction: **No**
+
+## STEP 1b · "SHOW MORE" SETTINGS
+| Setting | Choose |
+|---|---|
+| Paid promotion | ❌ Leave unticked (not sponsored) |
+| **Altered or synthetic content** | ✅ **Yes**. The AI voice says "I'm Sunil" |
+| Automatic chapters | ❌ Off (you have your own chapters) |
+| **Tags** | Paste the list below |
+| Video language | **English**; caption certification: **None** |
+| License | **Standard YouTube License** |
+| Distribution | **Everywhere** · ✅ Allow embedding · ✅ Publish to subscriptions feed and notify subscribers |
+| **Category** | **Education** |
+| Comments | **On** · Hold potentially inappropriate comments for review · Sort by **Top** |
+
+### Tags (copy; 258 characters, under YouTube's 500 limit)
+```
+barista workflow,how to be a faster barista,barista tips,barista tips for beginners,barista training,how baristas work fast,barista speed,espresso workflow,milk steaming workflow,clean as you go,mise en place barista,barista academy,coffee zone,barista sunil
+```
+
+---
+
+## STEP 2 · VIDEO ELEMENTS
+
+### Subtitles
+Add → **English** → **Upload file** → **With timing** → `CoffeeZone_Video7_subtitles_EN.srt` → Publish.
+
+### End screen (3:31 → 3:51)
+The last 20 seconds already show outline boxes. Use the template **"1 video, 1 playlist, 1 subscribe"**:
+- **Left box, Video:** Barista Academy Ep. 4, *Your First Latte Art Heart* (switch to the interview episode once it's live)
+- **Right box, Playlist:** *Barista Academy*
+- **Bottom circle:** Subscribe
+
+### Cards
+| Time | Card | Teaser text |
+|---|---|---|
+| 1:22 | Video: Barista Academy Ep. 3, *How to Steam Milk* | "Steam milk properly" |
+| 2:27 | Video: Barista Academy Ep. 4, *Your First Latte Art Heart* | "Learn the heart pour" |
+| 3:17 | Video: *Think You Could Be a Barista? Watch This First!* (ZApmCPwOHoE) | "Thinking of becoming a barista?" |
+
+---
+
+## STEP 3 · CHECKS
+Wait for **Copyright: No issues found**. The music is AI-generated for you, and all footage is yours. If a claim appears, tell me the time code and I'll swap that clip.
+
+## STEP 4 · VISIBILITY
+**Schedule** → **4 Jan 2027 · 16:00** · Time zone **(GMT+3) Kuwait**.
+
+---
+
+## AFTER YOU PRESS SCHEDULE
+
+### At publish time (16:00): pinned comment
+```
+☕ Quick quiz! You get an order for a latte. What do you start FIRST? 👇
+A) Steam the milk  B) Start the espresso shot  C) Get the cup
+(Answer in my reply below.)
+
+Baristas: what's your best speed tip?
+```
+Reply to your own comment:
+```
+Answer: B! Start the shot first, then steam the milk while it runs. Both finish together. (And the cup should already be ready, because you set up your station 😉)
+```
+
+### Community post (on release day)
+```
+🚨 Barista Academy Ep. 5 is live!
+The fastest baristas don't move faster. They move less. ☕⏱️
+Here's the order of steps that saves the most time.
+👉 [VIDEO LINK]
+```
+Poll: **"What slows you down most behind the bar?"** → Finding cups & pitchers / Waiting for shots / Cleaning / Too many drinks at once
+
+### Facebook (upload the video natively, title + description)
+**Title:** `How Baristas Work Fast (Without Ruining the Coffee) | Barista Academy Ep. 5`
+```
+During a rush, the fastest baristas don't move faster. They move less. ☕
+
+In Barista Academy Episode 5, I show the order of steps that saves the most time: set up your station, start the shot first, steam while it runs, clean as you go, read ahead, and the #1 habit that keeps you fast.
+
+💬 Baristas: what's your best speed tip?
+🔔 Follow for the next episode: barista interview questions.
+
+▶️ YouTube: Coffee Zone, youtube.com/@coffeezone71 · 📸 Instagram: @barista.sunil
+
+Not sponsored by or affiliated with any brand shown. Narration uses an AI-generated voice.
+
+#Barista #BaristaTips #Coffee #BaristaTraining #BaristaLife
+```
+- **Series:** *Barista Academy* (Episode 5) · **AI label:** on
+
+### Instagram (@barista.sunil)
+```
+Fast baristas don't move faster. They move less. ⏱️☕
+Start the shot first, steam while it runs, clean as you go. Barista Academy Ep. 5 is on YouTube: Coffee Zone (link in bio).
+Baristas: what's your best speed tip? 👇
+#barista #baristatips #coffee #baristatraining #baristalife
+```
+

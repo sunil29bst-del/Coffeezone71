@@ -78,6 +78,8 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 *The holiday-drinks plan below moves to Mon 4 Jan. The season will be over by then, so it may be better to swap it for another barista-training topic.*
 
 ### Video 7 · Mon 4 Jan · Barista workflow: faster drinks, same quality · Barista Academy Ep-5 (package: `18-video7-barista-workflow-package.md`)
+✅ **Finished 18 Dec:** video (3:51), thumbnail, subtitles and upload guide (`19-video7-youtube-upload-package.md`). Next episode teased: barista interview questions (Video 8).
+
 *Changed 18 Dec: moved up from Video 9 to match Video 6's ending ("back behind the bar with a new Barista Academy lesson"). Holiday drinks dropped: it would be out of date after New Year and needs home filming.*
 
 ### (dropped) 3 holiday café drinks at home
