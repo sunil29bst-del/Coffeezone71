@@ -10,7 +10,7 @@ os.makedirs(OUT, exist_ok=True)
 W, H = 1280, 720
 FD = "/usr/share/fonts/opentype/inter/"
 AMBER, CREAM, RED, GREEN, DARK = (242, 159, 5), (255, 244, 224), (226, 60, 50), (70, 190, 110), (22, 14, 9)
-BLUR = [(210, 45, 410, 225), (126, 245, 172, 295)]     # in the right panel (600x460): branded cups, apron print
+BLUR = []   # add (x0, y0, x1, y1) boxes only if Sunil asks for logos to be hidden
 CROP = (420, 140, 1180, 720)                            # region of the frame shown on the right
 
 

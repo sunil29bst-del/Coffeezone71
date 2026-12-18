@@ -11,7 +11,7 @@ os.makedirs(OUT, exist_ok=True)
 W, H = 1280, 720
 FD = "/usr/share/fonts/opentype/inter/"
 AMBER, YEL, CREAM, RED, GREEN, DARK = (242, 159, 5), (255, 206, 40), (255, 244, 224), (226, 45, 40), (70, 190, 110), (18, 10, 6)
-BLUR = [(110, 100, 200, 170), (95, 440, 230, 560), (150, 380, 300, 460), (790, 240, 1090, 485)]   # cap, apron, shirt print, branded cups
+BLUR = []   # add (x0, y0, x1, y1) boxes only if Sunil asks for logos to be hidden
 CENTER = (250, 380)
 
 

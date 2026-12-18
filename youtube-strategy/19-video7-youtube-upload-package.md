@@ -20,7 +20,7 @@
   - **Quick recap:** a 5-point checklist.
 - **Your footage:** the bar at work (hook, intro, "feels slower at first", end), your espresso pour, steaming, wiping the wand, wiping the counter, your heart pour ("never skip the pour"), your subscribe animation and photo.
 - **Accuracy notes on screen:** the timelines are marked "an example order, not a timing standard".
-- **Brands:** no brand is named. Branded cups are visible in some of your bar shots, as in earlier episodes. On the thumbnail they are blurred.
+- **Brands:** no brand is named. Your café's branding (cups, cap, apron) is visible in your bar shots and thumbnails, unblurred, as you asked.
 - **Next-episode tease:** "barista interview questions". No day or date is named.
 
 ---
@@ -79,7 +79,7 @@ Upload `CoffeeZone_Video7_thumbnail_rush_1280x720.jpg` (main, new 18 Dec):
 - you at your bar, smiling and pointing down the full bar, cut out with an amber glow;
 - **HOW TO HANDLE / RUSH HOURS / BAR WORKFLOW**, with two flying order tickets;
 - the badge **BARISTA ACADEMY | EP-5**;
-- branded cups, cap and apron print blurred.
+- nothing blurred (your choice, 18 Dec).
 
 Test & Compare (thumbnail test): `CoffeeZone_Video7_thumbnail_1280x720.jpg` (WORK FAST · SLOW ❌ / SMOOTH ✅).
 
