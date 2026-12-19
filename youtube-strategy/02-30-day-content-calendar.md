@@ -166,8 +166,8 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 - **Keywords to check with vidIQ before recording:** barista workflow, how to be a faster barista, barista tips for beginners
 - **CTA:** "Baristas: what's your best speed tip? Share it in the comments."
 
-### Video 10 · Thu 14 Jan · picked from the analytics
-Choose from the list below on **10 Jan**, based on what got the most searches, comments and views in the first four weeks.
+### Video 10 · Thu 14 Jan · Sour vs bitter espresso (package: `23-video10-sour-vs-bitter-package.md`)
+*19 Dec: picked from the keyword list (Sunil said "next episode"). Barista Academy Ep. 7. Voice from CapCut (`23b-…part1-3.txt`); built from his espresso clips + animations.*
 
 ---
 
