@@ -1,0 +1,459 @@
+{
+ "name": "CoffeeZone_Video10_Sour_vs_Bitter",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Two shots from the same beans and the same machine. One tastes sour, one tastes bitter, and neither is the shot you wanted.",
+  "Today you'll learn how to tell sour from bitter in one sip, and the change that fixes most bad shots.",
+  "Stay to the end, because there's one problem that makes a shot sour and bitter at the same time.",
+  "I'm Sunil, a professional barista and barista trainer, and this is Coffee Zone. Welcome to Barista Academy, Episode 7: sour versus bitter espresso.",
+  "First, one word: extraction. It means how much flavour the water pulls out of the coffee.",
+  "Think of making tea. Pull the tea bag out after ten seconds, and it's weak and sharp. Leave it for ten minutes, and it's harsh and bitter.",
+  "Espresso works the same way. The flavours don't come out all at once. The bright, sour acids come out first. Sweetness comes in the middle. Bitterness comes last.",
+  "So a sour shot usually means under-extracted: the water didn't pull out enough. A bitter shot usually means over-extracted: it pulled out too much.",
+  "How do you tell them apart? Sour tastes sharp, like lemon or unripe fruit. It makes your mouth water, and the shot often feels thin.",
+  "Bitter tastes harsh, like very dark chocolate or burnt toast. It leaves your mouth dry, and the taste stays for a long time.",
+  "A simple trick: take a sip, then wait five seconds. Sour fades quickly. Bitter stays.",
+  "You can often see it too. A sour shot usually runs fast, looks pale and thin, and the crema fades quickly.",
+  "A bitter shot usually runs slowly, drips at the start, and the crema looks very dark.",
+  "Now the fix. The most common fix is the grind size.",
+  "Sour and fast? Grind finer. Smaller particles slow the water down, so it pulls out more flavour.",
+  "Bitter and slow? Grind coarser. Bigger particles let the water flow faster, so it pulls out less.",
+  "Change one thing at a time, in small steps, and taste after every change. If you change the grind, the dose and the time together, you'll never know what fixed it.",
+  "A common starting point for a double shot is about eighteen grams of coffee in, about thirty-six grams out, in about twenty-five to thirty-two seconds. It's a starting point, not a rule: your beans and your café's recipe decide.",
+  "Other things matter too. Old, stale beans taste flat. And water temperature matters: too cool can push a shot sour, too hot can push it bitter.",
+  "At my bar, we work on automatic machines, so we don't adjust the grind by hand for every shot. The machine is set up for the beans.",
+  "So our job is to taste, notice when the shots change, and tell the shift lead or the technician. A good barista still tastes the espresso every day.",
+  "Now, the problem I promised: a shot that's sour and bitter at the same time.",
+  "That's usually channeling. The water finds a weak spot in the coffee, like a crack or a loose area, and rushes through it.",
+  "The coffee along that channel gets over-extracted and bitter, while the rest stays under-extracted and sour. So you taste both.",
+  "On a manual machine, the fix is better prep: an even dose, no clumps, and a level, firm tamp. On an automatic machine, if it keeps happening, report it, because the machine may need cleaning or a service.",
+  "Quick recap. Sour usually means under-extracted, so grind finer. Bitter usually means over-extracted, so grind coarser. Sour and bitter together? Look for channeling.",
+  "Your challenge: taste your next espresso slowly and decide: sour, bitter, or balanced? Tell me in the comments what you tasted.",
+  "In the next episode, we're back behind the bar with another lesson. Subscribe so you don't miss it. I'm Sunil, and I'll see you behind the bar."
+ ],
+ "section_ends": [
+  2,
+  3,
+  7,
+  10,
+  12,
+  18,
+  20,
+  24,
+  25,
+  26
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Barista Academy"
+ },
+ "chapters": {
+  "0": "Same beans: sour vs bitter",
+  "3": "Intro & what extraction means",
+  "8": "Taste it: sour or bitter?",
+  "11": "See it in the shot",
+  "13": "The fix: grind size",
+  "19": "On an automatic machine",
+  "21": "Sour AND bitter: channeling",
+  "25": "Recap & your challenge"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Barista & barista trainer · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BARISTA ACADEMY · EP. 7",
+   "sub": "sour vs bitter espresso",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_auto": {
+   "type": "lower_third",
+   "title": "AUTOMATIC MACHINE",
+   "sub": "set up for the beans",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_turn": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "sour, bitter or balanced?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "see you behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "sources": {
+  "R": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8e7a0367-173308.mp4",
+  "E": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dde332c5-219855.mp4",
+  "C1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7f1758df-220173.mp4",
+  "P": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a3b8c5ba-219858.mp4",
+  "N5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/606db215-191325.mp4",
+  "N6": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2217c5c4-191148.mp4",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "TWO": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/aeab0adb-20261211_221952.mp4",
+  "SHOT": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/909fc061-20261214_195217.mp4",
+  "POUR": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e83f9879-20261214_195155.mp4",
+  "TASTE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/78521fca-20261211_221551.mp4",
+  "POUR2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8d3f2ea2-20261211_221510.mp4",
+  "POUR3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/348b6c0f-20261211_221418.mp4",
+  "X_fast": "/home/user/Coffeezone71/production/video10/anims/x_fast.mp4",
+  "X_grind": "/home/user/Coffeezone71/production/video10/anims/x_grind.mp4",
+  "X_bitter": "/home/user/Coffeezone71/production/video10/anims/x_bitter.mp4",
+  "X_prep": "/home/user/Coffeezone71/production/video10/anims/x_prep.mp4",
+  "X_promise": "/home/user/Coffeezone71/production/video10/anims/x_promise.mp4",
+  "X_other": "/home/user/Coffeezone71/production/video10/anims/x_other.mp4",
+  "X_hook": "/home/user/Coffeezone71/production/video10/anims/x_hook.mp4",
+  "X_tea": "/home/user/Coffeezone71/production/video10/anims/x_tea.mp4",
+  "X_sour": "/home/user/Coffeezone71/production/video10/anims/x_sour.mp4",
+  "X_channel": "/home/user/Coffeezone71/production/video10/anims/x_channel.mp4",
+  "X_channel2": "/home/user/Coffeezone71/production/video10/anims/x_channel2.mp4",
+  "X_auto": "/home/user/Coffeezone71/production/video10/anims/x_auto.mp4",
+  "X_coarser": "/home/user/Coffeezone71/production/video10/anims/x_coarser.mp4",
+  "X_slow": "/home/user/Coffeezone71/production/video10/anims/x_slow.mp4",
+  "X_timeline": "/home/user/Coffeezone71/production/video10/anims/x_timeline.mp4",
+  "X_word": "/home/user/Coffeezone71/production/video10/anims/x_word.mp4",
+  "X_dialintro": "/home/user/Coffeezone71/production/video10/anims/x_dialintro.mp4",
+  "X_onechange": "/home/user/Coffeezone71/production/video10/anims/x_onechange.mp4",
+  "X_timer": "/home/user/Coffeezone71/production/video10/anims/x_timer.mp4",
+  "X_recap": "/home/user/Coffeezone71/production/video10/anims/x_recap.mp4",
+  "X_recipe": "/home/user/Coffeezone71/production/video10/anims/x_recipe.mp4",
+  "X_dial": "/home/user/Coffeezone71/production/video10/anims/x_dial.mp4",
+  "X_finer": "/home/user/Coffeezone71/production/video10/anims/x_finer.mp4",
+  "X_both": "/home/user/Coffeezone71/production/video10/anims/x_both.mp4"
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "TWO",
+     0,
+     6.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_dialintro",
+     0,
+     5.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_both",
+     0,
+     5.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     3,
+     4
+    ],
+    [
+     "SHOT",
+     0,
+     5.5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_word",
+     0,
+     5.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_tea",
+     0,
+     7.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_timeline",
+     0,
+     8.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_dial",
+     0,
+     8.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_sour",
+     0,
+     6.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_bitter",
+     0,
+     7.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_timer",
+     0,
+     7.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_fast",
+     0,
+     6.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_slow",
+     0,
+     5.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_grind",
+     0,
+     3.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_finer",
+     0,
+     5.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_coarser",
+     0,
+     5.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_onechange",
+     0,
+     8.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_recipe",
+     0,
+     12.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_other",
+     0,
+     9.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "POUR",
+     0.5,
+     4.5
+    ],
+    [
+     "POUR2",
+     3,
+     4.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_auto",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_auto",
+     0,
+     8.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_promise",
+     0,
+     4.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_channel",
+     0,
+     6.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_channel2",
+     0,
+     6.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_prep",
+     0,
+     12.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_recap",
+     0,
+     10.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TASTE",
+     4.5,
+     7.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_turn",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SHOT",
+     3,
+     2.6
+    ],
+    [
+     "SUB",
+     0,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.3,
+     2.6
+    ],
+    [
+     "l_sub",
+     2.8,
+     null
+    ]
+   ]
+  }
+ ]
+}

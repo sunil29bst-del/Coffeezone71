@@ -1,6 +1,8 @@
 # Video Package · Video 10 · Sour vs bitter espresso
 Series: **Barista Academy Ep. 7** · Target: **~4 min** (≈ 640 words of voice; about 3:20 of your CapCut voice + the end screen) · You upload and schedule it yourself (planned slot: Thu 14 Jan 2027, 16:00).
 
+**✅ Finished 19 Dec:** `CoffeeZone_Video10_Sour_vs_Bitter.mp4` (3:44), thumbnail `thumbnails/video10/` (built on your two-cups photo), subtitles `CoffeeZone_Video10_Sour_vs_Bitter_subtitles_EN.srt`. Your new clips are in it: two cups (hook), shot glass (intro + end), your machine pouring (automatic-machine part), you tasting (your turn). Your CapCut voice is AI: tick *Altered or synthetic content = Yes* when you upload.
+
 **Why this topic:** it was on the keyword list for Video 10 ("sour vs bitter espresso: the complete fix", a long version of your old troubleshooting Shorts). It's pure barista training, and it works with your espresso clips plus animations, so no new filming is needed.
 
 **Your machine:** you work on automatic machines, so the video never says "watch me change the grind". Grind changes are explained in the general voice, with animations. Lines V20–V21 say honestly what a barista on an automatic machine does: taste, notice, report.
@@ -110,7 +112,14 @@ In Barista Academy Episode 7 you'll learn:
 💧 Why a shot can taste sour AND bitter (channeling)
 
 ⏱️ CHAPTERS
-[from the edit]
+0:00 Same beans: sour vs bitter
+0:17 Intro & what extraction means
+0:57 Taste it: sour or bitter?
+1:18 See it in the shot
+1:29 The fix: grind size
+2:14 On an automatic machine
+2:28 Sour AND bitter: channeling
+2:58 Recap & your challenge
 
 💬 Taste your next espresso: sour, bitter or balanced? Tell me in the comments.
 

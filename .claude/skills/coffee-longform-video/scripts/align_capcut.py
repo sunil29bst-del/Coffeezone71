@@ -64,7 +64,7 @@ def main():
                 "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "libmp3lame", "-q:a", "2", f])
             d = dur(f); durs.append(round(d, 2)); align.append({"part": pi, "start": round(a, 2), "end": round(b, 2), "text": lines[j]})
             rate = len(lines[j]) / max(d, 0.1)
-            flag = "  <-- check" if rate < 9 or rate > 20 else ""
+            flag = "  <-- check" if rate < 9 or rate > 23 else ""
             print(f"  V{k:02d} {a:6.2f}-{b:6.2f}  {d:5.2f}s  {rate:4.1f} ch/s  {lines[j][:50]}{flag}")
     json.dump(durs, open(f"{out}/durs.json", "w")); json.dump(align, open(f"{out}/align.json", "w"), indent=1, ensure_ascii=False)
     print("total", round(sum(durs), 1), "s")

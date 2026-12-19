@@ -167,7 +167,7 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 - **CTA:** "Baristas: what's your best speed tip? Share it in the comments."
 
 ### Video 10 · Thu 14 Jan · Sour vs bitter espresso (package: `23-video10-sour-vs-bitter-package.md`)
-*19 Dec: picked from the keyword list (Sunil said "next episode"). Barista Academy Ep. 7. Voice from CapCut (`23b-…part1-3.txt`); built from his espresso clips + animations.*
+*19 Dec: picked from the keyword list (Sunil said "next episode"). Barista Academy Ep. 7. Voice from CapCut (`23b-…part1-3.txt`). ✅ **Finished 19 Dec** (3:44): animations + his new clips (two cups, shot pours, tasting); thumbnail from his two-cups photo.*
 
 ---
 
