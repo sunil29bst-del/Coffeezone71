@@ -5,6 +5,7 @@
 - Positioning: *a working professional barista teaches real café skills and the story behind every cup, simply and honestly.*
 - Pillars: **Barista Academy** (~50%: espresso, milk, latte art, workflow, careers) · **Coffee Knowledge** (~30%: beans, roasting, processing, history, industry) · **Coffee Culture** (~20%: Starbucks/café chains, Gulf qahwa, world traditions).
 - Colours: espresso brown / charcoal background, cream text `#FFF4E0`, amber accent `#F29F05`, red `#E23C32` (wrong/sour), green `#46BE6E` (right/balanced). Font: Inter ExtraBold / Bold / SemiBold.
+- **Delivery:** Sunil uploads and schedules himself. Always just hand him the final video (+ thumbnail, subtitles); never schedule or publish for him.
 - Sign-off: "See you behind the bar." Publishing: long-form only, 2 a week, Mon & Thu 16:00 Kuwait (GMT+3). No new Shorts (decided 12 Dec 2026).
 - Audience: aspiring + new baristas first, then home coffee lovers; global English.
 
