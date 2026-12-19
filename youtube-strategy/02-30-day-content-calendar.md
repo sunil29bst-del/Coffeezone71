@@ -186,7 +186,7 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 In YouTube Studio → Analytics, for the two newest videos, note: **views, click-through rate (CTR), average view duration and subscribers gained**. A CTR below about 4% after 48 hours means it's time to try another thumbnail in Test & Compare. A sharp drop in the first 30 seconds means the hook needs work next time. These are working benchmarks, not YouTube rules.
 
 ### Video 11 · Mon 18 Jan · Americano vs long black vs lungo (package: `24-video11-black-coffee-package.md`)
-*19 Dec: from the keyword list ("how to make black coffee", 74.3k/mo, +52%). Barista Academy Ep. 8. Voice from CapCut (`24b-…part1-3.txt`).*
+*19 Dec: from the keyword list ("how to make black coffee", 74.3k/mo, +52%). Barista Academy Ep. 8. Voice from CapCut (`24b-…part1-3.txt`). ✅ **Finished 19 Dec** (3:55) with his clips + animations; thumbnail from his three-glasses photo.*
 
 ---
 

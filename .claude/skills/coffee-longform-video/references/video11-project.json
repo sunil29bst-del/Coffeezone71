@@ -1,0 +1,518 @@
+{
+ "name": "CoffeeZone_Video11_Americano_LongBlack_Lungo",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Three black coffees from the same beans and the same machine: an Americano, a long black and a lungo. They look almost the same, but they don't taste the same.",
+  "Today you'll learn what each one is, how to make it properly, and which one to choose.",
+  "Stay to the end for the three small mistakes that make black coffee taste flat or harsh.",
+  "I'm Sunil, a professional barista and barista trainer, and this is Coffee Zone. Welcome to Barista Academy, Episode 8: black coffee, done properly.",
+  "First, what is black coffee? Simply coffee with no milk. In a café, most black coffee starts with espresso.",
+  "Espresso is short and strong. A common double shot is about eighteen grams of coffee in and about thirty-six grams of espresso out.",
+  "To make a bigger, softer cup, there are three main ways. They look alike, but they're made differently.",
+  "Number one: the Americano. Espresso first, then hot water added. Some cafés pour the water first; what matters most is the ratio.",
+  "The water spreads the espresso out. The crema breaks up, and the cup tastes smoother and lighter, a bit like filter coffee with espresso flavour.",
+  "A common starting point is a double shot with about one hundred fifty to two hundred millilitres of hot water. Less water makes it stronger, more water makes it lighter.",
+  "There's a popular story that American soldiers in Italy added water to espresso to make it taste like the coffee at home. It's a nice story, but treat it as a story, not a proven fact.",
+  "Number two: the long black, popular in Australia and New Zealand. The order flips: hot water first, then the espresso on top.",
+  "Because the shot lands on the water, more crema stays on top. It usually uses less water too, so it tastes stronger and fuller than most Americanos.",
+  "Number three: the lungo. Lungo means long in Italian. It's not espresso plus water. It's one shot pulled longer, so more water runs through the same coffee.",
+  "Remember the last episode? More water through the coffee means more extraction. So a lungo often tastes more bitter and drier than an Americano.",
+  "An easy way to remember: Americano, water after. Long black, water first. Lungo, water through the coffee.",
+  "Now, how to make a good one. Step one: start with a good shot. Water won't fix a sour or bitter espresso. It just makes a bigger sour or bitter cup.",
+  "Step two: use hot water, but not boiling. A common guide is about ninety to ninety-six degrees Celsius. Most espresso machines have a hot-water tap for this.",
+  "Step three: put it together fresh. Pull the shot right before you serve it. A shot that sits for a few minutes loses its crema and tastes flatter.",
+  "Step four: taste and adjust. Too strong? Add a little water. Too thin? Use less water next time, or add an extra shot.",
+  "At my bar, our automatic machines pull the shots and give hot water at the press of a button. My job is to keep the order right and serve it fresh.",
+  "Want it iced? Same idea: espresso over cold water and ice. I explained iced coffee versus cold brew in another video, linked in the description.",
+  "Now, the three mistakes I promised, the ones that make black coffee taste flat or harsh.",
+  "One: letting the shot sit before you add water. Two: pouring water straight off the boil. Three: too much water, until it tastes like hot water with a coffee smell.",
+  "Quick recap. Americano: espresso, then water. Long black: water, then espresso, with more crema. Lungo: a longer shot, often more bitter. For all of them: a good shot, hot but not boiling water, and serve it fresh.",
+  "Your challenge: try an Americano and a long black side by side, and tell me in the comments which one you liked more, and why.",
+  "In the next episode, we're back behind the bar with another lesson. Subscribe so you don't miss it. I'm Sunil, and I'll see you behind the bar."
+ ],
+ "section_ends": [
+  2,
+  3,
+  6,
+  10,
+  13,
+  15,
+  19,
+  21,
+  22,
+  24,
+  25
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Barista Academy"
+ },
+ "chapters": {
+  "0": "3 black coffees, same beans",
+  "3": "Intro: what is black coffee?",
+  "7": "Americano",
+  "11": "Long black",
+  "13": "Lungo",
+  "16": "How to make a good one",
+  "22": "3 mistakes to avoid",
+  "24": "Recap & your challenge"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Barista & barista trainer · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BARISTA ACADEMY · EP. 8",
+   "sub": "black coffee, done properly",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_shot": {
+   "type": "lower_third",
+   "title": "DOUBLE SHOT",
+   "sub": "about 18 g in → about 36 g out",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_amer": {
+   "type": "lower_third",
+   "title": "AMERICANO",
+   "sub": "espresso first, then hot water",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_lb": {
+   "type": "lower_third",
+   "title": "LONG BLACK",
+   "sub": "hot water first, then the shot",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_lungo": {
+   "type": "lower_third",
+   "title": "LUNGO",
+   "sub": "one shot, pulled longer",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_auto": {
+   "type": "lower_third",
+   "title": "AUTOMATIC MACHINE",
+   "sub": "shots and hot water at a button",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_turn": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "Americano or long black?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "see you behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "sources": {
+  "R": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8e7a0367-173308.mp4",
+  "E": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dde332c5-219855.mp4",
+  "C1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7f1758df-220173.mp4",
+  "P": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a3b8c5ba-219858.mp4",
+  "N5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/606db215-191325.mp4",
+  "N6": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2217c5c4-191148.mp4",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "TWO": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/aeab0adb-20261211_221952.mp4",
+  "SHOT": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/909fc061-20261214_195217.mp4",
+  "POUR": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e83f9879-20261214_195155.mp4",
+  "TASTE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/78521fca-20261211_221551.mp4",
+  "POUR2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8d3f2ea2-20261211_221510.mp4",
+  "POUR3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/348b6c0f-20261211_221418.mp4",
+  "PAN": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e9ef9f35-222832.mp4",
+  "LB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/30ae80a0-222831.mp4",
+  "AM": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/69ef7c57-222829.mp4",
+  "SHOT2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/d032e3d0-222821.mp4",
+  "WATER": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f1aedb82-222818.mp4",
+  "LFAST": "/home/user/Coffeezone71/production/video11/anims/lungo_fast.mp4",
+  "X_hook": "/home/user/Coffeezone71/production/video11/anims/b_hook.mp4",
+  "X_plan": "/home/user/Coffeezone71/production/video11/anims/b_plan.mp4",
+  "X_tease": "/home/user/Coffeezone71/production/video11/anims/b_tease.mp4",
+  "X_black": "/home/user/Coffeezone71/production/video11/anims/b_black.mp4",
+  "X_three": "/home/user/Coffeezone71/production/video11/anims/b_three.mp4",
+  "X_amer": "/home/user/Coffeezone71/production/video11/anims/b_amer.mp4",
+  "X_ratio": "/home/user/Coffeezone71/production/video11/anims/b_ratio.mp4",
+  "X_story": "/home/user/Coffeezone71/production/video11/anims/b_story.mp4",
+  "X_crema": "/home/user/Coffeezone71/production/video11/anims/b_crema.mp4",
+  "X_lungo": "/home/user/Coffeezone71/production/video11/anims/b_lungo.mp4",
+  "X_bitter": "/home/user/Coffeezone71/production/video11/anims/b_bitter.mp4",
+  "X_memory": "/home/user/Coffeezone71/production/video11/anims/b_memory.mp4",
+  "X_step1": "/home/user/Coffeezone71/production/video11/anims/b_step1.mp4",
+  "X_step2": "/home/user/Coffeezone71/production/video11/anims/b_step2.mp4",
+  "X_step3": "/home/user/Coffeezone71/production/video11/anims/b_step3.mp4",
+  "X_step4": "/home/user/Coffeezone71/production/video11/anims/b_step4.mp4",
+  "X_iced": "/home/user/Coffeezone71/production/video11/anims/b_iced.mp4",
+  "X_reveal": "/home/user/Coffeezone71/production/video11/anims/b_reveal.mp4",
+  "X_mistakes": "/home/user/Coffeezone71/production/video11/anims/b_mistakes.mp4",
+  "X_recap": "/home/user/Coffeezone71/production/video11/anims/b_recap.mp4"
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "X_hook",
+     0,
+     8.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_plan",
+     0,
+     4.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_tease",
+     0,
+     5.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     3,
+     4
+    ],
+    [
+     "SHOT",
+     0,
+     4.6
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_black",
+     0,
+     6.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SHOT2",
+     2,
+     7.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_shot",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_three",
+     0,
+     5.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_amer",
+     0,
+     8.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "AM",
+     0,
+     5.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_amer",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_ratio",
+     0,
+     7.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_story",
+     0,
+     10.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "WATER",
+     6,
+     3.4
+    ],
+    [
+     "LB",
+     8.5,
+     3.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_lb",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_crema",
+     0,
+     7.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_lungo",
+     0,
+     3.9
+    ],
+    [
+     "LFAST",
+     0,
+     6.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_lungo",
+     4.2,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_bitter",
+     0,
+     7.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_memory",
+     0,
+     8.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_step1",
+     0,
+     8.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_step2",
+     0,
+     9.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_step3",
+     0,
+     8.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_step4",
+     0,
+     7.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SHOT2",
+     0,
+     3.8
+    ],
+    [
+     "WATER",
+     6.3,
+     3.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_auto",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_iced",
+     0,
+     9.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_reveal",
+     0,
+     5.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_mistakes",
+     0,
+     9.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_recap",
+     0,
+     14.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TASTE",
+     4.5,
+     6.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_turn",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "PAN",
+     0,
+     2.6
+    ],
+    [
+     "SUB",
+     0,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.3,
+     2.6
+    ],
+    [
+     "l_sub",
+     2.8,
+     null
+    ]
+   ]
+  }
+ ]
+}

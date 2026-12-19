@@ -1,6 +1,8 @@
 # Video Package · Video 11 · Americano vs long black vs lungo
 Series: **Barista Academy Ep. 8** · Target: **~4 min** (≈ 680 words of voice) · You upload and schedule it yourself (planned slot: Mon 18 Jan 2027, 16:00).
 
+**✅ Finished 19 Dec:** `CoffeeZone_Video11_Americano_LongBlack_Lungo.mp4` (3:55), thumbnail `thumbnails/video11/` (built on your three-glasses photo), subtitles `CoffeeZone_Video11_Americano_LongBlack_Lungo_subtitles_EN.srt`. Your clips are in it: the three-glasses pan, the shot pours, the hot water onto a shot (Americano), the water-first glass and the shot onto water (long black), and your long pull sped up 11× (lungo). Your CapCut voice is AI: tick *Altered or synthetic content = Yes* when you upload.
+
 **Why this topic:** "how to make black coffee properly" is the largest search on the keyword list (74.3k a month, +52%, vidIQ 11 Dec). Black coffee in a café starts with espresso, so it follows straight on from Ep. 7 (sour vs bitter). The lungo part reuses the extraction idea from that episode. It also links to your Iced Coffee vs Cold Brew video.
 
 **Your machine:** your automatic machine pulls the shots and has a hot-water button, so the script never says "watch me grind" or "I weigh it". Line V21 says what you really do: keep the order right and serve it fresh.
@@ -125,7 +127,14 @@ In Barista Academy Episode 8 you'll learn:
 ❌ 3 mistakes that make black coffee taste flat or harsh
 
 ⏱️ CHAPTERS
-[from the edit]
+0:00 3 black coffees, same beans
+0:18 Intro: what is black coffee?
+0:47 Americano
+1:21 Long black
+1:36 Lungo
+2:01 How to make a good one
+2:52 3 mistakes to avoid
+3:07 Recap & your challenge
 
 💬 Americano or long black? Tell me which one you prefer, and why.
 
