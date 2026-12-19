@@ -1,0 +1,170 @@
+{
+ "name": "CoffeeZone_Video8_Interview_9x16",
+ "out_dir": "out",
+ "work_dir": "work_v",
+ "voice_dir": "voiceover_v",
+ "size": [
+  1080,
+  1920
+ ],
+ "burn_captions": true,
+ "captions": [
+  "Most barista interviews aren't decided by a coffee question.",
+  "They're decided by this one: a customer says their drink is wrong. What do you do?",
+  "The wrong answer is to argue, even if you made it perfectly.",
+  "The right answer is simple. Listen, say sorry, and offer to remake it, quickly and with a smile.",
+  "Managers ask this because coffee can be taught. Staying calm and kind with an upset customer is much harder to teach.",
+  "Question one: \"Tell me about yourself.\" Keep it short, about thirty seconds. Who you are, any work with customers, and why you want this job.",
+  "Question two: \"Why do you want to be a barista?\" \"I love coffee\" is fine, but add something about people: you enjoy a busy shift and making someone's morning better.",
+  "And question ten: \"Do you have any questions for us?\" Always say yes. Ask what the training looks like, or what makes someone great on this team.",
+  ""
+ ],
+ "section_ends": [
+  1,
+  4
+ ],
+ "gap": 0.3,
+ "section_gap": 0.6,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.14,
+ "sources": {
+  "R": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8e7a0367-173308.mp4",
+  "E": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dde332c5-219855.mp4",
+  "C1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7f1758df-220173.mp4",
+  "P": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a3b8c5ba-219858.mp4",
+  "N5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/606db215-191325.mp4",
+  "N6": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2217c5c4-191148.mp4",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "I_hook": "anims/i_hook.mp4",
+  "I_question": "anims/i_question.mp4",
+  "I_ten": "anims/i_ten.mp4",
+  "I_managers": "anims/i_managers.mp4",
+  "I_q1": "anims/i_q1.mp4",
+  "I_life": "anims/i_life.mp4",
+  "I_q2": "anims/i_q2.mp4",
+  "I_q3": "anims/i_q3.mp4",
+  "I_q4": "anims/i_q4.mp4",
+  "I_lattecap": "anims/i_lattecap.mp4",
+  "I_q5": "anims/i_q5.mp4",
+  "I_argue": "anims/i_argue.mp4",
+  "I_right": "anims/i_right.mp4",
+  "I_q6": "anims/i_q6.mp4",
+  "I_q7": "anims/i_q7.mp4",
+  "I_q8": "anims/i_q8.mp4",
+  "I_q9": "anims/i_q9.mp4",
+  "I_q10": "anims/i_q10.mp4",
+  "I_test": "anims/i_test.mp4",
+  "I_dress": "anims/i_dress.mp4",
+  "I_recap": "anims/i_recap.mp4",
+  "V_hook": "anims_v/i_hook.mp4",
+  "V_question": "anims_v/i_question.mp4",
+  "V_argue": "anims_v/i_argue.mp4",
+  "V_right": "anims_v/i_right.mp4",
+  "V_q1": "anims_v/i_q1.mp4",
+  "V_q2": "anims_v/i_q2.mp4",
+  "V_q10": "anims_v/i_q10.mp4",
+  "V_end": "anims_v/i_end.mp4"
+ },
+ "overlays": {
+  "l_calm": {
+   "type": "lower_third",
+   "title": "CALM & KIND",
+   "sub": "much harder to teach than coffee",
+   "color": "green",
+   "pos": "bl"
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "V_hook",
+     0,
+     4.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "V_question",
+     0,
+     5.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "V_argue",
+     0,
+     4.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "V_right",
+     0,
+     7.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     40,
+     7,
+     0.38
+    ]
+   ],
+   "overlays": [
+    [
+     "l_calm",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "V_q1",
+     0,
+     8.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "V_q2",
+     0,
+     10.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "V_q10",
+     0,
+     8.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "V_end",
+     0,
+     5.0
+    ]
+   ]
+  }
+ ]
+}

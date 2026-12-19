@@ -133,6 +133,8 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 
 ### Video 8 · Thu 7 Jan · Barista interview questions (package: `20-video8-barista-interview-package.md`)
 *18 Dec: Sunil records his own voice (no AI credits). Two formats: 16:9 long video (~4.5 min) + a 9:16 cut (≤ 90 s) for Reels / Facebook / Shorts, posted Sat 9 Jan as a pointer to the long video.*
+
+✅ **Finished 19 Dec:** 16:9 video (3:26) from Sunil's CapCut voice files, 9:16 cut (0:53, captions burned in), GET HIRED thumbnail + 9:16 cover, subtitles and upload guide (`21-video8-youtube-upload-package.md`). The CapCut voice is AI: mark "altered or synthetic content".
 - **Topic:** The 10 most common questions and how to answer them; what to wear; the practical bar test; what managers look for
 - **Title:** Barista Interview Questions & Answers (From a Professional Barista)
 - **Thumbnail:** GET HIRED · you + a question-mark graphic · BARISTA CAREER | EP-1

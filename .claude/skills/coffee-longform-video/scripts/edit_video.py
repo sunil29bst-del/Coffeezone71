@@ -30,6 +30,11 @@ project.json (paths absolute or relative to the json file):
 }
 Clip lengths are relative: they are scaled to fill the segment (voice line + pause). Vertical sources are
 blur-filled to 16:9; photos get a slow zoom. Overlay end `null` = end of segment.
+
+Vertical (9:16) output: add "size": [1080, 1920]. Every clip is then cropped to fill the frame; give a clip a 4th
+value, the horizontal focus 0..1 (0 = left edge, 0.5 = centre), to keep the person in frame: ["R", 3, 5, 0.25].
+"burn_captions": true draws big centred captions (2–4 words at a time, timed by characters) from "captions";
+an empty caption "" (e.g. a silent end card line) gets none.
 """
 import json, os, re, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -107,6 +112,13 @@ def draw_overlay(spec, path):
             d.text((x - d.textlength(lab, font=f1) / 2, yb + 70), lab, font=f1, fill="white")
             d.text((x - d.textlength(s2, font=f2) / 2, yb + 140), s2, font=f2, fill=COL["cream"])
         m = (x0 + x1) // 2; d.polygon([(m - 22, yb - 40), (m + 22, yb - 40), (m, yb - 6)], fill=COL["amber"])
+    elif t == "caption":   # big centred caption for vertical videos; words in *stars* are amber
+        f = font("xb", spec.get("size", 84)); words = spec["text"].split(); y = int(H * spec.get("y", 0.70))
+        parts = [(w.strip("*"), COL["amber"] if w.startswith("*") else (255, 255, 255)) for w in words]
+        tw = sum(d.textlength(w + " ", font=f) for w, _ in parts) - d.textlength(" ", font=f); x = (W - tw) / 2
+        for w, col in parts:
+            d.text((x, y), w, font=f, fill=col, anchor="lm", stroke_width=10, stroke_fill=(0, 0, 0))
+            x += d.textlength(w + " ", font=f)
     elif t == "x":
         cx, cy, r = W - 260, 230, 120
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=COL["red"] + (235,))
@@ -124,10 +136,10 @@ def draw_overlay(spec, path):
     img.save(path)
 
 # ---------------- video ----------------
-def vchain(lin, lout, src, still=False, d=5.0):
+def vchain(lin, lout, src, still=False, d=5.0, fx=0.5):
     w, h = dims(src); grade = "eq=contrast=1.04:saturation=1.08"
-    if w / h >= 1.6:
-        core = f"[{lin}]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,{grade}"
+    if w / h >= 1.6 or H > W:
+        core = f"[{lin}]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-ow)*{fx}:(ih-oh)/2,setsar=1,{grade}"
     else:
         core = (f"[{lin}]split[a{lout}][b{lout}];[a{lout}]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:3,eq=brightness=-0.12[bg{lout}];"
                 f"[b{lout}]scale=-2:{H},{grade}[fg{lout}];[bg{lout}][fg{lout}]overlay=(W-w)/2:0,setsar=1")
@@ -139,25 +151,25 @@ def vchain(lin, lout, src, still=False, d=5.0):
 def render_segment(out, clips, ovs, seg_dur, sources, blur):
     total = sum(x[2] for x in clips); k = seg_dur / total
     args, fl, labels = ["ffmpeg", "-y", "-v", "error"], [], []
-    for j, (key, ss, ln) in enumerate(clips):
-        ln2, src = ln * k, sources[key]
+    for j, (key, ss, ln, *rest) in enumerate(clips):
+        ln2, src = ln * k, sources[key]; fx = rest[0] if rest else 0.5
         if src.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
-            args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{ln2:.3f}", "-i", src]; fl.append(vchain(f"{j}:v", f"v{j}", src, True, ln2))
+            args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{ln2:.3f}", "-i", src]; fl.append(vchain(f"{j}:v", f"v{j}", src, True, ln2, fx))
         else:
             avail = dur(src) - ss
             if avail < ln2:
                 args += ["-ss", str(ss), "-i", src]
-                fl.append(vchain(f"{j}:v", f"r{j}", src) + f";[r{j}]setpts={ln2/avail:.4f}*PTS,fps={FPS},trim=duration={ln2:.3f}[v{j}]")
+                fl.append(vchain(f"{j}:v", f"r{j}", src, fx=fx) + f";[r{j}]setpts={ln2/avail:.4f}*PTS,fps={FPS},trim=duration={ln2:.3f}[v{j}]")
             else:
                 args += ["-ss", str(ss), "-t", f"{ln2:.3f}", "-i", src]
-                fl.append(vchain(f"{j}:v", f"r{j}", src) + f";[r{j}]trim=duration={ln2:.3f},setpts=PTS-STARTPTS[v{j}]")
+                fl.append(vchain(f"{j}:v", f"r{j}", src, fx=fx) + f";[r{j}]trim=duration={ln2:.3f},setpts=PTS-STARTPTS[v{j}]")
         labels.append(f"[v{j}]")
     fl.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[base]"); cur = "base"
     if blur: fl.append(f"[{cur}]boxblur=18:2,eq=brightness=-0.1[bb]"); cur = "bb"
     for m, (png, t0, t1) in enumerate(ovs):
         t1 = min(t1, seg_dur); fo = min(0.25, (t1 - t0) / 4)
         args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{seg_dur:.3f}", "-i", png]
-        fl.append(f"[{len(clips)+m}:v]format=rgba,fade=in:st={t0:.2f}:d=0.25:alpha=1,fade=out:st={t1-fo:.2f}:d={fo:.2f}:alpha=1[o{m}]")
+        fl.append(f"[{len(clips)+m}:v]format=rgba,fade=in:st={t0:.2f}:d={fo:.2f}:alpha=1,fade=out:st={t1-fo:.2f}:d={fo:.2f}:alpha=1[o{m}]")
         fl.append(f"[{cur}][o{m}]overlay=0:0:enable='between(t,{t0:.2f},{t1:.2f})'[c{m}]"); cur = f"c{m}"
     run(args + ["-filter_complex", ";".join(fl), "-map", f"[{cur}]", "-t", f"{seg_dur:.3f}", "-r", str(FPS),
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", out])
@@ -212,7 +224,9 @@ def write_srt(path, cues, texts):
     open(path, "w").write("\n".join(rows))
 
 def main():
+    global W, H
     pj = sys.argv[1]; base = os.path.dirname(os.path.abspath(pj)); P = json.load(open(pj))
+    if P.get("size"): W, H = P["size"]
     rp = lambda p: p if os.path.isabs(p) else os.path.join(base, p)
     only = None; plan = "--plan" in sys.argv
     if "--only" in sys.argv: only = {int(x) for x in sys.argv[sys.argv.index("--only") + 1].split(",")}
@@ -235,6 +249,20 @@ def main():
     pngs = {}
     for name, spec in P.get("overlays", {}).items():
         pngs[name] = f"{work}/ov_{name}.png"; draw_overlay(spec, pngs[name])
+    if P.get("burn_captions"):
+        for i, tx in enumerate(P["captions"]):
+            if not tx.strip(): continue
+            st, d = cues[i][0] - plan_rows[i][2] + (lead if i == 0 else 0), cues[i][1]
+            ws, chunks, cur = tx.replace('"', "").split(), [], []
+            for w in ws:
+                cur.append(w)
+                if len(" ".join(cur)) >= 14 or w[-1] in ".?!,:": chunks.append(" ".join(cur)); cur = []
+            if cur: chunks.append(" ".join(cur))
+            tot, t0 = sum(len(c) + 1 for c in chunks), st
+            for k, ch in enumerate(chunks):
+                dd = d * (len(ch) + 1) / tot; nm = f"cap{i:02d}_{k:02d}"; pngs[nm] = f"{work}/ov_{nm}.png"
+                draw_overlay({"type": "caption", "text": ch}, pngs[nm])
+                segs_spec[i].setdefault("overlays", []).append([nm, round(t0, 2), round(t0 + dd, 2)]); t0 += dd
     files = []
     for i, s in enumerate(segs_spec):
         out = f"{work}/seg{i:02d}.mp4"; files.append(out)
@@ -266,7 +294,8 @@ def main():
     else:
         run(["ffmpeg", "-y", "-v", "error", "-i", f"{work}/video.mp4", "-i", f"{work}/voice.wav", "-map", "0:v", "-map", "1:a",
              "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final])
-    with open(f"{out_dir}/chapters.txt", "w") as f:
+    if P.get("chapters"):
+      with open(f"{out_dir}/chapters.txt", "w") as f:
         for k, nm in sorted(((int(k), v) for k, v in P.get("chapters", {}).items())):
             c0 = 0 if k == 0 else cues[k][0]; f.write(f"{int(c0//60)}:{int(c0%60):02d} {nm}\n")
     if P.get("captions"):

@@ -1,0 +1,464 @@
+{
+ "name": "CoffeeZone_Video8_Barista_Interview",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Most barista interviews aren't decided by a coffee question.",
+  "They're decided by this one: a customer says their drink is wrong. What do you do?",
+  "Today I'll show you the ten questions you'll most likely hear, and simple ways to answer them. Stay for number five, because that's the one most people get wrong.",
+  "I'm Sunil, a professional barista, and this is Coffee Zone. Welcome to Barista Career, Episode 1: the barista interview.",
+  "First, what managers are really looking for. In my experience, it's not perfect latte art. It's a good attitude, being reliable, and learning fast.",
+  "Question one: \"Tell me about yourself.\" Keep it short, about thirty seconds. Who you are, any work with customers, and why you want this job.",
+  "Don't tell your life story. Connect everything to serving people.",
+  "Question two: \"Why do you want to be a barista?\" \"I love coffee\" is fine, but add something about people: you enjoy a busy shift and making someone's morning better.",
+  "Question three: \"Do you have any experience?\" If you don't, that's okay. Talk about any job with customers, teamwork or cash, and say you're ready to learn.",
+  "Question four: \"What do you know about coffee?\" You don't need to be an expert. Know the basics: what espresso is, and the difference between a latte and a cappuccino.",
+  "A latte has more milk and a thin layer of foam. A cappuccino has more foam. That one answer already shows you've done your homework.",
+  "Now, question five, the big one: \"A customer says their drink is wrong. What do you do?\"",
+  "The wrong answer is to argue, even if you made it perfectly.",
+  "The right answer is simple. Listen, say sorry, and offer to remake it, quickly and with a smile.",
+  "Managers ask this because coffee can be taught. Staying calm and kind with an upset customer is much harder to teach.",
+  "Question six: \"How do you handle a rush?\" Talk about staying calm, keeping your station clean, and working in order. I made a whole episode on bar workflow if you want real examples.",
+  "Question seven: \"How do you work in a team?\" Give one real example of helping a coworker, like covering a task when someone was busy.",
+  "Question eight: \"What's your availability?\" Be honest. Cafés often need early mornings and weekends, so say clearly which shifts you can do.",
+  "Question nine: \"What does good customer service mean to you?\" Something like: \"Making every customer feel welcome, getting the order right, and remembering regulars.\"",
+  "And question ten: \"Do you have any questions for us?\" Always say yes. Ask what the training looks like, or what makes someone great on this team.",
+  "Some cafés also give you a short practical test behind the bar.",
+  "They don't expect perfect coffee. They watch how you listen, how clean you work, and whether you ask when you're unsure.",
+  "For the interview, dress clean and simple, wear closed shoes, and arrive ten minutes early.",
+  "Quick recap: answer briefly, connect everything to people, and for the drink-is-wrong question, listen, say sorry, remake it.",
+  "If you've had a barista interview: what question surprised you? Tell me in the comments, and help someone who's preparing.",
+  "In the next episode, we're back behind the bar with a new lesson.",
+  "Subscribe so you don't miss it. Good luck with your interview. I'm Sunil, and I'll see you behind the bar.\n"
+ ],
+ "section_ends": [
+  2,
+  3,
+  4,
+  6,
+  7,
+  8,
+  10,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Barista Career"
+ },
+ "chapters": {
+  "0": "The question that decides it",
+  "3": "Intro & what managers look for",
+  "5": "Q1: Tell me about yourself",
+  "7": "Q2–Q4: Why, experience, coffee basics",
+  "11": "Q5: The drink is wrong (the big one)",
+  "15": "Q6–Q10: Rush, team, shifts, service, your questions",
+  "20": "The practical test & what to wear",
+  "23": "Recap & your turn"
+ },
+ "sources": {
+  "R": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8e7a0367-173308.mp4",
+  "E": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dde332c5-219855.mp4",
+  "C1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7f1758df-220173.mp4",
+  "P": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a3b8c5ba-219858.mp4",
+  "N5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/606db215-191325.mp4",
+  "N6": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2217c5c4-191148.mp4",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "I_hook": "anims/i_hook.mp4",
+  "I_question": "anims/i_question.mp4",
+  "I_ten": "anims/i_ten.mp4",
+  "I_managers": "anims/i_managers.mp4",
+  "I_q1": "anims/i_q1.mp4",
+  "I_life": "anims/i_life.mp4",
+  "I_q2": "anims/i_q2.mp4",
+  "I_q3": "anims/i_q3.mp4",
+  "I_q4": "anims/i_q4.mp4",
+  "I_lattecap": "anims/i_lattecap.mp4",
+  "I_q5": "anims/i_q5.mp4",
+  "I_argue": "anims/i_argue.mp4",
+  "I_right": "anims/i_right.mp4",
+  "I_q6": "anims/i_q6.mp4",
+  "I_q7": "anims/i_q7.mp4",
+  "I_q8": "anims/i_q8.mp4",
+  "I_q9": "anims/i_q9.mp4",
+  "I_q10": "anims/i_q10.mp4",
+  "I_test": "anims/i_test.mp4",
+  "I_dress": "anims/i_dress.mp4",
+  "I_recap": "anims/i_recap.mp4"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Professional Barista · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BARISTA CAREER · EP. 1",
+   "sub": "the barista interview",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_calm": {
+   "type": "lower_third",
+   "title": "COFFEE CAN BE TAUGHT",
+   "sub": "calm and kind is much harder to teach",
+   "color": "green",
+   "pos": "bl"
+  },
+  "l_test": {
+   "type": "lower_third",
+   "title": "THE PRACTICAL TEST",
+   "sub": "a short test behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_comment": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "which question surprised you?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "good luck with your interview!",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "I_hook",
+     0,
+     4.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_question",
+     0,
+     5.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_ten",
+     0,
+     9.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     3,
+     5
+    ],
+    [
+     "N5",
+     0,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_managers",
+     0,
+     10.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_q1",
+     0,
+     8.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_life",
+     0,
+     4.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_q2",
+     0,
+     10.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_q3",
+     0,
+     9.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_q4",
+     0,
+     11.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_lattecap",
+     0,
+     8.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_q5",
+     0,
+     7.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_argue",
+     0,
+     4.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_right",
+     0,
+     7.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N5",
+     40,
+     7
+    ]
+   ],
+   "overlays": [
+    [
+     "l_calm",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_q6",
+     0,
+     11.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_q7",
+     0,
+     8.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_q8",
+     0,
+     8.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_q9",
+     0,
+     9.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_q10",
+     0,
+     8.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "C1",
+     3,
+     4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_test",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_test",
+     0,
+     7.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_dress",
+     0,
+     5.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "I_recap",
+     0,
+     8.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     44,
+     5
+    ],
+    [
+     "N6",
+     64,
+     4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_comment",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N6",
+     40,
+     8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SUB",
+     0,
+     6.3
+    ],
+    [
+     "P3",
+     0,
+     1.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_sub",
+     0.4,
+     null
+    ]
+   ]
+  }
+ ]
+}
