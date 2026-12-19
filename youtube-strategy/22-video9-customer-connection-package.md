@@ -1,6 +1,8 @@
 # Video Package · Video 9 · Customer connection & difficult customers (SOLAS + HEART)
 Publish: **Mon 11 Jan 2027, 16:00 Kuwait (GMT+3)** · Series: **Barista Academy Ep. 6** · Target: **~5:30** (≈ 810 words of voice)
 
+**✅ Finished 19 Dec:** `CoffeeZone_Video9_Customer_Connection.mp4` (4:37), thumbnail `thumbnails/video9/`, subtitles `CoffeeZone_Video9_Customer_Connection_subtitles_EN.srt`. Your CapCut voice is AI: tick *Altered or synthetic content = Yes* when you upload.
+
 **Why this episode now:** Video 8 ended with "back behind the bar with a new lesson". Video 8's big question was "a customer says their drink is wrong", and this episode is the full answer behind it. It's barista training with no menu or market talk, and no company is named. The models are presented as "the two models I use and teach at my bar".
 
 **Your role on screen:** "a professional barista and barista trainer". I left out "Coffee Master", because that title belongs to one company's programme and the video names no company. Tell me if you want it back.
@@ -206,7 +208,13 @@ In Barista Academy Episode 6 you'll learn:
 🛟 What to do if a customer becomes aggressive
 
 ⏱️ CHAPTERS
-[the chapters from the final edit]
+0:00 Same latte, different customer
+0:22 Intro: make it genuine
+0:39 SOLAS: connect with every customer
+1:45 HEART: when a customer is upset
+2:12 A real example, step by step
+3:19 3 mistakes & staying safe
+3:46 Recap & your challenge
 
 💬 Your challenge: learn the names and orders of three regulars this week, and tell me how it went. Or: what's the hardest customer moment you've had?
 
@@ -221,7 +229,7 @@ Instagram: https://www.instagram.com/barista.sunil
 📝 NOTES
 General advice from my own experience behind the bar. Always follow your café's own policies for refunds, safety and service.
 This is an independent educational channel. Opinions are my own. Not sponsored by or affiliated with any coffee company or brand shown.
-Narration in this video uses an AI-generated voice. (Delete this line if you record your own voice.)
+Narration in this video uses an AI-generated voice.
 
 #barista #customerservice #baristatips
 ```
