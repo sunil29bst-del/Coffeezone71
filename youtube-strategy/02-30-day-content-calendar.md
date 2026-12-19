@@ -149,7 +149,10 @@ Keep **one finished video in reserve** once you can. Then a busy week at work ne
 
 ## BRIDGE INTO NEXT MONTH · BARISTA ACADEMY
 
-### Video 9 · Mon 11 Jan · open: pick from the analytics on 8 Jan (workflow moved to Video 7)
+### Video 9 · Mon 11 Jan · Customer connection & difficult customers (package: `22-video9-customer-connection-package.md`)
+*19 Dec, Sunil's choice: SOLAS (smile, offer a greeting, learn the order and name, assume the best, say thank you) for connection, and HEART (hear, empathize, apologize, resolve, thank) for service recovery. Barista Academy Ep. 6. Voice from CapCut (files `22b-…part1-3.txt`); I edit from his clips, the clips he sends, and animations.*
+- **Title:** How to Handle Difficult Customers as a Barista (The HEART Method)
+- **Thumbnail:** ANGRY CUSTOMER? · USE HEART · BARISTA ACADEMY | EP-6
 ### (moved to Video 7) Barista workflow: faster drinks, same quality
 *(Replaces "Why is coffee so expensive?": market and price topics are off the plan; the channel stays on barista training.)*
 - **Topic:** How a barista works fast without rushing: station setup, the order of steps for a milk drink, steaming while the shot runs, keeping the wand and the bar clean, and handling three drinks at once
