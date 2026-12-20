@@ -8,7 +8,7 @@ const stills = process.argv.includes('--stills');
 const lines = JSON.parse(fs.readFileSync(tlPath, 'utf8'));
 const FPS = 30;
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({args:['--allow-file-access-from-files']});
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   await page.goto('file://' + path.resolve(__dirname, 'anim.html'));
   await page.evaluate(async l => { await window.ready; window.setup(l); }, lines);

@@ -10,6 +10,13 @@ canvas{display:block}
 <body><canvas id="c" width="1080" height="1920"></canvas>
 <script>
 const W=1080,H=1920;
+const IMG={};function loadImg(k,src){return new Promise(r=>{const im=new Image();im.onload=()=>{IMG[k]=im;r()};im.onerror=()=>r();im.crossOrigin='anonymous';im.src=src;});}
+function wordTime(L,j){const w=L.text.split(' ');const tot=w.reduce((s,x)=>s+x.length+2,0);let a=0;for(let k=0;k<j;k++)a+=w[k].length+2;return ((L.speakEnd??L.end)-L.start)*a/tot;}
+function photo(im,cx,cy,w,h,zoom,a,frame='#fff'){if(!im||a<=0)return;ctx.save();ctx.globalAlpha*=a;
+  ctx.fillStyle='rgba(40,20,10,0.25)';rr(cx-w/2+14,cy-h/2+20,w,h,28);ctx.fill();
+  ctx.fillStyle=frame;rr(cx-w/2-16,cy-h/2-16,w+32,h+32,36);ctx.fill();
+  ctx.save();rr(cx-w/2,cy-h/2,w,h,24);ctx.clip();const s=Math.max(w/im.width,h/im.height)*zoom;
+  ctx.drawImage(im,cx-im.width*s/2,cy-im.height*s/2,im.width*s,im.height*s);ctx.restore();ctx.restore();}
 const cv=document.getElementById('c'),ctx=cv.getContext('2d');
 const C={bg:'#F7ECDD',bg2:'#EFDCC4',coffee:'#5B3422',coffee2:'#7A4A30',ink:'#2B1B14',orange:'#E2733A',teal:'#2E8C86',
   glass:'rgba(196,229,236,0.45)',glassS:'#7FAAB3',wood:'#C8874F',wood2:'#A86A38',paper:'#FBF6EC',paper2:'#E9DCC6',cream:'#FFF8EE',gold:'#F2B33D'};
@@ -149,6 +156,16 @@ function arrowLabel(s,x1,y1,x2,y2,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=
   ctx.fillStyle=C.ink;ctx.beginPath();ctx.arc(mx,my,12,0,7);ctx.fill();ctx.restore();
   ctx.save();ctx.globalAlpha*=a;ctx.translate(x1,y1);ctx.scale(eBack(a),eBack(a));pill(s,0,0,40,C.orange,'#fff');ctx.restore();}
 
+function icon(k,x,y,sz){ctx.save();ctx.translate(x,y);const r=sz/2;
+  if(k==='ig'){const g=ctx.createLinearGradient(-r,r,r,-r);g.addColorStop(0,'#FDC24A');g.addColorStop(0.45,'#F3343F');g.addColorStop(1,'#8A3AB9');ctx.fillStyle=g;rr(-r,-r,sz,sz,sz*0.26);ctx.fill();
+    ctx.strokeStyle='#fff';ctx.lineWidth=sz*0.08;rr(-r*0.6,-r*0.6,sz*0.6,sz*0.6,sz*0.17);ctx.stroke();ctx.beginPath();ctx.arc(0,0,r*0.3,0,7);ctx.stroke();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(r*0.36,-r*0.36,sz*0.045,0,7);ctx.fill();}
+  if(k==='fb'){ctx.fillStyle='#1877F2';ctx.beginPath();ctx.arc(0,0,r,0,7);ctx.fill();ctx.font=`800 ${sz*0.85}px Arial`;ctx.textAlign='center';ctx.textBaseline='alphabetic';ctx.fillStyle='#fff';ctx.fillText('f',sz*0.04,r*0.95);}
+  if(k==='yt'){ctx.fillStyle='#FF0000';rr(-r,-r*0.7,sz,sz*0.7,sz*0.2);ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.moveTo(-r*0.25,-r*0.33);ctx.lineTo(r*0.38,0);ctx.lineTo(-r*0.25,r*0.33);ctx.fill();}
+  if(k==='tt'){ctx.fillStyle='#111';rr(-r,-r,sz,sz,sz*0.22);ctx.fill();
+    const note=(dx,dy,c)=>{ctx.save();ctx.translate(dx,dy);ctx.strokeStyle=c;ctx.lineWidth=sz*0.1;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(r*0.05,-r*0.55);ctx.lineTo(r*0.05,r*0.25);ctx.stroke();
+      ctx.beginPath();ctx.arc(-r*0.17,r*0.27,r*0.22,0,7);ctx.stroke();ctx.beginPath();ctx.moveTo(r*0.05,-r*0.55);ctx.quadraticCurveTo(r*0.15,-r*0.2,r*0.5,-r*0.2);ctx.stroke();ctx.restore();};
+    note(-3,-3,'#25F4EE');note(3,3,'#FE2C55');note(0,0,'#fff');}
+  ctx.restore();}
 /* ---------- scenes ---------- */
 function scene(i,lt,d,t){
   const inP=eOut(lt/0.45);
@@ -167,13 +184,19 @@ function scene(i,lt,d,t){
     text('80+',0,-25,96,'#fff');text('YEARS',0,55,44,'#fff');ctx.restore();
     break;}
   case 2:{ // inventor
-    person(540,780,eBack(P(lt,0,0.6)),1);
-    const a1=P(lt,0.5,0.4),a2=P(lt,1.1,0.4),a3=P(lt,1.7,0.4);
-    ctx.globalAlpha=a1;text('Peter Schlumbohm',540,1120+20*(1-eOut(a1)),66,C.ink);ctx.globalAlpha=1;
-    if(a2>0){ctx.save();ctx.globalAlpha=a2;pill('CHEMIST',380,1240,44,C.teal,'#fff');ctx.restore();}
-    if(a3>0){ctx.save();ctx.globalAlpha=a3;ctx.translate(720,1240);
+    const L=LINES[i],tn=wordTime(L,2),tc=wordTime(L,6),tg=wordTime(L,8);
+    const ph=eBack(P(lt,0,0.6));ctx.save();ctx.translate(540,740);ctx.rotate(-0.03);ctx.scale(ph,ph);
+    photo(IMG.peter,0,0,560,670,1+0.06*lt/d,1);ctx.restore();
+    // name pops in as it's spoken
+    const a1=P(lt,tn-0.1,0.35);if(a1>0){ctx.save();ctx.translate(540,1150);const k=eBack(a1);ctx.scale(k,k);
+      ctx.fillStyle='rgba(0,0,0,0.15)';rr(-370,-58,752,128,30);ctx.fill();ctx.fillStyle=C.coffee;rr(-376,-64,752,128,30);ctx.fill();
+      text('Peter Schlumbohm',0,2,68,'#fff');ctx.restore();
+      ctx.save();ctx.globalAlpha=a1;text('INVENTOR OF THE CHEMEX',540,1245,34,C.orange,800);ctx.restore();}
+    const a2=P(lt,tc-0.1,0.4),a3=P(lt,tg-0.1,0.4);
+    if(a2>0){ctx.save();ctx.globalAlpha=a2;pill('CHEMIST',360,1345,44,C.teal,'#fff');ctx.restore();}
+    if(a3>0){ctx.save();ctx.globalAlpha=a3;ctx.translate(720,1330);
       const fw=260*eOut(a3);['#222','#D62E2E','#F2C230'].forEach((c,j)=>{ctx.fillStyle=c;ctx.fillRect(-130,-45+j*30,fw,30);});
-      ctx.restore();ctx.save();ctx.globalAlpha=a3;text('Born in Germany',720,1325,40,C.ink,700);ctx.restore();}
+      ctx.restore();ctx.save();ctx.globalAlpha=a3;text('Born in Germany',720,1410,40,C.ink,700);ctx.restore();}
     break;}
   case 3:{ // moved to America, patent 1941
     const a=P(lt,0,0.4);ctx.save();ctx.globalAlpha=a;pill('GERMANY',250,620,44,C.coffee,'#fff');pill('USA',830,620,44,C.coffee,'#fff');ctx.restore();
@@ -259,11 +282,27 @@ function scene(i,lt,d,t){
       if(j===2)cup(0,30,0.45,t);
       ctx.restore();ctx.save();ctx.globalAlpha=clamp(a);text(lab,700,y,62,C.ink,800);ctx.restore();});
     break;}
-  case 14:{ // end card
-    chemex(540,820,0.7*eBack(P(lt,0,0.6)),{collar:1,tie:1,coffee:0.45,t});
-    const a=eBack(P(lt,0.3,0.6));ctx.save();ctx.translate(540,1240);ctx.scale(a,a);text('COFFEEZONE71',0,0,104,C.coffee,800,'center','#fff',16);ctx.restore();
-    const b=P(lt,0.8,0.4);ctx.save();ctx.globalAlpha=b;const pulse=1+0.05*Math.sin(t*6);ctx.translate(540,1380);ctx.scale(pulse,pulse);pill('FOLLOW FOR MORE ☕',0,0,48,C.orange,'#fff');ctx.restore();
-    for(let k=0;k<8;k++)bean(540+Math.cos(k/8*6.283+t*0.6)*420,850+Math.sin(k/8*6.283+t*0.6)*480,26,t+k,'rgba(91,52,34,0.5)');
+  case 14:{ // branded end card
+    const BR='#9A6A2F',DK='#3A2619';
+    ctx.fillStyle='rgba(237,227,211,'+eOut(lt/0.4)+')';ctx.fillRect(0,0,W,H);
+    // avatar
+    const k=eBack(P(lt,0,0.6));if(IMG.profile){ctx.save();ctx.translate(540,420);ctx.scale(k,k);
+      ctx.fillStyle=BR;ctx.beginPath();ctx.arc(0,0,212,0,7);ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(0,0,201,0,7);ctx.fill();
+      ctx.save();ctx.beginPath();ctx.arc(0,0,194,0,7);ctx.clip();const im=IMG.profile,sc=388/Math.min(im.width,im.height);ctx.drawImage(im,-im.width*sc/2,-im.height*sc/2,im.width*sc,im.height*sc);ctx.restore();ctx.restore();}
+    const h=eBack(P(lt,0.3,0.5));ctx.save();ctx.translate(540,720);ctx.scale(h,h);text('@BARISTA.SUNIL',0,0,104,DK,800);ctx.restore();
+    ctx.save();ctx.globalAlpha=P(lt,0.6,0.4);ctx.font='italic 44px Georgia, serif';ctx.textAlign='center';ctx.fillStyle='#6B5443';ctx.fillText('Follow & subscribe for more coffee knowledge.',540,815);ctx.restore();
+    const rows=[['INSTAGRAM','@barista.sunil','FOLLOW','ig'],['FACEBOOK','@Coffeezone','FOLLOW','fb'],['YOUTUBE','@Coffeezone71','SUBSCRIBE','yt'],['TIKTOK','@barista.sunil','FOLLOW','tt']];
+    rows.forEach(([lab,hd,btn,ic],j)=>{const rp=eOut(P(lt,0.8+j*0.22,0.55));if(rp<=0)return;const y=960+j*160;
+      ctx.save();ctx.globalAlpha=rp;ctx.translate((1-rp)*500,0);
+      ctx.fillStyle='#E7DAC6';ctx.strokeStyle='#D6C4A8';ctx.lineWidth=3;rr(70,y-68,940,136,34);ctx.fill();ctx.stroke();
+      icon(ic,150,y,84);
+      ctx.save();ctx.font='800 30px P';ctx.letterSpacing='8px';ctx.textAlign='left';ctx.fillStyle=BR;ctx.fillText(lab,235,y-28);ctx.restore();
+      text(hd,235,y+18,52,DK,800,'left');
+      const pu=1+0.04*Math.sin(t*5+j);ctx.font='800 32px P';const bw=(btn==='SUBSCRIBE'?235:190);ctx.save();ctx.translate(980-bw/2,y);ctx.scale(pu,pu);
+      ctx.fillStyle=BR;rr(-bw/2,-28,bw,56,28);ctx.fill();ctx.save();ctx.letterSpacing='5px';text(btn,3,2,30,'#fff',800);ctx.restore();ctx.restore();
+      ctx.restore();});
+    ctx.save();ctx.globalAlpha=P(lt,4.2,0.5);ctx.strokeStyle='#D6C4A8';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(70,1580);ctx.lineTo(1010,1580);ctx.stroke();
+    text('Save this  ·  Share with a coffee friend',540,1660,42,'#6B5443',500);ctx.restore();
     break;}
   }
 }
@@ -271,7 +310,7 @@ function scene(i,lt,d,t){
 /* ---------- captions ---------- */
 const GAP=24;
 function captions(t){
-  const i=LINES.findIndex(l=>t>=l.start&&t<l.end);if(i<0)return;const L=LINES[i];
+  const i=LINES.findIndex(l=>t>=l.start&&t<l.end);if(i<0)return;const L=LINES[i];if(i===LINES.length-1&&t>L.speakEnd+0.4)return;
   const words=L.text.split(' ');const tot=words.reduce((s,w)=>s+w.length+2,0);const speak=(L.speakEnd??L.end)-L.start;
   // wrap into lines of <= ~18 chars
   ctx.font='800 66px P';const rows=[];let row=[];
@@ -296,5 +335,5 @@ window.render=t=>{
   const total=LINES[LINES.length-1].end;ctx.fillStyle='rgba(43,27,20,0.15)';rr(90,1840,900,12,6);ctx.fill();ctx.fillStyle=C.orange;rr(90,1840,900*clamp(t/total),12,6);ctx.fill();
   captions(t);
 };
-window.ready=document.fonts.ready.then(()=>Promise.all([document.fonts.load('800 20px P'),document.fonts.load('700 20px P'),document.fonts.load('500 20px P')]));
+window.ready=Promise.all([loadImg('peter','peter.jpg'),loadImg('profile','profile.jpg')]).then(()=>document.fonts.ready).then(()=>Promise.all([document.fonts.load('800 20px P'),document.fonts.load('700 20px P'),document.fonts.load('500 20px P')]));
 </script></body></html>
