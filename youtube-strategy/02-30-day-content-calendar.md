@@ -193,6 +193,9 @@ In YouTube Studio → Analytics, for the two newest videos, note: **views, click
 ### Video 12 · Commercial Coffee vs Specialty Coffee (package: `25-video12-commercial-vs-specialty-package.md`)
 *20 Dec: built from Sunil's Facebook post (32k views, 33 comments): a Coffee Knowledge Q&A + fact-check of the comments. Voice from CapCut (`25b-…part1-3.txt`). ✅ **Finished 20 Dec** (4:24).*
 
+### Video 13 · What Does a Barista Actually Do? Job, Skills & Career Path (package: `26-video13-barista-career-package.md`)
+*20 Dec: Sunil's brief: who a barista is, roles & responsibilities, career opportunities, path to café owner. Barista Academy. Voice from CapCut (`26b-…part1-3.txt`). Thumbnail from his tasting/training photo. ⏳ Waiting for the voice files.*
+
 ---
 
 ### Topics for Video 10 and February, from the keyword data
