@@ -4,3 +4,7 @@ node_modules
 .env
 next-env.d.ts
 *.tsbuildinfo
+
+# posting bundles (video copies already live in videos/)
+posting/*.zip
+posting/**/*.mp4
