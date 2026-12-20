@@ -1,0 +1,459 @@
+{
+ "name": "CoffeeZone_Video12_Commercial_vs_Specialty_Coffee",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "I asked you one simple question: what's the difference between commercial coffee and specialty coffee? Thirty-two thousand people saw it, and the comments got heated.",
+  "Some of you nailed it. Some answers were half true. And one comment asked a question every coffee lover should hear: can you really give a taste a number?",
+  "Today I'll answer it with you, using your own comments, and I'll answer that question too.",
+  "I'm Sunil, a professional barista and barista trainer, and this is Coffee Zone. Welcome to Coffee Knowledge: commercial versus specialty coffee, answered by you.",
+  "Let's start with the best short answer from the comments: commercial coffee is built for sameness. Specialty coffee is built to show where it came from.",
+  "Commercial coffee is made for big volume, a good price and the same taste every time. Beans are often blended from many farms and roasted darker, so every bag tastes the same.",
+  "Specialty coffee starts at the farm: ripe cherries, careful processing, and a known farm or lot. It's roasted to let that origin show in the cup.",
+  "So it's not simply good versus bad. One is made to be consistent, the other to be distinctive.",
+  "Many of you mentioned the eighty-point rule, and that's right. In the Specialty Coffee Association's classic system, coffee is scored out of one hundred, and eighty or more counts as specialty.",
+  "But it's not only a tasting score. The green beans are checked first. In a three-hundred-fifty-gram sample, specialty coffee can have no serious defects, like black or sour beans, and only a few small ones.",
+  "One comment said specialty is graded by the Cup of Excellence. That's a mix-up. Cup of Excellence is a competition for the very best lots from a country. Most specialty coffee never enters it.",
+  "And a quick update: the Specialty Coffee Association has been moving to a newer system that describes coffee in more detail than one number. But you'll still hear the eighty-point rule everywhere.",
+  "Now, that question. One viewer said specialty is just coffee that doesn't taste like coffee, and asked: can you give a taste a number?",
+  "Fair question. Taste is personal. But a cupping score isn't \"do I like it?\". Trained tasters use the same recipe, the same water and the same timing, and score the same things: aroma, acidity, sweetness, body, aftertaste and defects.",
+  "They train together until their scores agree. A certified coffee taster is called a Q Grader. It isn't perfect, but it's a shared language, like judges at a wine competition.",
+  "And specialty doesn't have to taste fruity. A chocolatey, nutty coffee can be specialty too. Specialty means quality and no serious defects, not one kind of flavour.",
+  "A few comments need a quick fact check.",
+  "One said robusta has two hundred percent caffeine. If that means double, it's close: robusta often has about twice the caffeine of arabica.",
+  "But robusta isn't automatically commercial. Today there's fine robusta, graded with its own quality system, and one viewer even shared robusta from Vietnam.",
+  "Another said cheap coffee can have mould. Badly dried or stored coffee can grow mould, and that's one reason beans are graded for defects. But in many countries, coffee on sale must meet food-safety limits, so cheap doesn't mean unsafe.",
+  "And \"real specialty coffee never gets milk or sugar\"? It's your cup. Taste it black first, to see what the farm did, then drink it the way you enjoy it.",
+  "One comment said commercial coffee is roasted dark to hide its flaws. Sometimes, yes: a dark roast can cover defects. But not every dark roast is hiding something. Many people simply love that taste.",
+  "My favourite answer came from a café owner: one isn't necessarily better than the other. It's about knowing your customers, choosing the right beans, and preparing them well.",
+  "Because even specialty beans make a bad cup if the grind or the recipe is wrong. The barista still matters.",
+  "Another viewer said relationships matter: buyers who visit farms and work with the same growers year after year. That traceability is a big part of specialty.",
+  "Quick recap. Commercial: volume, price and the same taste every time. Specialty: graded beans, eighty points or more, almost no defects, and a known origin. Both have a place.",
+  "Your challenge: buy one bag that names the farm or the region, and taste it next to your usual coffee. Tell me in the comments what you notice. And thank you to everyone who answered my post.",
+  "In the next episode, we're back behind the bar with another lesson. Subscribe so you don't miss it. I'm Sunil, and I'll see you behind the bar."
+ ],
+ "section_ends": [
+  2,
+  3,
+  7,
+  11,
+  15,
+  16,
+  21,
+  24,
+  25,
+  26
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Coffee Knowledge"
+ },
+ "chapters": {
+  "0": "I asked, you answered",
+  "3": "Intro & the short answer",
+  "8": "Who decides? The 80-point rule",
+  "12": "Can you give a taste a number?",
+  "16": "Fact check: robusta, mould, milk, dark roast",
+  "22": "The café view",
+  "25": "Recap & your challenge"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Barista & barista trainer · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "COFFEE KNOWLEDGE",
+   "sub": "commercial vs specialty coffee",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_bar": {
+   "type": "lower_third",
+   "title": "THE BARISTA STILL MATTERS",
+   "sub": "grind · recipe · freshness",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_turn": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "taste a farm bag vs your usual",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "see you behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "sources": {
+  "R": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8e7a0367-173308.mp4",
+  "E": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dde332c5-219855.mp4",
+  "C1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7f1758df-220173.mp4",
+  "P": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a3b8c5ba-219858.mp4",
+  "N5": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/606db215-191325.mp4",
+  "N6": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2217c5c4-191148.mp4",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "TWO": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/aeab0adb-20261211_221952.mp4",
+  "SHOT": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/909fc061-20261214_195217.mp4",
+  "POUR": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e83f9879-20261214_195155.mp4",
+  "TASTE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/78521fca-20261211_221551.mp4",
+  "POUR2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8d3f2ea2-20261211_221510.mp4",
+  "POUR3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/348b6c0f-20261211_221418.mp4",
+  "PAN": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e9ef9f35-222832.mp4",
+  "LB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/30ae80a0-222831.mp4",
+  "AM": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/69ef7c57-222829.mp4",
+  "SHOT2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/d032e3d0-222821.mp4",
+  "WATER": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f1aedb82-222818.mp4",
+  "LFAST": "/home/user/Coffeezone71/production/video11/anims/lungo_fast.mp4",
+  "X_post": "/home/user/Coffeezone71/production/video12/anims/s_post.mp4",
+  "X_split": "/home/user/Coffeezone71/production/video12/anims/s_split.mp4",
+  "X_loop": "/home/user/Coffeezone71/production/video12/anims/s_loop.mp4",
+  "X_sameness": "/home/user/Coffeezone71/production/video12/anims/s_sameness.mp4",
+  "X_commercial": "/home/user/Coffeezone71/production/video12/anims/s_commercial.mp4",
+  "X_specialty": "/home/user/Coffeezone71/production/video12/anims/s_specialty.mp4",
+  "X_notbad": "/home/user/Coffeezone71/production/video12/anims/s_notbad.mp4",
+  "X_eighty": "/home/user/Coffeezone71/production/video12/anims/s_eighty.mp4",
+  "X_green": "/home/user/Coffeezone71/production/video12/anims/s_green.mp4",
+  "X_coe": "/home/user/Coffeezone71/production/video12/anims/s_coe.mp4",
+  "X_update": "/home/user/Coffeezone71/production/video12/anims/s_update.mp4",
+  "X_question": "/home/user/Coffeezone71/production/video12/anims/s_question.mp4",
+  "X_cupping": "/home/user/Coffeezone71/production/video12/anims/s_cupping.mp4",
+  "X_qgrader": "/home/user/Coffeezone71/production/video12/anims/s_qgrader.mp4",
+  "X_flavours": "/home/user/Coffeezone71/production/video12/anims/s_flavours.mp4",
+  "X_factcheck": "/home/user/Coffeezone71/production/video12/anims/s_factcheck.mp4",
+  "X_robusta": "/home/user/Coffeezone71/production/video12/anims/s_robusta.mp4",
+  "X_fine": "/home/user/Coffeezone71/production/video12/anims/s_fine.mp4",
+  "X_mould": "/home/user/Coffeezone71/production/video12/anims/s_mould.mp4",
+  "X_milk": "/home/user/Coffeezone71/production/video12/anims/s_milk.mp4",
+  "X_dark": "/home/user/Coffeezone71/production/video12/anims/s_dark.mp4",
+  "X_owner": "/home/user/Coffeezone71/production/video12/anims/s_owner.mp4",
+  "X_relation": "/home/user/Coffeezone71/production/video12/anims/s_relation.mp4",
+  "X_recap": "/home/user/Coffeezone71/production/video12/anims/s_recap.mp4"
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "X_post",
+     0,
+     8.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_split",
+     0,
+     7.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_loop",
+     0,
+     5.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "R",
+     3,
+     4
+    ],
+    [
+     "SHOT",
+     0,
+     5.2
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_sameness",
+     0,
+     7.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_commercial",
+     0,
+     9.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_specialty",
+     0,
+     8.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_notbad",
+     0,
+     5.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_eighty",
+     0,
+     9.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_green",
+     0,
+     11.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_coe",
+     0,
+     10.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_update",
+     0,
+     9.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_question",
+     0,
+     7.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_cupping",
+     0,
+     13.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_qgrader",
+     0,
+     9.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_flavours",
+     0,
+     10.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_factcheck",
+     0,
+     2.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_robusta",
+     0,
+     7.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_fine",
+     0,
+     8.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_mould",
+     0,
+     12.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_milk",
+     0,
+     7.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_dark",
+     0,
+     11.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_owner",
+     0,
+     8.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SHOT2",
+     2,
+     5.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_bar",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_relation",
+     0,
+     8.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_recap",
+     0,
+     11.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TASTE",
+     4.5,
+     9.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_turn",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SHOT",
+     3,
+     2.6
+    ],
+    [
+     "SUB",
+     0,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.3,
+     2.6
+    ],
+    [
+     "l_sub",
+     2.8,
+     null
+    ]
+   ]
+  }
+ ]
+}

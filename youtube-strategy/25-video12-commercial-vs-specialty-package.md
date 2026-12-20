@@ -1,6 +1,8 @@
 # Video Package · Video 12 · Commercial Coffee vs Specialty Coffee
 Series: **Coffee Knowledge** · Target: **~4:30–5 min** (≈ 775 words of voice) · You upload and schedule it yourself.
 
+**✅ Finished 20 Dec:** `CoffeeZone_Video12_Commercial_vs_Specialty_Coffee.mp4` (4:24), thumbnail `thumbnails/video12/` (your cut-out, COMMERCIAL vs SPECIALTY, 80+ seal, YOU ANSWERED), subtitles `CoffeeZone_Video12_Commercial_vs_Specialty_Coffee_subtitles_EN.srt`. The hook shows the real screenshot of your post; comments are quote cards without names. Your CapCut voice is AI: tick *Altered or synthetic content = Yes* when you upload.
+
 **Where it comes from:** your Facebook post *"What's the difference of commercial coffee and specialty coffee?"* (72 likes, 33 comments, 32k views when you took the screenshots). The video answers that question with your viewers' own comments: what they got right, what was half true, and the best question in the thread ("Can you give a taste a number?").
 
 **Not a repeat:** you already have *Specialty Coffee Explained: Grading, Third Wave & Why It Costs More* (https://youtu.be/Rx3kmegc0p8). This one is a community Q&A and fact-check, and it links back to that video for the deep dive.
@@ -146,7 +148,13 @@ You'll learn:
 ⚠️ Fact check: robusta caffeine, mould, milk & sugar, dark roasts
 
 ⏱️ CHAPTERS
-[from the edit]
+0:00 I asked, you answered
+0:21 Intro & the short answer
+1:02 Who decides? The 80-point rule
+1:42 Can you give a taste a number?
+2:23 Fact check: robusta, mould, milk, dark roast
+3:13 The café view
+3:36 Recap & your challenge
 
 💬 Taste a bag that names its farm next to your usual coffee. What did you notice?
 

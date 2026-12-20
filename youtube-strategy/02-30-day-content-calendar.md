@@ -191,7 +191,7 @@ In YouTube Studio → Analytics, for the two newest videos, note: **views, click
 ---
 
 ### Video 12 · Commercial Coffee vs Specialty Coffee (package: `25-video12-commercial-vs-specialty-package.md`)
-*20 Dec: built from Sunil's Facebook post (32k views, 33 comments): a Coffee Knowledge Q&A + fact-check of the comments. Voice from CapCut (`25b-…part1-3.txt`).*
+*20 Dec: built from Sunil's Facebook post (32k views, 33 comments): a Coffee Knowledge Q&A + fact-check of the comments. Voice from CapCut (`25b-…part1-3.txt`). ✅ **Finished 20 Dec** (4:24).*
 
 ---
 
