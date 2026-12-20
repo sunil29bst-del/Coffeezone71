@@ -1,7 +1,8 @@
 # Posting package: "This coffee maker hides a chemistry lab" (Chemex story)
 
 **Video:** `chemex-2min-edit.mp4` · 2:14 · vertical 1080×1920
-**Cover frame:** use the opening Chemex between the lab flasks (0:00–0:02), or Peter Schlumbohm's photo with the name banner (≈0:13).
+**Thumbnail:** `thumbnail-1080x1920.jpg` (PNG version too). Upload it as the cover on Instagram, TikTok and Facebook, and as the custom thumbnail for the Short in the YouTube app.
+**Backup cover frame:** use the opening Chemex between the lab flasks (0:00–0:02), or Peter Schlumbohm's photo with the name banner (≈0:13).
 **Cover text (if the app lets you add one):** THIS COFFEE MAKER HIDES A CHEMISTRY LAB 🧪
 
 ---
