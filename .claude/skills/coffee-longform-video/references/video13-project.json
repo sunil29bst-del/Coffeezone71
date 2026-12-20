@@ -1,0 +1,709 @@
+{
+ "name": "CoffeeZone_Video13_What_Does_a_Barista_Do",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Every caf\u00e9 you've ever loved has one person at the centre of it: the barista. But what does a barista really do, all day, behind that machine?",
+  "And can that job take you somewhere bigger, maybe even to a caf\u00e9 of your own?",
+  "Today I'll show you the whole path, step by step. And at the end, I'll share the one skill that turns a good barista into someone who can run a caf\u00e9.",
+  "I'm Sunil, a professional barista and barista trainer, and this is Coffee Zone. Welcome to Barista Academy: who is a barista, and where can this job take you?",
+  "A barista is a coffee professional. The word is Italian, and in Italy it simply means the person who works behind the bar.",
+  "Today it means much more than the person who presses a button. A barista prepares coffee with skill, takes care of the guest, and keeps the bar clean, safe and ready.",
+  "Think of a barista as a chef for drinks. Everyone gets the same ingredients, but the skill decides what lands in the cup.",
+  "So what does a barista actually do in a day? Let's break it into five jobs.",
+  "One: drinks. Espresso, steamed milk, latte art, and every recipe made the same way, cup after cup.",
+  "Two: the guest. A warm greeting, listening to the order, getting it right, and a real conversation when there's time.",
+  "Three: cleaning and food safety. Purging the steam wand, cleaning the machine, labelling and storing milk and food correctly, and washing hands. This part is never optional.",
+  "Four: the bar itself. Opening and closing, checking stock, restocking cups and milk, and keeping the station ready for the rush.",
+  "Five: teamwork. Calling drinks, helping each other in the rush, and passing clear notes to the next shift.",
+  "At my bar, we say the guest only sees one cup. But behind that cup are all five jobs.",
+  "The skills you need? Some are hard skills: dialling in espresso, milk texture, speed and recipe accuracy.",
+  "Others are people skills: patience, a calm voice in the rush, and caring about one guest even when ten are waiting. Honestly, these are the ones guests remember.",
+  "Now the big question: where can this job take you? Here's a common path in caf\u00e9s.",
+  "You start as a barista. With experience, you can become a senior barista or shift supervisor, running the bar during a shift.",
+  "Then assistant manager, and caf\u00e9 manager. Now you handle the team, the schedule, stock, costs and the results of the whole caf\u00e9.",
+  "And some managers move up to look after several caf\u00e9s in an area.",
+  "But it's not only a ladder. Coffee has side doors too. You can become a trainer and teach new baristas, like I do.",
+  "You can move into roasting, quality control, or tasting as a certified Q Grader. You can compete in latte art or barista competitions, work with coffee equipment, or become a consultant who helps new caf\u00e9s open.",
+  "Many baristas grow with recognised courses, like the Specialty Coffee Association's Coffee Skills Program. They're not required, but they help you learn the standards.",
+  "And then there's the dream for many baristas: your own caf\u00e9. Let me be honest: making great coffee and running a caf\u00e9 are two different jobs.",
+  "Step one: learn the whole caf\u00e9, not just the machine. Work every role: barista, supervisor, opening, closing and ordering stock.",
+  "Step two: learn the business side. Costs, staff schedules, stock control, and the reports that tell you if a caf\u00e9 is healthy.",
+  "Step three: plan before you spend. Who are your customers? What's your concept, your menu, your location? Write a real business plan, with a budget and money saved for the slow months.",
+  "Step four: choose your beans, equipment and suppliers carefully, and plan regular machine maintenance. A broken machine on a busy morning costs more than the repair.",
+  "Step five: hire for attitude and train for skill. Your team is your caf\u00e9 when you're not there. Write down your recipes and standards so every cup is the same.",
+  "And check the local rules early. Licences, health and safety, and permits are different in every country.",
+  "So, the one skill that turns a good barista into someone who can run a caf\u00e9? Knowing the numbers behind the cup.",
+  "Every drink has a cost: beans, milk, the cup and lid, and a share of rent, staff and electricity. Owners who know that cost price their menu right and get through the slow months.",
+  "Start practising on your next shift: notice where waste happens. Spilled milk, a wrong order, a remade drink. That's money, and good managers notice it.",
+  "Quick recap. A barista makes drinks, cares for guests, keeps the bar clean, runs the station and works with a team. From there, you can lead, train, roast, taste, compete, or one day open your own caf\u00e9.",
+  "Your challenge: tell me in the comments where you are on this path right now, and where you want to be in five years. I read every comment.",
+  "In the next episode, we're back behind the bar with another lesson. Subscribe so you don't miss it. See you behind the bar."
+ ],
+ "section_ends": [
+  2,
+  3,
+  6,
+  13,
+  15,
+  22,
+  29,
+  32
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone \u00b7 Barista Academy"
+ },
+ "chapters": {
+  "0": "Who is a barista?",
+  "3": "Intro",
+  "4": "What the word means",
+  "7": "The 5 jobs of a barista",
+  "14": "Hard & people skills",
+  "16": "The career ladder",
+  "20": "Side doors: trainer, roaster, Q Grader & more",
+  "23": "Your own caf\u00e9 in 5 steps",
+  "30": "The one skill",
+  "33": "Recap & your challenge"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Barista & barista trainer \u00b7 Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BARISTA ACADEMY",
+   "sub": "who is a barista?",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_hook": {
+   "type": "lower_third",
+   "title": "WHO IS A BARISTA?",
+   "sub": "and where can this job take you?",
+   "color": "amber",
+   "pos": "top"
+  },
+  "j1": {
+   "type": "lower_third",
+   "title": "1 \u00b7 DRINKS",
+   "sub": "espresso \u00b7 milk \u00b7 latte art \u00b7 same recipe",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "j2": {
+   "type": "lower_third",
+   "title": "2 \u00b7 THE GUEST",
+   "sub": "greet \u00b7 listen \u00b7 get it right \u00b7 connect",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "j3": {
+   "type": "lower_third",
+   "title": "3 \u00b7 CLEAN & SAFE",
+   "sub": "steam wand \u00b7 machine \u00b7 labels \u00b7 hands",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "j4": {
+   "type": "lower_third",
+   "title": "4 \u00b7 THE BAR",
+   "sub": "open \u00b7 stock \u00b7 restock \u00b7 close",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "j5": {
+   "type": "lower_third",
+   "title": "5 \u00b7 TEAMWORK",
+   "sub": "call drinks \u00b7 help in the rush \u00b7 shift notes",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_cup": {
+   "type": "lower_third",
+   "title": "THE GUEST SEES ONE CUP",
+   "sub": "behind it: all 5 jobs",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_hard": {
+   "type": "lower_third",
+   "title": "HARD SKILLS",
+   "sub": "dial-in \u00b7 milk texture \u00b7 speed \u00b7 accuracy",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_own": {
+   "type": "lower_third",
+   "title": "YOUR OWN CAF\u00c9?",
+   "sub": "great coffee \u2260 running a caf\u00e9",
+   "color": "amber",
+   "pos": "top"
+  },
+  "s1": {
+   "type": "lower_third",
+   "title": "STEP 1 \u00b7 LEARN THE WHOLE CAF\u00c9",
+   "sub": "every role \u00b7 opening \u00b7 closing \u00b7 ordering",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "s4": {
+   "type": "lower_third",
+   "title": "STEP 4 \u00b7 BEANS \u00b7 EQUIPMENT \u00b7 SUPPLIERS",
+   "sub": "plan regular machine maintenance",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_turn": {
+   "type": "lower_third",
+   "title": "YOUR CHALLENGE",
+   "sub": "where are you now? where in 5 years?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "see you behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "sources": {
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "LATTE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e10f80d4-20261009_073550.mp4",
+  "BAR": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a1eb59dc-20261016_150351.mp4",
+  "WORK1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7de8e3d7-20261016_160657.mp4",
+  "BACK": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/29be08a2-20261016_160918.mp4",
+  "SHOTA": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/bc8ee915-20261016_161053.mp4",
+  "SHOTB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/31a4ad22-20261016_161105.mp4",
+  "TASTE2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/ed207f49-20261016_161142.mp4",
+  "WALK": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a0a8f182-20261016_161313.mp4",
+  "WIDE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2b61d3bf-20261016_161403.mp4",
+  "PREP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/6ade13ea-20261016_161943.mp4",
+  "APRON": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/c9be917e-20261016_205352.mp4",
+  "STOCK": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/1990e01d-20261016_205514.mp4",
+  "TABLES": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dd595715-20261016_205700.mp4",
+  "COUNTER": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/6a3cc3a4-20261016_205829.mp4",
+  "STEAM": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/04dc60ba-20261016_210119.mp4",
+  "WORK2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/120602ae-20261016_210327.mp4",
+  "CUP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/b7964b52-191331.mp4",
+  "PURGE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8c5ae7a8-191333.mp4",
+  "ICED": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/b1cc52d4-191336.mp4",
+  "X_hook2": "/home/user/Coffeezone71/production/video13/anims/b_hook2.mp4",
+  "X_loop": "/home/user/Coffeezone71/production/video13/anims/b_loop.mp4",
+  "X_word": "/home/user/Coffeezone71/production/video13/anims/b_word.mp4",
+  "X_more": "/home/user/Coffeezone71/production/video13/anims/b_more.mp4",
+  "X_chef": "/home/user/Coffeezone71/production/video13/anims/b_chef.mp4",
+  "X_five": "/home/user/Coffeezone71/production/video13/anims/b_five.mp4",
+  "X_people": "/home/user/Coffeezone71/production/video13/anims/b_people.mp4",
+  "X_ladder0": "/home/user/Coffeezone71/production/video13/anims/b_ladder0.mp4",
+  "X_ladder1": "/home/user/Coffeezone71/production/video13/anims/b_ladder1.mp4",
+  "X_ladder2": "/home/user/Coffeezone71/production/video13/anims/b_ladder2.mp4",
+  "X_ladder3": "/home/user/Coffeezone71/production/video13/anims/b_ladder3.mp4",
+  "X_trainer": "/home/user/Coffeezone71/production/video13/anims/b_trainer.mp4",
+  "X_doors": "/home/user/Coffeezone71/production/video13/anims/b_doors.mp4",
+  "X_cert": "/home/user/Coffeezone71/production/video13/anims/b_cert.mp4",
+  "X_business": "/home/user/Coffeezone71/production/video13/anims/b_business.mp4",
+  "X_plan": "/home/user/Coffeezone71/production/video13/anims/b_plan.mp4",
+  "X_team": "/home/user/Coffeezone71/production/video13/anims/b_team.mp4",
+  "X_rules": "/home/user/Coffeezone71/production/video13/anims/b_rules.mp4",
+  "X_unlock": "/home/user/Coffeezone71/production/video13/anims/b_unlock.mp4",
+  "X_cost": "/home/user/Coffeezone71/production/video13/anims/b_cost.mp4",
+  "X_waste": "/home/user/Coffeezone71/production/video13/anims/b_waste.mp4",
+  "X_recap": "/home/user/Coffeezone71/production/video13/anims/b_recap.mp4"
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "BAR",
+     0,
+     3.6
+    ],
+    [
+     "STEAM",
+     38,
+     3.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_hook",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_hook2",
+     0,
+     3.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_loop",
+     0,
+     7.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "APRON",
+     0,
+     7
+    ],
+    [
+     "PREP",
+     6,
+     7.2
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_word",
+     0,
+     6.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_more",
+     0,
+     8.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_chef",
+     0,
+     6.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_five",
+     0,
+     4.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "LATTE",
+     50,
+     6.9
+    ]
+   ],
+   "overlays": [
+    [
+     "j1",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "COUNTER",
+     84,
+     7.2
+    ]
+   ],
+   "overlays": [
+    [
+     "j2",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "PURGE",
+     11,
+     5
+    ],
+    [
+     "TABLES",
+     12,
+     5
+    ]
+   ],
+   "overlays": [
+    [
+     "j3",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "STOCK",
+     34,
+     4
+    ],
+    [
+     "BACK",
+     10,
+     3.6
+    ]
+   ],
+   "overlays": [
+    [
+     "j4",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "WORK1",
+     20,
+     5.7
+    ]
+   ],
+   "overlays": [
+    [
+     "j5",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "CUP",
+     0,
+     5.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_cup",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "SHOTB",
+     3,
+     3.2
+    ],
+    [
+     "STEAM",
+     10,
+     3.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_hard",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_people",
+     0,
+     9.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_ladder0",
+     0,
+     4.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_ladder1",
+     0,
+     6.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_ladder2",
+     0,
+     7.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_ladder3",
+     0,
+     3.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_trainer",
+     0,
+     6.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_doors",
+     0,
+     11.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_cert",
+     0,
+     9.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "WALK",
+     0,
+     7.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_own",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "APRON",
+     8,
+     4.3
+    ],
+    [
+     "STOCK",
+     44,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "s1",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_business",
+     0,
+     7.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_plan",
+     0,
+     10.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "WORK2",
+     30,
+     4.7
+    ],
+    [
+     "ICED",
+     0,
+     4.7
+    ]
+   ],
+   "overlays": [
+    [
+     "s4",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_team",
+     0,
+     8.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_rules",
+     0,
+     5.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_unlock",
+     0,
+     5.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_cost",
+     0,
+     9.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_waste",
+     0,
+     9.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_recap",
+     0,
+     12.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TASTE2",
+     8,
+     7.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_turn",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "LATTE",
+     58,
+     2.8
+    ],
+    [
+     "SUB",
+     0,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.3,
+     2.8
+    ],
+    [
+     "l_sub",
+     3.0,
+     null
+    ]
+   ]
+  }
+ ]
+}

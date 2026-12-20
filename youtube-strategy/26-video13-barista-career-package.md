@@ -1,4 +1,6 @@
 # Video Package · Video 13 · Who Is a Barista? Job, Skills & Career Path to Café Owner
+✅ **Finished 20 Dec** · 4:55 · `CoffeeZone_Video13_What_Does_a_Barista_Do.mp4` · thumbnail `thumbnails/video13/` · upload: Altered or synthetic content = **Yes** (AI voice)
+
 Series: **Barista Academy** · Target: 5–6 min · Voice: CapCut TTS (3 part files) · Thumbnail: your tasting/training photo
 
 Built from your brief: who a barista is, what they do, job roles and responsibilities, career opportunities, and the path to becoming a café owner and running your own café.
@@ -122,7 +124,16 @@ You'll learn:
 💡 The one skill every future café owner needs
 
 ⏱️ CHAPTERS
-[from the edit]
+0:00 Who is a barista?
+0:19 Intro
+0:33 What the word means
+0:55 The 5 jobs of a barista
+1:42 Hard & people skills
+1:57 The career ladder
+2:19 Side doors: trainer, roaster, Q Grader & more
+2:46 Your own café in 5 steps
+3:44 The one skill
+4:09 Recap & your challenge
 
 💬 Where are you on the path now, and where do you want to be in 5 years?
 
