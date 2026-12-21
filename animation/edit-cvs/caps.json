@@ -1,0 +1,903 @@
+[
+{
+"text": "Not all coffee is the same.",
+"start": 0.0,
+"end": 1.6,
+"speakEnd": 1.35,
+"ws": [
+0.23,
+0.39,
+0.65,
+0.88,
+1.06,
+1.24
+],
+"np": 7,
+"ns": 7
+},
+{
+"text": "Some is grown for flavour, and some is grown just to be cheap.",
+"start": 1.6,
+"end": 5.2,
+"speakEnd": 4.91,
+"ws": [
+1.84,
+2.0,
+2.39,
+2.57,
+2.85,
+3.52,
+3.6,
+3.73,
+4.02,
+4.21,
+4.46,
+4.55,
+4.82
+],
+"np": 20,
+"ns": 14
+},
+{
+"text": "Today, let's talk about commercial coffee versus specialty coffee.",
+"start": 5.2,
+"end": 9.4,
+"speakEnd": 8.94,
+"ws": [
+5.66,
+6.22,
+6.47,
+6.62,
+6.76,
+7.47,
+7.96,
+8.23,
+8.66
+],
+"np": 17,
+"ns": 19
+},
+{
+"text": "And once you know the difference, you'll never look at your cup the same way.",
+"start": 9.4,
+"end": 12.7,
+"speakEnd": 12.36,
+"ws": [
+9.8,
+9.93,
+10.21,
+10.29,
+10.41,
+10.56,
+11.06,
+11.2,
+11.3,
+11.41,
+11.53,
+11.71,
+11.79,
+12.03,
+12.22
+],
+"np": 15,
+"ns": 18
+},
+{
+"text": "Let's start with commercial coffee.",
+"start": 12.7,
+"end": 14.9,
+"speakEnd": 14.49,
+"ws": [
+13.21,
+13.31,
+13.45,
+13.68,
+14.2
+],
+"np": 8,
+"ns": 8
+},
+{
+"text": "This is the coffee in most supermarket tins, instant jars, and many office machines.",
+"start": 14.9,
+"end": 19.7,
+"speakEnd": 19.4,
+"ws": [
+15.33,
+15.49,
+15.58,
+15.79,
+16.25,
+16.33,
+16.46,
+17.02,
+17.47,
+18.08,
+18.5,
+18.62,
+18.71,
+19.14
+],
+"np": 20,
+"ns": 22
+},
+{
+"text": "It's traded like a commodity, just like oil or wheat,",
+"start": 19.7,
+"end": 22.9,
+"speakEnd": 22.57,
+"ws": [
+20.04,
+20.12,
+20.38,
+20.64,
+20.77,
+21.56,
+21.72,
+22.07,
+22.26,
+22.44
+],
+"np": 16,
+"ns": 14
+},
+{
+"text": "and the price is set on the stock market,",
+"start": 22.9,
+"end": 24.9,
+"speakEnd": 24.6,
+"ws": [
+23.28,
+23.48,
+23.62,
+23.7,
+23.87,
+24.03,
+24.13,
+24.29,
+24.37
+],
+"np": 8,
+"ns": 10
+},
+{
+"text": "not by the quality in the cup.",
+"start": 24.9,
+"end": 26.8,
+"speakEnd": 26.52,
+"ws": [
+25.3,
+25.53,
+25.63,
+25.71,
+26.05,
+26.13,
+26.41
+],
+"np": 7,
+"ns": 9
+},
+{
+"text": "Commercial coffee is often a blend of cheaper beans from many farms,",
+"start": 26.8,
+"end": 30.6,
+"speakEnd": 30.2,
+"ws": [
+27.3,
+27.92,
+28.15,
+28.33,
+28.66,
+28.82,
+28.91,
+29.04,
+29.31,
+29.39,
+29.58,
+30.02
+],
+"np": 16,
+"ns": 18
+},
+{
+"text": "and many countries, all mixed together.",
+"start": 30.6,
+"end": 33.0,
+"speakEnd": 32.58,
+"ws": [
+30.9,
+31.04,
+31.12,
+31.5,
+31.93,
+32.12
+],
+"np": 8,
+"ns": 10
+},
+{
+"text": "You usually can't tell where it came from, or who grew it.",
+"start": 33.0,
+"end": 36.4,
+"speakEnd": 36.21,
+"ws": [
+33.65,
+33.73,
+34.14,
+34.41,
+34.57,
+34.87,
+35.16,
+35.26,
+35.67,
+35.75,
+35.83,
+36.07
+],
+"np": 12,
+"ns": 14
+},
+{
+"text": "It's often roasted very dark.",
+"start": 36.4,
+"end": 38.4,
+"speakEnd": 38.06,
+"ws": [
+36.82,
+36.96,
+37.26,
+37.63,
+37.93
+],
+"np": 8,
+"ns": 8
+},
+{
+"text": "Not because dark tastes better,",
+"start": 38.4,
+"end": 40.5,
+"speakEnd": 40.24,
+"ws": [
+38.8,
+39.02,
+39.49,
+39.76,
+40.02
+],
+"np": 7,
+"ns": 7
+},
+{
+"text": "but because a dark roast hides defects,",
+"start": 40.5,
+"end": 42.9,
+"speakEnd": 42.49,
+"ws": [
+40.81,
+40.89,
+41.14,
+41.34,
+41.42,
+41.59,
+42.21
+],
+"np": 9,
+"ns": 10
+},
+{
+"text": "and makes every batch taste the same.",
+"start": 42.9,
+"end": 44.9,
+"speakEnd": 44.55,
+"ws": [
+43.16,
+43.24,
+43.32,
+43.79,
+43.94,
+44.33,
+44.42
+],
+"np": 10,
+"ns": 8
+},
+{
+"text": "And it's often ground months before you drink it,",
+"start": 44.9,
+"end": 47.3,
+"speakEnd": 46.98,
+"ws": [
+45.24,
+45.48,
+45.72,
+45.84,
+46.17,
+46.45,
+46.7,
+46.78,
+46.86
+],
+"np": 9,
+"ns": 11
+},
+{
+"text": "so the fresh aromas are already gone.",
+"start": 47.3,
+"end": 49.5,
+"speakEnd": 49.13,
+"ws": [
+47.65,
+47.73,
+47.91,
+48.0,
+48.5,
+48.58,
+48.91
+],
+"np": 11,
+"ns": 11
+},
+{
+"text": "That's why it tastes flat, bitter, or burnt.",
+"start": 49.5,
+"end": 52.2,
+"speakEnd": 51.9,
+"ws": [
+49.96,
+50.11,
+50.36,
+50.63,
+51.17,
+51.25,
+51.61,
+51.76
+],
+"np": 8,
+"ns": 9
+},
+{
+"text": "Now, specialty coffee.",
+"start": 52.2,
+"end": 54.4,
+"speakEnd": 53.97,
+"ws": [
+52.83,
+53.26,
+53.69
+],
+"np": 7,
+"ns": 7
+},
+{
+"text": "To be called specialty,",
+"start": 54.4,
+"end": 56.4,
+"speakEnd": 56.11,
+"ws": [
+55.15,
+55.39,
+55.52,
+55.67
+],
+"np": 6,
+"ns": 7
+},
+{
+"text": "the green beans are graded by trained tasters, called Q graders.",
+"start": 56.4,
+"end": 60.4,
+"speakEnd": 59.99,
+"ws": [
+56.73,
+56.83,
+56.91,
+57.09,
+57.21,
+57.61,
+57.83,
+58.22,
+58.75,
+59.27,
+59.64
+],
+"np": 14,
+"ns": 14
+},
+{
+"text": "They score the coffee out of 100.",
+"start": 60.4,
+"end": 62.6,
+"speakEnd": 62.23,
+"ws": [
+60.81,
+61.03,
+61.16,
+61.34,
+61.49,
+61.65,
+61.74
+],
+"np": 9,
+"ns": 10
+},
+{
+"text": "Only coffee that scores 80 points or more,",
+"start": 62.6,
+"end": 65.4,
+"speakEnd": 65.21,
+"ws": [
+63.06,
+63.36,
+63.53,
+63.61,
+64.28,
+64.8,
+64.88,
+65.08
+],
+"np": 10,
+"ns": 12
+},
+{
+"text": "with almost no defects, can be called specialty.",
+"start": 65.4,
+"end": 68.6,
+"speakEnd": 68.26,
+"ws": [
+65.82,
+65.9,
+66.2,
+66.39,
+66.76,
+67.44,
+67.54,
+67.74
+],
+"np": 14,
+"ns": 13
+},
+{
+"text": "That's only a small part of all the coffee grown in the world.",
+"start": 68.6,
+"end": 71.7,
+"speakEnd": 71.45,
+"ws": [
+69.05,
+69.19,
+69.43,
+69.54,
+69.63,
+69.89,
+70.02,
+70.22,
+70.35,
+70.67,
+70.83,
+70.99,
+71.23
+],
+"np": 15,
+"ns": 15
+},
+{
+"text": "Specialty coffee is traceable.",
+"start": 71.7,
+"end": 73.7,
+"speakEnd": 73.46,
+"ws": [
+72.17,
+72.68,
+72.87,
+73.1
+],
+"np": 9,
+"ns": 10
+},
+{
+"text": "You can know the country, the region, the farm,",
+"start": 73.7,
+"end": 76.5,
+"speakEnd": 76.29,
+"ws": [
+73.98,
+74.06,
+74.14,
+74.26,
+74.43,
+75.04,
+75.21,
+75.99,
+76.09
+],
+"np": 11,
+"ns": 11
+},
+{
+"text": "sometimes even the farmer's name,",
+"start": 76.5,
+"end": 78.5,
+"speakEnd": 78.24,
+"ws": [
+76.8,
+77.44,
+77.7,
+77.85,
+78.14
+],
+"np": 10,
+"ns": 10
+},
+{
+"text": "the variety, and how it was processed.",
+"start": 78.5,
+"end": 81.1,
+"speakEnd": 80.61,
+"ws": [
+78.83,
+78.91,
+79.28,
+79.36,
+79.66,
+79.9,
+80.1
+],
+"np": 10,
+"ns": 11
+},
+{
+"text": "It's usually roasted lighter, so you can taste the origin.",
+"start": 81.1,
+"end": 84.2,
+"speakEnd": 83.9,
+"ws": [
+81.56,
+81.64,
+82.03,
+82.37,
+82.76,
+82.84,
+82.92,
+83.04,
+83.24,
+83.43
+],
+"np": 15,
+"ns": 16
+},
+{
+"text": "Fruity coffees from Ethiopia.",
+"start": 84.2,
+"end": 86.6,
+"speakEnd": 86.33,
+"ws": [
+84.95,
+85.26,
+85.61,
+85.69
+],
+"np": 9,
+"ns": 10
+},
+{
+"text": "Chocolatey coffees from Brazil.",
+"start": 86.6,
+"end": 88.8,
+"speakEnd": 88.54,
+"ws": [
+87.15,
+87.79,
+87.97,
+88.11
+],
+"np": 8,
+"ns": 9
+},
+{
+"text": "Sweet, juicy coffees from Colombia.",
+"start": 88.8,
+"end": 91.4,
+"speakEnd": 91.07,
+"ws": [
+89.24,
+89.35,
+89.91,
+90.09,
+90.26
+],
+"np": 9,
+"ns": 10
+},
+{
+"text": "And the bag shows a roast date, so you know it's fresh.",
+"start": 91.4,
+"end": 94.1,
+"speakEnd": 93.62,
+"ws": [
+91.77,
+91.95,
+92.11,
+92.19,
+92.27,
+92.35,
+92.46,
+92.69,
+92.99,
+93.19,
+93.27,
+93.49
+],
+"np": 10,
+"ns": 12
+},
+{
+"text": "It also matters for the farmers.",
+"start": 94.1,
+"end": 95.9,
+"speakEnd": 95.56,
+"ws": [
+94.48,
+94.56,
+94.85,
+94.93,
+95.17,
+95.37
+],
+"np": 8,
+"ns": 9
+},
+{
+"text": "Because the quality is higher,",
+"start": 95.9,
+"end": 97.6,
+"speakEnd": 97.31,
+"ws": [
+96.14,
+96.38,
+96.46,
+97.08,
+97.16
+],
+"np": 7,
+"ns": 9
+},
+{
+"text": "specialty coffee usually pays farmers much better than the market price.",
+"start": 97.6,
+"end": 101.2,
+"speakEnd": 100.75,
+"ws": [
+98.01,
+98.51,
+98.66,
+99.29,
+99.4,
+99.68,
+99.92,
+100.11,
+100.19,
+100.27,
+100.65
+],
+"np": 18,
+"ns": 20
+},
+{
+"text": "That money goes back into the farm, and into the next harvest.",
+"start": 101.2,
+"end": 104.8,
+"speakEnd": 104.31,
+"ws": [
+101.58,
+101.71,
+101.8,
+101.91,
+102.1,
+102.48,
+102.56,
+102.69,
+102.87,
+103.62,
+103.74,
+103.82
+],
+"np": 13,
+"ns": 16
+},
+{
+"text": "So, which one is better?",
+"start": 104.8,
+"end": 107.0,
+"speakEnd": 106.59,
+"ws": [
+105.49,
+105.57,
+106.01,
+106.1,
+106.19
+],
+"np": 8,
+"ns": 6
+},
+{
+"text": "Commercial coffee is cheap and convenient.",
+"start": 107.0,
+"end": 109.8,
+"speakEnd": 109.42,
+"ws": [
+107.69,
+108.12,
+108.4,
+108.72,
+108.93,
+109.09
+],
+"np": 12,
+"ns": 11
+},
+{
+"text": "Specialty coffee costs more,",
+"start": 109.8,
+"end": 111.6,
+"speakEnd": 111.24,
+"ws": [
+110.08,
+110.62,
+110.82,
+111.12
+],
+"np": 7,
+"ns": 8
+},
+{
+"text": "but you get flavour, freshness,",
+"start": 111.6,
+"end": 113.8,
+"speakEnd": 113.64,
+"ws": [
+112.0,
+112.09,
+112.49,
+112.67,
+113.3
+],
+"np": 9,
+"ns": 7
+},
+{
+"text": "and a story in every cup.",
+"start": 113.8,
+"end": 115.5,
+"speakEnd": 115.24,
+"ws": [
+114.24,
+114.37,
+114.54,
+114.85,
+114.93,
+115.14
+],
+"np": 7,
+"ns": 8
+},
+{
+"text": "Here's my tip.",
+"start": 115.5,
+"end": 116.7,
+"speakEnd": 116.46,
+"ws": [
+115.98,
+116.13,
+116.36
+],
+"np": 3,
+"ns": 3
+},
+{
+"text": "Next time you buy coffee, check three things.",
+"start": 116.7,
+"end": 119.7,
+"speakEnd": 119.46,
+"ws": [
+117.11,
+117.36,
+117.56,
+117.71,
+117.99,
+118.63,
+118.92,
+119.11
+],
+"np": 9,
+"ns": 9
+},
+{
+"text": "A roast date.",
+"start": 119.7,
+"end": 120.9,
+"speakEnd": 120.58,
+"ws": [
+120.05,
+120.21,
+120.43
+],
+"np": 4,
+"ns": 3
+},
+{
+"text": "The origin.",
+"start": 120.9,
+"end": 122.0,
+"speakEnd": 121.71,
+"ws": [
+121.28,
+121.42
+],
+"np": 3,
+"ns": 4
+},
+{
+"text": "And whole beans.",
+"start": 122.0,
+"end": 123.2,
+"speakEnd": 123.05,
+"ws": [
+122.37,
+122.51,
+122.68
+],
+"np": 3,
+"ns": 3
+},
+{
+"text": "If you see all three, you're on the right track.",
+"start": 123.2,
+"end": 125.8,
+"speakEnd": 125.48,
+"ws": [
+123.55,
+123.63,
+123.71,
+123.82,
+123.96,
+124.72,
+124.88,
+124.98,
+125.07,
+125.35
+],
+"np": 11,
+"ns": 10
+},
+{
+"text": "Follow Coffeezone for more coffee stories.",
+"start": 125.8,
+"end": 128.2,
+"speakEnd": 127.84,
+"ws": [
+126.08,
+126.39,
+126.53,
+126.66,
+127.15,
+127.35
+],
+"np": 9,
+"ns": 11
+},
+{
+"text": "See you in the next one.",
+"start": 128.2,
+"end": 129.7,
+"speakEnd": 129.27,
+"ws": [
+128.56,
+128.7,
+128.85,
+128.93,
+129.01,
+129.16
+],
+"np": 5,
+"ns": 6
+}
+]
