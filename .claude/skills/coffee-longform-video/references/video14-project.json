@@ -1,0 +1,690 @@
+{
+ "name": "CoffeeZone_Video14_Nepal_Coffee_Culture",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Coffee grows in the hills of Nepal, below the Himalayas, and it's sold abroad as rare Himalayan coffee.",
+  "And yet Nepal imports more coffee than it exports. In 2023/24, about five times more.",
+  "So how did a tea country fall in love with coffee? Today: the history, the market, the cafés, tea versus coffee, and at the end, the biggest opportunity I see in Nepal's coffee future.",
+  "I'm Sunil, a professional barista and barista trainer, and this is Coffee Zone. Welcome to Coffee Culture: Nepal.",
+  "The story starts around 1938. A hermit named Hira Giri is said to have brought coffee seeds from Burma, today's Myanmar, and planted them in Aapchaur, in Gulmi district.",
+  "For decades, coffee stayed a curiosity: a few plants in gardens, not a business.",
+  "In the late 1960s and the 1970s, more seed came from India, and farmers in the mid-hills started to try it.",
+  "Commercial coffee really started in the 1980s, when the Nepal Coffee Company was set up in Manigram, Rupandehi, and began buying from farmers.",
+  "Later, the government's National Tea and Coffee Development Board began supporting farmers, and coffee spread across dozens of hill districts.",
+  "Today, almost all Nepali coffee is arabica, grown by smallholder farmers on terraced hillsides, often between other crops and shade trees.",
+  "Kavre and Gulmi are among the biggest growing districts, along with many others across the mid-hills.",
+  "Production is growing fast. Official figures show about three hundred fifteen tonnes of green coffee in 2020/21, and about six hundred forty tonnes in 2024/25. That's roughly double in four years.",
+  "Around thirty thousand farmers grow coffee in Nepal, on more than five thousand hectares.",
+  "But here's the paradox. In 2023/24, Nepal exported about eighty-nine tonnes of coffee, and imported about four hundred forty tonnes.",
+  "Why? Nepali coffee is grown in small amounts and costs a lot to produce, so much of it goes to buyers abroad who pay for quality and its story. Cafés at home often use cheaper imported coffee to keep up with demand.",
+  "Estimates of how much coffee Nepal drinks vary a lot, from about two thousand to six thousand tonnes a year. But every estimate says the same thing: Nepal drinks far more coffee than it grows.",
+  "Now let's go to the cities. Fifteen or twenty years ago, a café with an espresso machine was rare in Kathmandu.",
+  "Today, cafés are everywhere in Kathmandu, Pokhara and other cities. They're study rooms, meeting rooms and first-date spots.",
+  "At the small end, you'll find tiny cafés with one machine, a few tables, and a barista who is often the owner too.",
+  "In the middle, independent specialty cafés roast Nepali beans and serve pour-over, cold brew and latte art.",
+  "And at the big end, local café chains have grown to dozens of branches, and some even run their own barista schools.",
+  "That has created a real career: the Nepali barista. Barista training is now a path to work at home and abroad.",
+  "But coffee has a strong rival in Nepal: tea.",
+  "Nepal produced about twenty-seven million kilos of tea in 2023/24. That's dozens of times more than its coffee.",
+  "And chiya, sweet milk tea boiled with spices, is part of daily life. It's cheap, it's everywhere, and it's how people welcome guests.",
+  "So is coffee replacing tea? Not really. Young people go to the tea shop and to the café, for different reasons. Chiya is daily life; the café is a place to meet, work and spend time.",
+  "Coffee is growing next to tea, not instead of it.",
+  "The future looks bright, but there are real challenges.",
+  "Many young people leave the villages to work abroad, so farms are short of hands. Pests like the white stem borer damage the plants. And with so many small farms, keeping the quality the same every year is hard.",
+  "Processing and grading are still developing, and prices have to be fair enough to keep farmers growing coffee.",
+  "So where's the opportunity? First, close the gap. Nepal drinks more than it grows, so every good tonne grown at home already has buyers.",
+  "Second, quality. Small hillside farms suit specialty coffee, where buyers pay more for careful picking, processing and a farm they can trace.",
+  "Third, skills. Nepal needs baristas, roasters, trainers, coffee tasters and farm-tour guides: people who connect the farm to the cup.",
+  "And the biggest opportunity, the one I promised: Nepali beans in Nepali cups. When cafés at home proudly serve Nepal's own coffee, farmers grow more, and the whole chain grows with them.",
+  "Quick recap. Coffee came to Nepal around 1938, became a business in the 1980s, and production has doubled in recent years. The cities fell in love with cafés, tea is still king, and the future is quality, skills and Nepali beans in Nepali cups.",
+  "Your turn: tea or coffee, which do you drink more, and where are you watching from? If you've tasted Nepali coffee, tell me how it tasted.",
+  "In the next episode, we're back behind the bar with another lesson. Follow and subscribe to my YouTube, Coffee Zone, so you don't miss it. See you behind the bar."
+ ],
+ "segments": [
+  {
+   "clips": [
+    [
+     "HILL",
+     4,
+     3.0
+    ],
+    [
+     "F_PICK",
+     0,
+     2.7
+    ]
+   ],
+   "overlays": [
+    [
+     "l_hook",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_trade",
+     0,
+     6.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_topics",
+     0,
+     11.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "APRON",
+     0,
+     3.6
+    ],
+    [
+     "LATTE",
+     50,
+     3.4
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_burma",
+     0,
+     10.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_curio",
+     0,
+     4.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_india",
+     0,
+     6.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_1980s",
+     0,
+     7.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_districts",
+     0,
+     7.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TERR",
+     6,
+     3.8
+    ],
+    [
+     "F_WALK",
+     0,
+     4.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_arabica",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_kavre",
+     0,
+     4.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_prod",
+     0,
+     12.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "F_WOMEN",
+     0,
+     2.3
+    ],
+    [
+     "F_BUCKET",
+     0,
+     2.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_farmers",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_trade2",
+     0,
+     8.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_why",
+     0,
+     11.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_demand",
+     0,
+     10.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_then",
+     0,
+     6.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "KTM2",
+     3,
+     3.2
+    ],
+    [
+     "CAFE2",
+     4,
+     3.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_cafes",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_small",
+     0,
+     6.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_mid",
+     0,
+     5.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_big",
+     0,
+     6.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "STEAM",
+     38,
+     3.0
+    ],
+    [
+     "LATTE",
+     54,
+     3.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_barista",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_rival",
+     0,
+     2.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_scale",
+     0,
+     7.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "CHIYA2",
+     6,
+     3.8
+    ],
+    [
+     "CHIYA",
+     3,
+     3.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_chiya",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_doors",
+     0,
+     10.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_together",
+     0,
+     3.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_chal",
+     0,
+     2.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_chal3",
+     0,
+     10.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "F_DRY",
+     0,
+     2.8
+    ],
+    [
+     "F_DRYMAN",
+     0,
+     2.7
+    ]
+   ],
+   "overlays": [
+    [
+     "l_process",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_gap",
+     0,
+     8.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_spec",
+     0,
+     8.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_skills",
+     0,
+     8.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_unlock",
+     0,
+     11.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_n_recap",
+     0,
+     14.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TASTE2",
+     8,
+     7.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_turn",
+     0.4,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "LATTE",
+     58,
+     2.9
+    ],
+    [
+     "SUB",
+     0,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.3,
+     2.9
+    ],
+    [
+     "l_sub",
+     3.1,
+     null
+    ]
+   ]
+  }
+ ],
+ "sources": {
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "LATTE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e10f80d4-20261009_073550.mp4",
+  "BAR": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a1eb59dc-20261016_150351.mp4",
+  "WORK1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7de8e3d7-20261016_160657.mp4",
+  "BACK": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/29be08a2-20261016_160918.mp4",
+  "SHOTA": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/bc8ee915-20261016_161053.mp4",
+  "SHOTB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/31a4ad22-20261016_161105.mp4",
+  "TASTE2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/ed207f49-20261016_161142.mp4",
+  "WALK": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a0a8f182-20261016_161313.mp4",
+  "WIDE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2b61d3bf-20261016_161403.mp4",
+  "PREP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/6ade13ea-20261016_161943.mp4",
+  "APRON": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/c9be917e-20261016_205352.mp4",
+  "STOCK": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/1990e01d-20261016_205514.mp4",
+  "TABLES": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dd595715-20261016_205700.mp4",
+  "COUNTER": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/6a3cc3a4-20261016_205829.mp4",
+  "STEAM": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/04dc60ba-20261016_210119.mp4",
+  "WORK2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/120602ae-20261016_210327.mp4",
+  "CUP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/b7964b52-191331.mp4",
+  "PURGE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8c5ae7a8-191333.mp4",
+  "ICED": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/b1cc52d4-191336.mp4",
+  "HILL": "/home/user/Coffeezone71/production/video14/stock/HILL.mp4",
+  "TERR": "/home/user/Coffeezone71/production/video14/stock/TERR.mp4",
+  "DOLAKHA": "/home/user/Coffeezone71/production/video14/stock/DOLAKHA.mp4",
+  "CHERRY1": "/home/user/Coffeezone71/production/video14/stock/CHERRY1.mp4",
+  "CHERRY2": "/home/user/Coffeezone71/production/video14/stock/CHERRY2.mp4",
+  "KTM": "/home/user/Coffeezone71/production/video14/stock/KTM.mp4",
+  "KTM2": "/home/user/Coffeezone71/production/video14/stock/KTM2.mp4",
+  "CHIYA": "/home/user/Coffeezone71/production/video14/stock/CHIYA.mp4",
+  "CHIYA2": "/home/user/Coffeezone71/production/video14/stock/CHIYA2.mp4",
+  "CAFE": "/home/user/Coffeezone71/production/video14/stock/CAFE.mp4",
+  "CAFE2": "/home/user/Coffeezone71/production/video14/stock/CAFE2.mp4",
+  "TEAPICK": "/home/user/Coffeezone71/production/video14/stock/TEAPICK.mp4",
+  "X_n_trade": "/home/user/Coffeezone71/production/video14/anims/n_trade.mp4",
+  "X_n_topics": "/home/user/Coffeezone71/production/video14/anims/n_topics.mp4",
+  "X_n_burma": "/home/user/Coffeezone71/production/video14/anims/n_burma.mp4",
+  "X_n_curio": "/home/user/Coffeezone71/production/video14/anims/n_curio.mp4",
+  "X_n_india": "/home/user/Coffeezone71/production/video14/anims/n_india.mp4",
+  "X_n_1980s": "/home/user/Coffeezone71/production/video14/anims/n_1980s.mp4",
+  "X_n_districts": "/home/user/Coffeezone71/production/video14/anims/n_districts.mp4",
+  "X_n_kavre": "/home/user/Coffeezone71/production/video14/anims/n_kavre.mp4",
+  "X_n_prod": "/home/user/Coffeezone71/production/video14/anims/n_prod.mp4",
+  "X_n_trade2": "/home/user/Coffeezone71/production/video14/anims/n_trade2.mp4",
+  "X_n_why": "/home/user/Coffeezone71/production/video14/anims/n_why.mp4",
+  "X_n_demand": "/home/user/Coffeezone71/production/video14/anims/n_demand.mp4",
+  "X_n_then": "/home/user/Coffeezone71/production/video14/anims/n_then.mp4",
+  "X_n_small": "/home/user/Coffeezone71/production/video14/anims/n_small.mp4",
+  "X_n_mid": "/home/user/Coffeezone71/production/video14/anims/n_mid.mp4",
+  "X_n_big": "/home/user/Coffeezone71/production/video14/anims/n_big.mp4",
+  "X_n_rival": "/home/user/Coffeezone71/production/video14/anims/n_rival.mp4",
+  "X_n_scale": "/home/user/Coffeezone71/production/video14/anims/n_scale.mp4",
+  "X_n_doors": "/home/user/Coffeezone71/production/video14/anims/n_doors.mp4",
+  "X_n_together": "/home/user/Coffeezone71/production/video14/anims/n_together.mp4",
+  "X_n_chal": "/home/user/Coffeezone71/production/video14/anims/n_chal.mp4",
+  "X_n_chal3": "/home/user/Coffeezone71/production/video14/anims/n_chal3.mp4",
+  "X_n_gap": "/home/user/Coffeezone71/production/video14/anims/n_gap.mp4",
+  "X_n_spec": "/home/user/Coffeezone71/production/video14/anims/n_spec.mp4",
+  "X_n_skills": "/home/user/Coffeezone71/production/video14/anims/n_skills.mp4",
+  "X_n_unlock": "/home/user/Coffeezone71/production/video14/anims/n_unlock.mp4",
+  "X_n_recap": "/home/user/Coffeezone71/production/video14/anims/n_recap.mp4",
+  "F_PICK": "/home/user/Coffeezone71/production/video14/photos/PICK.jpg",
+  "F_WALK": "/home/user/Coffeezone71/production/video14/photos/WALK.jpg",
+  "F_WOMEN": "/home/user/Coffeezone71/production/video14/photos/WOMEN.jpg",
+  "F_BUCKET": "/home/user/Coffeezone71/production/video14/photos/BUCKET.jpg",
+  "F_DRY": "/home/user/Coffeezone71/production/video14/photos/DRY.jpg",
+  "F_DRYMAN": "/home/user/Coffeezone71/production/video14/photos/DRYMAN.jpg"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Barista & barista trainer · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "COFFEE CULTURE",
+   "sub": "Nepal",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_hook": {
+   "type": "lower_third",
+   "title": "NEPAL COFFEE CULTURE",
+   "sub": "Himalayan coffee",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_arabica": {
+   "type": "lower_third",
+   "title": "ALMOST ALL ARABICA",
+   "sub": "smallholder farms · terraced hillsides",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_cafes": {
+   "type": "lower_third",
+   "title": "CAFÉS EVERYWHERE",
+   "sub": "study · meet · date · work",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_barista": {
+   "type": "lower_third",
+   "title": "THE NEPALI BARISTA",
+   "sub": "a career at home and abroad",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_chiya": {
+   "type": "lower_third",
+   "title": "CHIYA",
+   "sub": "sweet milk tea boiled with spices",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_turn": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "tea or coffee? where are you watching from?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "see you behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_farmers": {
+   "type": "lower_third",
+   "title": "~30,000 FARMERS",
+   "sub": "on 5,000+ hectares · NTCDB",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_process": {
+   "type": "lower_third",
+   "title": "STILL DEVELOPING",
+   "sub": "processing · grading · fair prices",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "section_ends": [
+  2,
+  3,
+  8,
+  15,
+  21,
+  26,
+  29,
+  33
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Coffee Culture"
+ },
+ "chapters": {
+  "0": "Nepal's coffee paradox",
+  "3": "Intro",
+  "4": "History: from 1938 to today",
+  "9": "Farms, production & the market",
+  "16": "Cafés today: small to big",
+  "22": "Tea vs coffee",
+  "27": "Challenges",
+  "30": "Future & opportunities",
+  "34": "Recap & your turn"
+ }
+}

@@ -133,7 +133,15 @@ You'll learn:
 🚀 Challenges, the future, and the biggest opportunity
 
 ⏱️ CHAPTERS
-[from the edit]
+0:00 Nepal's coffee paradox
+0:23 Intro
+0:30 History: from 1938 to today
+1:08 Farms, production & the market
+2:09 Cafés today: small to big
+2:48 Tea vs coffee
+3:19 Challenges
+3:37 Future & opportunities
+4:13 Recap & your turn
 
 💬 Tea or coffee: which do you drink more, and where are you watching from?
 
@@ -144,6 +152,7 @@ Instagram: https://www.instagram.com/barista.sunil
 History: National Tea and Coffee Development Board (NTCDB), Nepal. Production 2020/21–2024/25 and tea 2023/24: NTCDB figures as reported by OnlineKhabar, Pardafas and NTCDB tea statistics. Trade 2023/24: Nepal customs data as reported by Helvetas and OnlineKhabar. Demand estimates differ between sources, so they're shown as a range.
 This is an independent educational channel. Not sponsored by or affiliated with any coffee company or brand.
 Narration in this video uses an AI-generated voice.
+Stock footage (Pexels): Bibek Bohara, khanhhoangminh, Riaz Uddin, Anil Prasad Shrestha, Kabiur Rahman Riyad, manas patra, Mikhail Nilov. Farm photos from Nepal: shared by Sunil. Some B-roll (café, cherry basket) is general illustration, not filmed in Nepal.
 
 #nepalcoffee #coffeeculture #nepal
 ```
@@ -191,3 +200,12 @@ V20 (specialty cafés) → Commercial vs Specialty Coffee · V22 (Nepali barista
 
 ### Playlist
 Coffee Culture.
+
+## H. Finished edit (21 Dec)
+- **Video:** `production/video14/out/CoffeeZone_Video14_Nepal_Coffee_Culture.mp4`, 5:03 (302.9 s), 1080p, −15.1 LUFS. 37 voice lines, 27 animations, your bar clips, Pexels B-roll and the Nepal farm photos you sent.
+- **Your photos used:** hands picking cherries (hook), farmers walking through coffee (arabica line), three women with cherry buckets (farmers line), two drying-bed photos (processing line). The coffee-area maps you sent were used as a reference for the district dots (Rukum to Kavre and Sindhupalchok, plus Sindhuli and Ilam); they are not shown themselves.
+- **Left out on purpose:** graphics with other companies' logos and the AI-looking stock images.
+- **Rights:** the farm photos look like press/NGO photos. Only upload if you have permission to use them; otherwise tell me and I'll put the stock clips back.
+- **Thumbnail:** `youtube-strategy/thumbnails/video14/` · NEPAL · TEA vs COFFEE? · chiya vs your latte-art cup · profile cut-out (`thumbnail_versus.py`).
+- **Subtitles:** `CoffeeZone_Video14_Nepal_Coffee_Culture_subtitles_EN.srt`.
+- **Upload:** Altered or synthetic content = Yes (AI voice).

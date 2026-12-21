@@ -197,7 +197,7 @@ In YouTube Studio → Analytics, for the two newest videos, note: **views, click
 *20 Dec: Sunil's brief: who a barista is, roles & responsibilities, career opportunities, path to café owner. Barista Academy. Voice from CapCut (`26b-…part1-3.txt`). Thumbnail from his tasting/training photo. ✅ **Finished 20 Dec** (4:55), built from 19 of his shift clips + 22 animations.*
 
 ### Video 14 · Nepal Coffee Culture: History, Cafés, Tea vs Coffee & the Future (package: `27-video14-nepal-coffee-culture-package.md`)
-*21 Dec: Sunil's brief. Coffee Culture. Researched facts with sources in the package (fact sheet, section 0). Voice from CapCut (`27b-…part1-3.txt`). ⏳ Waiting for the voice files.*
+*21 Dec: Sunil's brief. Coffee Culture. Researched facts with sources in the package (fact sheet, section 0). Voice from CapCut (`27b-…part1-3.txt`). ✅ Finished 21 Dec: 5:03 video, thumbnail, SRT, chapters (package section H).*
 
 ---
 
