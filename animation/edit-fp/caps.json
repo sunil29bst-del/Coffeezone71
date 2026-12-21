@@ -1,0 +1,809 @@
+[
+{
+"text": "This simple glass jug makes one of the",
+"start": 0,
+"end": 2.17,
+"speakEnd": 2.12,
+"ws": [
+0.22,
+0.47,
+0.81,
+1.15,
+1.49,
+1.72,
+1.88,
+2.07
+]
+},
+{
+"text": "richest cups of coffee you can brew.",
+"start": 2.073,
+"end": 4.09,
+"speakEnd": 3.583,
+"ws": [
+2.123,
+2.44,
+2.6,
+2.83,
+3.09,
+3.26,
+3.43
+]
+},
+{
+"text": "Today, let's talk about the French press.",
+"start": 4.09,
+"end": 6.4,
+"speakEnd": 5.94,
+"ws": [
+4.16,
+4.98,
+5.09,
+5.18,
+5.31,
+5.5,
+5.79
+]
+},
+{
+"text": "Here's the funny part.",
+"start": 6.4,
+"end": 7.55,
+"speakEnd": 7.38,
+"ws": [
+6.77,
+6.91,
+7.04,
+7.27
+]
+},
+{
+"text": "The French press might not be fully French.",
+"start": 7.55,
+"end": 10.05,
+"speakEnd": 9.67,
+"ws": [
+7.9,
+8.0,
+8.31,
+8.67,
+8.88,
+9.05,
+9.26,
+9.53
+]
+},
+{
+"text": "The first patent for a press-style coffee maker",
+"start": 10.05,
+"end": 12.29,
+"speakEnd": 12.24,
+"ws": [
+10.34,
+10.47,
+10.72,
+11.11,
+11.36,
+11.45,
+11.89,
+12.03
+]
+},
+{
+"text": "was filed in France in 1852.",
+"start": 12.25,
+"end": 14.55,
+"speakEnd": 14.34,
+"ws": [
+12.32,
+12.41,
+12.68,
+12.79,
+13.01,
+13.12
+]
+},
+{
+"text": "But the design we use today was patented in 1929",
+"start": 14.55,
+"end": 17.23,
+"speakEnd": 17.18,
+"ws": [
+14.92,
+15.0,
+15.08,
+15.22,
+15.43,
+15.56,
+15.85,
+15.99,
+16.31,
+16.43
+]
+},
+{
+"text": "by an Italian designer, Attilio Calimani.",
+"start": 17.19,
+"end": 20.45,
+"speakEnd": 20.29,
+"ws": [
+17.3,
+17.38,
+17.51,
+18.19,
+18.58,
+19.81
+]
+},
+{
+"text": "So, it's a little bit French,",
+"start": 20.45,
+"end": 22.25,
+"speakEnd": 22.17,
+"ws": [
+20.72,
+20.94,
+21.32,
+21.48,
+21.66,
+22.07
+]
+},
+{
+"text": "and a little bit Italian.",
+"start": 22.25,
+"end": 23.7,
+"speakEnd": 23.28,
+"ws": [
+22.5,
+22.72,
+22.83,
+22.91,
+23.1
+]
+},
+{
+"text": "And it has many names.",
+"start": 23.7,
+"end": 25.52,
+"speakEnd": 25.47,
+"ws": [
+24.09,
+24.22,
+24.3,
+24.41,
+24.62
+]
+},
+{
+"text": "In the UK, it's called a cafeti\u00e8re.",
+"start": 25.42,
+"end": 27.84,
+"speakEnd": 27.79,
+"ws": [
+25.47,
+25.61,
+25.82,
+26.42,
+26.5,
+26.58,
+26.74
+]
+},
+{
+"text": "In Australia and New Zealand,",
+"start": 27.74,
+"end": 29.13,
+"speakEnd": 29.08,
+"ws": [
+27.79,
+27.9,
+28.42,
+28.61,
+28.69
+]
+},
+{
+"text": "it's a coffee plunger.",
+"start": 29.03,
+"end": 30.38,
+"speakEnd": 29.9,
+"ws": [
+29.08,
+29.16,
+29.34,
+29.65
+]
+},
+{
+"text": "Some people just call it a press pot.",
+"start": 30.38,
+"end": 32.1,
+"speakEnd": 31.75,
+"ws": [
+30.44,
+30.58,
+30.83,
+31.05,
+31.13,
+31.21,
+31.39,
+31.61
+]
+},
+{
+"text": "So, how does it work?",
+"start": 32.1,
+"end": 33.93,
+"speakEnd": 33.88,
+"ws": [
+32.36,
+32.85,
+32.93,
+33.15,
+33.85
+]
+},
+{
+"text": "It's called full immersion brewing.",
+"start": 33.83,
+"end": 35.9,
+"speakEnd": 35.85,
+"ws": [
+33.88,
+33.96,
+34.1,
+34.4,
+34.92
+]
+},
+{
+"text": "All the coffee sits in the water for the whole brew,",
+"start": 35.8,
+"end": 37.59,
+"speakEnd": 37.54,
+"ws": [
+35.85,
+35.98,
+36.15,
+36.3,
+36.5,
+36.64,
+36.75,
+37.0,
+37.08,
+37.22,
+37.45
+]
+},
+{
+"text": "so the flavour extracts evenly.",
+"start": 37.567,
+"end": 39.72,
+"speakEnd": 39.177,
+"ws": [
+37.637,
+37.91,
+37.99,
+38.34,
+38.67
+]
+},
+{
+"text": "Then a metal mesh filter",
+"start": 39.72,
+"end": 40.84,
+"speakEnd": 40.79,
+"ws": [
+39.84,
+39.95,
+40.2,
+40.44,
+40.61
+]
+},
+{
+"text": "pushes the grounds to the bottom.",
+"start": 40.802,
+"end": 42.8,
+"speakEnd": 42.472,
+"ws": [
+40.902,
+41.29,
+41.56,
+41.72,
+42.01,
+42.23
+]
+},
+{
+"text": "And that metal filter is the secret.",
+"start": 42.8,
+"end": 45.0,
+"speakEnd": 44.95,
+"ws": [
+43.21,
+43.5,
+43.7,
+44.03,
+44.17,
+44.35,
+44.5
+]
+},
+{
+"text": "A paper filter traps the coffee oils.",
+"start": 44.9,
+"end": 47.17,
+"speakEnd": 47.12,
+"ws": [
+44.95,
+45.12,
+45.39,
+45.79,
+45.98,
+46.16,
+46.45
+]
+},
+{
+"text": "Metal lets them through.",
+"start": 47.07,
+"end": 48.74,
+"speakEnd": 48.69,
+"ws": [
+47.12,
+47.47,
+47.67,
+47.91
+]
+},
+{
+"text": "That's why French press coffee feels",
+"start": 48.64,
+"end": 50.85,
+"speakEnd": 50.65,
+"ws": [
+48.69,
+48.88,
+49.42,
+49.7,
+49.87,
+50.52
+]
+},
+{
+"text": "heavy, rich, and full-bodied,",
+"start": 50.85,
+"end": 52.26,
+"speakEnd": 52.21,
+"ws": [
+50.91,
+51.23,
+51.45,
+51.62
+]
+},
+{
+"text": "with a silky texture on your tongue.",
+"start": 52.16,
+"end": 53.9,
+"speakEnd": 53.7,
+"ws": [
+52.21,
+52.29,
+52.39,
+52.67,
+53.13,
+53.34,
+53.54
+]
+},
+{
+"text": "Now, my simple recipe.",
+"start": 53.9,
+"end": 56.3,
+"speakEnd": 55.85,
+"ws": [
+54.65,
+54.76,
+55.12,
+55.48
+]
+},
+{
+"text": "Use 30 grams of coffee",
+"start": 56.3,
+"end": 58.17,
+"speakEnd": 58.05,
+"ws": [
+56.65,
+56.91,
+57.25,
+57.65,
+57.84
+]
+},
+{
+"text": "for 500 millilitres of water.",
+"start": 58.17,
+"end": 59.8,
+"speakEnd": 59.48,
+"ws": [
+58.23,
+58.41,
+58.7,
+59.15,
+59.37
+]
+},
+{
+"text": "Grind coarse, like sea salt.",
+"start": 59.8,
+"end": 62.0,
+"speakEnd": 61.63,
+"ws": [
+60.19,
+60.86,
+61.02,
+61.3,
+61.42
+]
+},
+{
+"text": "Use water just off the boil,",
+"start": 62.0,
+"end": 63.99,
+"speakEnd": 63.94,
+"ws": [
+62.35,
+62.64,
+62.94,
+63.28,
+63.46,
+63.59
+]
+},
+{
+"text": "around 93 to 96 degrees.",
+"start": 63.89,
+"end": 66.2,
+"speakEnd": 65.8,
+"ws": [
+63.94,
+64.41,
+65.09,
+65.17,
+65.51
+]
+},
+{
+"text": "Pour all the water in,",
+"start": 66.2,
+"end": 67.69,
+"speakEnd": 67.64,
+"ws": [
+66.72,
+66.96,
+67.05,
+67.21,
+67.5
+]
+},
+{
+"text": "and start a timer for 4 minutes.",
+"start": 67.59,
+"end": 69.4,
+"speakEnd": 69.02,
+"ws": [
+67.64,
+67.93,
+68.03,
+68.21,
+68.34,
+68.48,
+68.71
+]
+},
+{
+"text": "At 4 minutes, stir the crust on top,",
+"start": 69.4,
+"end": 71.93,
+"speakEnd": 71.67,
+"ws": [
+69.77,
+69.97,
+70.18,
+70.87,
+71.07,
+71.25,
+71.34,
+71.53
+]
+},
+{
+"text": "and scoop off the foam.",
+"start": 71.93,
+"end": 73.3,
+"speakEnd": 72.91,
+"ws": [
+71.99,
+72.22,
+72.38,
+72.57,
+72.75
+]
+},
+{
+"text": "Then wait a few more minutes,",
+"start": 73.3,
+"end": 75.16,
+"speakEnd": 75.11,
+"ws": [
+73.86,
+74.03,
+74.16,
+74.27,
+74.59,
+74.68
+]
+},
+{
+"text": "so the fine particles sink.",
+"start": 75.085,
+"end": 76.7,
+"speakEnd": 76.425,
+"ws": [
+75.265,
+75.36,
+75.55,
+75.86,
+76.32
+]
+},
+{
+"text": "Now press slowly,",
+"start": 76.7,
+"end": 78.63,
+"speakEnd": 78.42,
+"ws": [
+77.33,
+77.82,
+77.91
+]
+},
+{
+"text": "just to the top of the coffee.",
+"start": 78.63,
+"end": 80.18,
+"speakEnd": 80.13,
+"ws": [
+78.69,
+78.92,
+79.13,
+79.32,
+79.52,
+79.6,
+79.68
+]
+},
+{
+"text": "Don't force it.",
+"start": 80.08,
+"end": 80.9,
+"speakEnd": 80.73,
+"ws": [
+80.13,
+80.42,
+80.64
+]
+},
+{
+"text": "And pour it all out straight away.",
+"start": 80.9,
+"end": 83.1,
+"speakEnd": 82.82,
+"ws": [
+81.31,
+81.45,
+81.57,
+81.87,
+82.07,
+82.4,
+82.48
+]
+},
+{
+"text": "Three common mistakes.",
+"start": 83.1,
+"end": 85.1,
+"speakEnd": 84.84,
+"ws": [
+83.74,
+84.08,
+84.3
+]
+},
+{
+"text": "One. Grinding too fine.",
+"start": 85.1,
+"end": 87.06,
+"speakEnd": 86.81,
+"ws": [
+85.49,
+86.01,
+86.39,
+86.57
+]
+},
+{
+"text": "The coffee turns muddy and bitter,",
+"start": 87.06,
+"end": 88.26,
+"speakEnd": 88.21,
+"ws": [
+87.12,
+87.4,
+87.57,
+87.75,
+87.95,
+88.03
+]
+},
+{
+"text": "and the plunger is hard to push.",
+"start": 88.17,
+"end": 90.2,
+"speakEnd": 89.78,
+"ws": [
+88.28,
+88.36,
+88.66,
+89.05,
+89.32,
+89.46,
+89.65
+]
+},
+{
+"text": "Two. Pressing too fast.",
+"start": 90.2,
+"end": 92.61,
+"speakEnd": 92.1,
+"ws": [
+90.57,
+91.3,
+91.72,
+91.93
+]
+},
+{
+"text": "That stirs up the sludge.",
+"start": 92.61,
+"end": 94.1,
+"speakEnd": 93.74,
+"ws": [
+92.67,
+92.79,
+93.16,
+93.33,
+93.57
+]
+},
+{
+"text": "Three. Leaving coffee in the press.",
+"start": 94.1,
+"end": 96.94,
+"speakEnd": 96.89,
+"ws": [
+94.5,
+94.58,
+95.35,
+95.86,
+96.13,
+96.85
+]
+},
+{
+"text": "It keeps brewing, and gets bitter.",
+"start": 96.84,
+"end": 98.87,
+"speakEnd": 98.82,
+"ws": [
+96.89,
+97.02,
+97.29,
+97.83,
+97.91,
+98.08
+]
+},
+{
+"text": "Pour it into a cup or a carafe.",
+"start": 98.77,
+"end": 100.7,
+"speakEnd": 100.31,
+"ws": [
+98.82,
+98.9,
+98.98,
+99.29,
+99.54,
+99.62,
+99.86,
+100.17
+]
+},
+{
+"text": "The French press is cheap, simple,",
+"start": 100.7,
+"end": 103.18,
+"speakEnd": 103.13,
+"ws": [
+101.21,
+101.29,
+101.58,
+101.74,
+102.08,
+102.58
+]
+},
+{
+"text": "and needs no paper filters.",
+"start": 103.08,
+"end": 104.83,
+"speakEnd": 104.78,
+"ws": [
+103.13,
+103.27,
+103.52,
+103.68,
+103.8
+]
+},
+{
+"text": "One small jug, and a big, bold cup.",
+"start": 104.73,
+"end": 107.5,
+"speakEnd": 107.09,
+"ws": [
+104.78,
+104.91,
+105.06,
+105.87,
+106.05,
+106.13,
+106.8,
+107.0
+]
+},
+{
+"text": "Follow Coffee Zone for more coffee stories.",
+"start": 107.5,
+"end": 110.17,
+"speakEnd": 109.76,
+"ws": [
+107.96,
+108.3,
+108.55,
+108.63,
+109.0,
+109.19,
+109.51
+]
+},
+{
+"text": "See you in the next one.",
+"start": 110.17,
+"end": 117.5,
+"speakEnd": 110.94,
+"ws": [
+110.25,
+110.38,
+110.5,
+110.61,
+110.69,
+110.77
+]
+}
+]
