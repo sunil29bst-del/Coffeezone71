@@ -201,6 +201,9 @@ In YouTube Studio → Analytics, for the two newest videos, note: **views, click
 
 ---
 
+### Video 15 · Latte Art vs Customer Connection: Which Matters More? (package: `28-video15-latte-art-vs-connection-package.md`)
+*21 Dec: Sunil's topic. Barista Academy. 5 rounds head to head + the 10-second hand-off. One sourced number (2015 latte-art price study). Voice from CapCut (`28b-…part1-3.txt`). ⏳ Waiting for the voice files.*
+
 ### Topics for Video 10 and February, from the keyword data
 - **Barista upgrades instant coffee:** how to make instant coffee (24.6k/mo, **+102%**), how to make coffee with nescafe (23.5k/mo, competition 14)
 - **How to make black coffee properly** (74.3k/mo, +52%)
