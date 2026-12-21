@@ -23,14 +23,73 @@ S = ca.S
 NEPAL_RED = (220, 20, 60); NEPAL_BLUE = (0, 56, 147); TEA = (200, 140, 80); LEAF = (90, 170, 90)
 PLACES = {"GULMI": (83.28, 28.07), "KAVRE": (85.65, 27.55), "KATHMANDU": (85.32, 27.70), "POKHARA": (83.99, 28.21),
           "MANIGRAM": (83.47, 27.55), "MYANMAR": (96.0, 21.0), "INDIA": (80.0, 25.0)}
-NEP = Map(79.6, 88.6, 25.9, 30.7, (140, 230, 1640, 760))          # Nepal close-up
+NEP = Map(79.9, 88.4, 26.2, 30.6, (80, 165, 1760, 800))          # Nepal close-up
 REG = Map(76.0, 101.0, 14.0, 32.0, (100, 160, 1720, 860))         # Nepal + India + Myanmar
 
 def src(d, t, s, a=None):
     text(d, (ca.W - 60, ca.H - 40), "Source: " + s, 24, (200, 180, 160), "Medium", anchor="rm", a=ramp(t, 0.5, 0.5) if a is None else a)
 
-def nepal_map(d, t, m, t0=0.0, col=NEPAL_RED):
-    draw_map(d, t, m, {"Nepal": (col, t0)}, ramp(t, 0.0, 0.5))
+# ---- detailed Nepal map (district borders, OCHA / Survey Department of Nepal 2017 via geoJSON-Nepal, simplified) ----
+# Style follows the hand-drawn coffee-area map Sunil shared: white country, tan halo, dark outline, thin district
+# lines, coffee districts washed green with their names underlined in red.
+import json as _json
+from species_anims import countries
+DIST = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "nepal_districts.json")))
+COFFEE = ["Rukum West", "Rukum East", "Baglung", "Parbat", "Myagdi", "Gulmi", "Arghakhanchi", "Palpa", "Syangja", "Kaski",
+          "Tanahu", "Lamjung", "Gorkha", "Dhading", "Nuwakot", "Rasuwa", "Kabhrepalanchok", "Sindhupalchok", "Lalitpur",
+          "Makawanpur", "Sindhuli", "Ilam"]
+SHORT = {"Rukum West": "RUKUM", "Kabhrepalanchok": "KAVRE"}   # labelled districts (others painted, not named)
+for _n in ("Baglung", "Gulmi", "Palpa", "Kaski", "Gorkha", "Dhading", "Nuwakot", "Sindhuli", "Ilam"): SHORT[_n] = _n.upper()
+HALO, BORDER, INKC, WASH, WASH2 = (214, 190, 150), (62, 30, 74), (40, 30, 30), (122, 186, 92), (88, 150, 64)
+def _centroid(r):
+    xs = [p[0] for p in r]; ys = [p[1] for p in r]; return sum(xs) / len(xs), sum(ys) / len(ys)
+CENT = {n: _centroid(max(rs, key=len)) for n, rs in DIST.items()}
+CENT.update({"Gorkha": (84.68, 28.2), "Dhading": (84.92, 27.85), "Sindhupalchok": (85.72, 27.92), "Kaski": (83.97, 28.32),
+             "Rukum West": (82.45, 28.66), "Ilam": (87.93, 26.92), "Syangja": (83.72, 28.03), "Tanahu": (84.38, 27.9),
+             "Kabhrepalanchok": (85.62, 27.45), "Nuwakot": (85.12, 28.0)})
+
+def neighbours(d, t, m, a, skip=("Nepal",)):
+    for name, rings in countries():
+        if name in skip: continue
+        for ring in rings:
+            if all(not (m.lon0 - 15 < lon < m.lon1 + 15 and m.lat0 - 15 < lat < m.lat1 + 15) for lon, lat in ring[::4] + ring[-1:]): continue
+            pts = [tuple(P(*m.xy(lon, lat))) for lon, lat in ring]
+            if len(pts) >= 3: d.polygon(pts, fill=(70, 50, 36, int(255 * a)), outline=(128, 100, 74, int(255 * a)))
+
+def nepal_detail(d, t, m, a=1.0, coffee=None, labels=None, hot=None, lw=1.0):
+    """coffee: {district: t0} washed green; labels: t0 for coffee names (None = off); hot: {district: (colour, t0)}"""
+    if a <= 0: return
+    al = int(255 * a); coffee = coffee or {}; hot = hot or {}
+    polys = {n: [[tuple(P(*m.xy(x, y))) for x, y in r] for r in rs] for n, rs in DIST.items()}
+    for w, col in ((26 * lw, HALO), (9 * lw, BORDER)):
+        for rs in polys.values():
+            for r in rs: d.polygon(r, fill=col + (al,)); d.line(r + [r[0]], fill=col + (al,), width=int(w * S), joint="curve")
+    for n, rs in polys.items():
+        fc = (250, 247, 240)
+        if n in coffee: fc = mix(fc, WASH, ramp(t, coffee[n], 0.5))
+        if n in hot: fc = mix(fc, hot[n][0], ramp(t, hot[n][1], 0.5))
+        for r in rs: d.polygon(r, fill=fc + (al,), outline=(150, 140, 135, al))
+    if labels is not None:
+        for n in coffee:
+            k = ramp(t, max(labels, coffee[n]), 0.4) * a; lab = SHORT.get(n)
+            if k <= 0 or not lab: continue
+            x, y = m.xy(*CENT[n]); f = ca.font(int(24 * lw), "ExtraBold"); w = f.getlength(lab) / S
+            text(d, (x, y), lab, int(24 * lw), INKC, "ExtraBold", anchor="mm", a=k)
+            d.line(P(x - w / 2, y + 16 * lw, x + w / 2, y + 16 * lw), fill=(200, 40, 40, int(255 * k)), width=int(2 * S))
+
+def city(d, t, t0, m, lon, lat, lab, sz=26, dx=14, dy=0, anchor="lm"):
+    k = ramp(t, t0, 0.4)
+    if k <= 0: return
+    x, y = m.xy(lon, lat); d.ellipse(P(x - 9, y - 9, x + 9, y + 9), fill=INKC + (int(255 * k),), outline=(255, 255, 255, int(255 * k)), width=2 * S)
+    f = ca.font(sz, "Bold"); w = f.getlength(lab) / S; tx = x + dx if anchor[0] == "l" else x - dx - w
+    d.rounded_rectangle(P(tx - 8, y + dy - sz * 0.7, tx + w + 8, y + dy + sz * 0.7), radius=8 * S, fill=(255, 250, 240, int(235 * k)))
+    text(d, (tx, y + dy), lab, sz, INKC, "Bold", anchor="lm", a=k)
+
+def spaced(d, t, t0, xy, s, sz, col=(235, 225, 210)):
+    text(d, xy, "  ".join(s), sz, col, "Medium", anchor="mm", a=ramp(t, t0, 0.5))
+
+def nepal_map(d, t, m, t0=0.0, col=None, **kw):
+    nepal_detail(d, t, m, ramp(t, t0, 0.5), **kw)
 
 def bars(d, t, items, x0, y0, w, h, maxv, unit=" t"):
     """vertical bars: items (label, value, colour, t0)"""
@@ -85,7 +144,7 @@ def sc_topics(d, t):  # V03
     chip(d, t, at(L, "biggest"), "+ the biggest opportunity (at the end)", 900, AMBER, 44)
 
 def sc_burma(d, t):  # V05
-    L = 4; draw_map(d, t, REG, {"Nepal": (NEPAL_RED, 0.3), "Myanmar": (AMBER, at(L, "Burma"))}, ramp(t, 0, 0.5))
+    L = 4; draw_map(d, t, REG, {"Myanmar": (AMBER, at(L, "Burma"))}, ramp(t, 0, 0.5)); nepal_detail(d, t, REG, ramp(t, 0.3, 0.5), lw=0.55)
     a, b = REG.xy(*PLACES["MYANMAR"]), REG.xy(*PLACES["GULMI"])
     k = ease((t - at(L, "planted") + 1.5) / 1.6)
     if k > 0:
@@ -124,7 +183,7 @@ def plant(d, x, base, a, sc=1.0):
         d.ellipse(P(x - 8 * sc, y + 6 * sc, x + 8 * sc, y + 22 * sc), fill=(200, 40, 40, al))
 
 def sc_india(d, t):  # V07
-    L = 6; draw_map(d, t, REG, {"Nepal": (NEPAL_RED, 0.0), "India": (AMBER, at(L, "India"))}, ramp(t, 0, 0.5))
+    L = 6; draw_map(d, t, REG, {"India": (AMBER, at(L, "India"))}, ramp(t, 0, 0.5)); nepal_detail(d, t, REG, ramp(t, 0.0, 0.5), lw=0.55)
     a, b = REG.xy(*PLACES["INDIA"]), REG.xy(84.3, 28.0)
     k = ease((t - at(L, "India")) / 1.0)
     if k > 0:
@@ -143,24 +202,25 @@ def sc_1980s(d, t):  # V08
 DOTS = [(82.6, 28.65), (83.3, 28.27), (83.28, 28.07), (83.1, 27.95), (83.6, 27.85), (83.85, 28.0), (83.65, 28.2), (84.0, 28.3),
         (84.25, 27.95), (84.4, 28.22), (84.7, 28.1), (84.9, 27.9), (85.2, 27.95), (85.3, 28.12), (85.65, 27.55), (85.75, 27.85),
         (85.33, 27.5), (85.0, 27.45), (85.95, 27.2), (87.92, 26.92)]
+def nepal_frame(d, t, m):
+    spaced(d, t, 0.3, m.xy(86.2, 29.6), "CHINA", 44); spaced(d, t, 0.3, m.xy(82.3, 26.6), "INDIA", 44)
+
 def sc_districts(d, t):  # V09
-    L = 8; nepal_map(d, t, NEP, 0.0)
+    L = 8; nepal_frame(d, t, NEP)
     t0 = at(L, "spread")
-    for i, (lon, lat) in enumerate(DOTS):
-        k = ramp(t, t0 + 0.08 * i, 0.3)
-        if k <= 0: continue
-        x, y = NEP.xy(lon, lat); r = 14 * k
-        d.ellipse(P(x - r, y - r, x + r, y + r), fill=GREEN + (int(255 * k),), outline=WHITE + (int(255 * k),), width=2 * S)
+    nepal_map(d, t, NEP, 0.0, coffee={n: t0 + 0.12 * i for i, n in enumerate(COFFEE)}, labels=t0 + 0.4)
+    city(d, t, 0.6, NEP, 85.32, 27.70, "KATHMANDU", dx=20, dy=-6)
     chip(d, t, at(L, "National Tea"), "National Tea and Coffee Development Board", 110, AMBER, 46)
-    chip(d, t, at(L, "dozens"), "dozens of hill districts", 1000, GREEN, 44)
+    chip(d, t, at(L, "dozens"), "coffee in dozens of hill districts", 1000, GREEN, 44)
+    src(d, t, "District borders: Survey Dept. of Nepal / OCHA · coffee areas approximate")
 
 def sc_kavre(d, t):  # V11
-    L = 10; nepal_map(d, t, NEP, 0.0)
-    for i, (lon, lat) in enumerate(DOTS):
-        x, y = NEP.xy(lon, lat); k = ramp(t, at(L, "many others") + 0.04 * i, 0.3)
-        if k > 0: d.ellipse(P(x - 9, y - 9, x + 9, y + 9), fill=GREEN + (int(180 * k),))
+    L = 10; nepal_frame(d, t, NEP)
+    nepal_map(d, t, NEP, 0.0, coffee={n: at(L, "many others") + 0.05 * i for i, n in enumerate(COFFEE)},
+              hot={"Kabhrepalanchok": (AMBER, at(L, "Kavre")), "Gulmi": (AMBER, at(L, "Gulmi"))})
     pin(d, t, at(L, "Kavre"), NEP.xy(*PLACES["KAVRE"]), AMBER, "KAVRE", sz=48)
     pin(d, t, at(L, "Gulmi"), NEP.xy(*PLACES["GULMI"]), AMBER, "GULMI", sz=48, anchor="rm")
+    chip(d, t, at(L, "many others"), "+ many other mid-hill districts", 1000, GREEN, 44)
 
 def sc_prod(d, t):  # V12
     L = 11; heading(d, t, "GREEN COFFEE PRODUCED IN NEPAL", 0.0)
