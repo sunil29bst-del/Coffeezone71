@@ -4,7 +4,7 @@ Builds on barista_anims (at() word timing, pill, lock, café, cupicon), customer
 latte_anims (top-view cup, heart shape) and interview/specialty helpers (chip, heading, stamp, flow).
 
 Usage: python3 connection_anims.py <out_dir> [name ...]   |   python3 connection_anims.py <out_dir> --stills [name ...]
-Voice dir from CC_VOICE (lines.json + durs.json). New pieces: rosetta() pattern, score() round scoreboard,
+Voice dir from CC_VOICE (lines.json + durs.json). New pieces: photo_art() real latte-art photos as the crema (assets/art_heart.png, art_rosetta.png), score() round scoreboard,
 lid() takeaway lid, handoff() the four-step hand-off cards, timer().
 """
 import math, os, sys
@@ -40,10 +40,23 @@ def rosetta(d, cx, cy, size, a, leaves=7):
     heart_art(d, cx, cy - size * 0.78, size * 0.32, a)
     d.line(P(cx, cy - size * 0.95, cx, cy + size * 1.05), fill=CREMA + (al,), width=int(5 * S))
 
+ART_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets")
+_ART = {}
+def photo_art(d, cx, cy, R, kind, a):
+    """paste a real latte-art photo (assets/art_<kind>.png, crema cut to a circle) as the crema of a top-view cup"""
+    if a <= 0: return
+    n = max(2, int(2 * R * S)); key = (kind, n)
+    if key not in _ART:
+        if (kind, 0) not in _ART: _ART[(kind, 0)] = Image.open(os.path.join(ART_DIR, f"art_{kind}.png")).convert("RGBA")
+        _ART[key] = _ART[(kind, 0)].resize((n, n), Image.LANCZOS)
+    im = _ART[key]
+    if a < 1:
+        im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
+    d._image.alpha_composite(im, (int((cx - R) * S), int((cy - R) * S)))
+
 def art_cup(d, t, cx, cy, R, appear, kind="heart", a=None):
     a = topcup(d, t, cx, cy, R, appear, a)
-    if kind == "heart": heart_art(d, cx, cy + R * 0.05, R * 0.55, a)
-    elif kind == "rosetta": rosetta(d, cx, cy, R * 0.55, a)
+    if kind in ("heart", "rosetta"): photo_art(d, cx, cy, R, kind, a)
     return a
 
 def lid(d, cx, cy, R, a, drop=1.0):
@@ -159,7 +172,7 @@ def sc_study(d, t):  # V07
     heading(d, t, "LATTE ART & PRICE", 0.0)
     for k, (x, kind) in enumerate(((CX() - 380, None), (CX() + 380, "heart"))):
         a = topcup(d, t, x, 470, 160, 0.3 + 0.3 * k)
-        if kind: heart_art(d, x, 478, 88, a)
+        if kind: photo_art(d, x, 470, 160, "heart", a)
         text(d, (x, 700), "same latte" if not kind else "+ latte art", 42, WHITE, "Black", anchor="mm", a=a)
     k = ramp(t, at(L, "eleven"), 0.6)
     if k > 0:
@@ -176,7 +189,7 @@ def sc_photo(d, t):  # V08
         x, y = CX() + 380, 560; al = int(255 * a)
         d.rounded_rectangle(P(x - 170, y - 320, x + 170, y + 320), radius=40 * S, fill=(30, 30, 38, al), outline=(210, 210, 220, al), width=5 * S)
         d.rectangle(P(x - 145, y - 270, x + 145, y + 250), fill=(40, 30, 24, al))
-        topcup(d, t, x, y - 10, 110, 0, a); rosetta(d, x, y - 10, 60, a)
+        topcup(d, t, x, y - 10, 110, 0, a); photo_art(d, x, y - 10, 110, "rosetta", a)
         f = ramp(t, at(L, "photograph"), 0.25) * (1 - ramp(t, at(L, "photograph") + 0.3, 0.4))
         if f > 0: d.rectangle(P(x - 145, y - 270, x + 145, y + 250), fill=(255, 255, 255, int(200 * f)))
     chip(d, t, 0.2, "the first impression", 140, AMBER, 48)
