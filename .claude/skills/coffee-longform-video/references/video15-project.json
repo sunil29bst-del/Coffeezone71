@@ -1,0 +1,652 @@
+{
+ "name": "CoffeeZone_Video15_Latte_Art_vs_Customer_Connection",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Two cups. One has a perfect rosetta, but the barista never looks up. The other has a simple heart, a smile, and your name.",
+  "Tomorrow morning, which caf\u00e9 do you go back to?",
+  "Today we'll put latte art and customer connection head to head, in five rounds. And at the end, I'll show you the ten-second hand-off we train at my bar, the one that uses both.",
+  "I'm Sunil, a professional barista and barista trainer, and this is Coffee Zone. Welcome to Barista Academy: latte art versus customer connection.",
+  "First, what is latte art? It's the pattern you pour with steamed milk on top of espresso: a heart, a tulip, a rosetta.",
+  "And it's more than decoration. You can only pour clean art with a well-pulled espresso and silky milk. So a good pattern is a quiet sign that the drink was made with care.",
+  "It even changes what people expect to pay. In one study from 2015, people expected to pay about eleven to thirteen percent more for the same latte when it had latte art.",
+  "Latte art is also the first impression. It's what guests photograph and share.",
+  "But latte art has limits. It can't fix a sour shot, the wrong drink, a long wait, or a cold welcome.",
+  "And a lot of drinks go out with a lid on. The guest may never see the art at all.",
+  "Now, customer connection. It's not a script and it's not a fake smile. It's making the guest feel seen.",
+  "It's four simple things: greet people warmly, listen to the order, remember the regulars, and fix a problem fast when something goes wrong.",
+  "When you remember someone's usual drink, you're telling them: you matter here.",
+  "Round one: the first look. When the cup lands, beautiful art wins. Point to latte art.",
+  "Round two: taste. Honestly, neither wins this one. Taste comes from the espresso and the milk, not the pattern and not the smile. It's a draw.",
+  "Round three: the morning rush. Ten people are waiting. A fast, simple heart and a friendly word beat a slow swan. Point to connection.",
+  "Round four: takeaway. The lid is on, so the art is gone. What the guest remembers is how you treated them. Point to connection.",
+  "Round five: a mistake. A wrong drink, a mistake on the order. No pattern can fix that. A calm apology and a quick remake can. Point to connection.",
+  "Final score: connection three, latte art one, and one draw.",
+  "So customer connection matters more. Guests come back to a caf\u00e9 for the people. But here's the twist.",
+  "Latte art is part of the connection. A pattern made for the guest, and handed to them the right way, says \"I made this for you.\" So you don't choose one. You put them in the right order.",
+  "At my bar, we train in this order: people first, then a great drink, then the art on top.",
+  "New baristas start with the guest: greet everyone, repeat the order back, and get the name right.",
+  "Then the drink: dial in the espresso and steam silky milk every time. Without that, there's no art anyway.",
+  "Then the art. Master a clean heart first, then the tulip, then the rosetta. A clean heart every time beats a messy rosetta.",
+  "And in the rush, keep it simple. Speed and a smile come first.",
+  "Now, the ten-second hand-off I promised. It's how every drink leaves our bar.",
+  "One: look up and say the guest's name.",
+  "Two: turn the cup so the art faces the guest, with the handle on their side.",
+  "Three: say what the drink is, plus one warm line, like \"Your oat latte. Enjoy!\"",
+  "Four: if they stay, check back once: \"How's your coffee?\"",
+  "Ten seconds. That's where latte art and connection meet.",
+  "Quick recap. Latte art shows care and makes a great first impression. Connection is why guests come back. Train people first, then the drink, then the art, and finish every drink with the ten-second hand-off.",
+  "Your turn: try the ten-second hand-off on your next shift, and tell me in the comments what changed. And if you're a coffee lover: would you go back for the art, or for the barista?",
+  "In the next episode, we're back behind the bar with another lesson. Follow and subscribe to my YouTube, Coffee Zone, so you don't miss it. See you behind the bar."
+ ],
+ "sources": {
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "LATTE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e10f80d4-20261009_073550.mp4",
+  "BAR": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a1eb59dc-20261016_150351.mp4",
+  "WORK1": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/7de8e3d7-20261016_160657.mp4",
+  "BACK": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/29be08a2-20261016_160918.mp4",
+  "SHOTA": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/bc8ee915-20261016_161053.mp4",
+  "SHOTB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/31a4ad22-20261016_161105.mp4",
+  "TASTE2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/ed207f49-20261016_161142.mp4",
+  "WALK": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/a0a8f182-20261016_161313.mp4",
+  "WIDE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/2b61d3bf-20261016_161403.mp4",
+  "PREP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/6ade13ea-20261016_161943.mp4",
+  "APRON": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/c9be917e-20261016_205352.mp4",
+  "STOCK": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/1990e01d-20261016_205514.mp4",
+  "TABLES": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/dd595715-20261016_205700.mp4",
+  "COUNTER": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/6a3cc3a4-20261016_205829.mp4",
+  "STEAM": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/04dc60ba-20261016_210119.mp4",
+  "WORK2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/120602ae-20261016_210327.mp4",
+  "CUP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/b7964b52-191331.mp4",
+  "PURGE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/8c5ae7a8-191333.mp4",
+  "ICED": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/b1cc52d4-191336.mp4",
+  "POURCUP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/4b45a498-20261214_200223.mp4",
+  "POURGL": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/b8c8cfd5-20261214_201148.mp4",
+  "LINEUP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/fbddb5d3-20261214_201252.mp4",
+  "TABLE": "/home/user/Coffeezone71/production/video15/photos/table.jpg",
+  "S_TALK": "/home/user/Coffeezone71/production/video15/stock/4374488.mp4",
+  "S_SMILE": "/home/user/Coffeezone71/production/video15/stock/3044461.mp4",
+  "S_ORDER": "/home/user/Coffeezone71/production/video15/stock/3044454.mp4",
+  "S_PHOTO": "/home/user/Coffeezone71/production/video15/stock/34900578.mp4",
+  "S_PHOTO2": "/home/user/Coffeezone71/production/video15/stock/7308045.mp4",
+  "X_c_hook": "/home/user/Coffeezone71/production/video15/anims/c_hook.mp4",
+  "X_c_doors": "/home/user/Coffeezone71/production/video15/anims/c_doors.mp4",
+  "X_c_loop": "/home/user/Coffeezone71/production/video15/anims/c_loop.mp4",
+  "X_c_milk": "/home/user/Coffeezone71/production/video15/anims/c_milk.mp4",
+  "X_c_study": "/home/user/Coffeezone71/production/video15/anims/c_study.mp4",
+  "X_c_photo": "/home/user/Coffeezone71/production/video15/anims/c_photo.mp4",
+  "X_c_limits": "/home/user/Coffeezone71/production/video15/anims/c_limits.mp4",
+  "X_c_lid": "/home/user/Coffeezone71/production/video15/anims/c_lid.mp4",
+  "X_c_four": "/home/user/Coffeezone71/production/video15/anims/c_four.mp4",
+  "X_c_usual": "/home/user/Coffeezone71/production/video15/anims/c_usual.mp4",
+  "X_c_r1": "/home/user/Coffeezone71/production/video15/anims/c_r1.mp4",
+  "X_c_r2": "/home/user/Coffeezone71/production/video15/anims/c_r2.mp4",
+  "X_c_r3": "/home/user/Coffeezone71/production/video15/anims/c_r3.mp4",
+  "X_c_r4": "/home/user/Coffeezone71/production/video15/anims/c_r4.mp4",
+  "X_c_r5": "/home/user/Coffeezone71/production/video15/anims/c_r5.mp4",
+  "X_c_final": "/home/user/Coffeezone71/production/video15/anims/c_final.mp4",
+  "X_c_verdict": "/home/user/Coffeezone71/production/video15/anims/c_verdict.mp4",
+  "X_c_message": "/home/user/Coffeezone71/production/video15/anims/c_message.mp4",
+  "X_c_order": "/home/user/Coffeezone71/production/video15/anims/c_order.mp4",
+  "X_c_newbie": "/home/user/Coffeezone71/production/video15/anims/c_newbie.mp4",
+  "X_c_rush": "/home/user/Coffeezone71/production/video15/anims/c_rush.mp4",
+  "X_c_unlock": "/home/user/Coffeezone71/production/video15/anims/c_unlock.mp4",
+  "X_c_h1": "/home/user/Coffeezone71/production/video15/anims/c_h1.mp4",
+  "X_c_h2": "/home/user/Coffeezone71/production/video15/anims/c_h2.mp4",
+  "X_c_h3": "/home/user/Coffeezone71/production/video15/anims/c_h3.mp4",
+  "X_c_h4": "/home/user/Coffeezone71/production/video15/anims/c_h4.mp4",
+  "X_c_ten": "/home/user/Coffeezone71/production/video15/anims/c_ten.mp4",
+  "X_c_recap": "/home/user/Coffeezone71/production/video15/anims/c_recap.mp4"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Barista & barista trainer \u00b7 Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "BARISTA ACADEMY",
+   "sub": "latte art vs customer connection",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_art": {
+   "type": "lower_third",
+   "title": "LATTE ART",
+   "sub": "a pattern poured with steamed milk",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_conn": {
+   "type": "lower_third",
+   "title": "CUSTOMER CONNECTION",
+   "sub": "making the guest feel seen",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_usual": {
+   "type": "lower_third",
+   "title": "REMEMBER THE REGULARS",
+   "sub": "\"you matter here\"",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_verdict": {
+   "type": "lower_third",
+   "title": "CONNECTION MATTERS MORE",
+   "sub": "guests come back for the people",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_people": {
+   "type": "lower_third",
+   "title": "1 \u00b7 PEOPLE",
+   "sub": "greet \u00b7 repeat the order \u00b7 get the name right",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_drink": {
+   "type": "lower_third",
+   "title": "2 \u00b7 A GREAT DRINK",
+   "sub": "dialled-in espresso \u00b7 silky milk",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_artstep": {
+   "type": "lower_third",
+   "title": "3 \u00b7 THE ART",
+   "sub": "heart \u2192 tulip \u2192 rosetta",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_turn": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "try the 10-second hand-off \u00b7 tell me what changed",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "see you behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "X_c_hook",
+     0,
+     7.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_doors",
+     0,
+     2.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_loop",
+     0,
+     10.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "APRON",
+     0,
+     3.6
+    ],
+    [
+     "POURCUP",
+     1,
+     5.6
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "POURCUP",
+     4,
+     4.0
+    ],
+    [
+     "LINEUP",
+     0,
+     3.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_art",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_milk",
+     0,
+     9.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_study",
+     0,
+     10.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_PHOTO",
+     0,
+     2.3
+    ],
+    [
+     "S_PHOTO2",
+     1,
+     2.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_limits",
+     0,
+     6.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_lid",
+     0,
+     4.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_TALK",
+     0,
+     5.7
+    ]
+   ],
+   "overlays": [
+    [
+     "l_conn",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_four",
+     0,
+     7.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TABLE",
+     0,
+     3.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_usual",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_r1",
+     0,
+     5.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_r2",
+     0,
+     8.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_r3",
+     0,
+     8.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_r4",
+     0,
+     7.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_r5",
+     0,
+     10.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_final",
+     0,
+     4.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_SMILE",
+     0,
+     3.9
+    ],
+    [
+     "S_TALK",
+     5.5,
+     2.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_verdict",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_message",
+     0,
+     11.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_order",
+     0,
+     5.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_ORDER",
+     12.5,
+     4.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_people",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "STEAM",
+     38,
+     3.0
+    ],
+    [
+     "SHOTB",
+     0,
+     3.0
+    ]
+   ],
+   "overlays": [
+    [
+     "l_drink",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "POURGL",
+     1,
+     4.5
+    ],
+    [
+     "CUP",
+     3,
+     2.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_artstep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_rush",
+     0,
+     4.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_unlock",
+     0,
+     4.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_h1",
+     0,
+     2.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_h2",
+     0,
+     4.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_h3",
+     0,
+     5.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_h4",
+     0,
+     3.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_ten",
+     0,
+     3.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_c_recap",
+     0,
+     12.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TASTE2",
+     8,
+     9.1
+    ]
+   ],
+   "overlays": [
+    [
+     "l_turn",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "LATTE",
+     58,
+     3.8
+    ],
+    [
+     "SUB",
+     0,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.3,
+     3.8
+    ],
+    [
+     "l_sub",
+     4.0,
+     null
+    ]
+   ]
+  }
+ ],
+ "section_ends": [
+  2,
+  3,
+  9,
+  12,
+  18,
+  20,
+  25,
+  31
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone \u00b7 Barista Academy"
+ },
+ "chapters": {
+  "0": "Two cups, one question",
+  "3": "Intro",
+  "4": "What latte art tells the guest",
+  "10": "What customer connection is",
+  "13": "5 rounds: head to head",
+  "19": "The verdict",
+  "21": "How we train both",
+  "26": "The 10-second hand-off",
+  "32": "Recap & your turn"
+ }
+}

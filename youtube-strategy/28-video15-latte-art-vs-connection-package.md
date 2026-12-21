@@ -114,7 +114,7 @@ Paste the three files, one paragraph per line, same voice and speed as before:
 
 If you send none, I'll use your existing clips (latte pours, latte-art cup, steaming, counter, bar, tasting) and animations for these moments.
 
-## D. Description (the chapters come from the edit)
+## D. Description (chapters filled in from the finished edit)
 ```
 Latte art vs customer connection: which matters more for a barista? A barista trainer puts them head to head in 5 rounds, explains what latte art really tells the guest, and shares the 10-second hand-off that uses both.
 
@@ -126,7 +126,15 @@ You'll learn:
 ✅ How to train both, and the 10-second hand-off
 
 ⏱️ CHAPTERS
-[from the edit]
+0:00 Two cups, one question
+0:20 Intro
+0:30 What latte art tells the guest
+1:13 What customer connection is
+1:30 5 rounds: head to head
+2:15 The verdict
+2:33 How we train both
+3:02 The 10-second hand-off
+3:25 Recap & your turn
 
 💬 Would you go back to a café for the latte art, or for the barista?
 
@@ -141,6 +149,7 @@ Instagram: https://www.instagram.com/barista.sunil
 📝 SOURCES & NOTES
 Latte art and price: Van Doorn, Colonna-Dashwood, Hudd-Baillie & Spence (2015), "Latté Art Influences both the Expected and Rated Value of Milk-Based Coffee Drinks", Journal of Sensory Studies. It measured the price people expected to pay, not café sales.
 Everything else is from my experience as a barista and barista trainer.
+Stock footage (Pexels, free licence): Ketut Subiyanto, fauxels, Airam Dato-on, RDNE Stock project.
 This is an independent educational channel. Not sponsored by or affiliated with any coffee company or brand.
 Narration in this video uses an AI-generated voice.
 
@@ -190,3 +199,10 @@ V07 (study) → Latte art for beginners · V12 (connection) → Customer connect
 
 ### Playlist
 Barista Academy.
+
+## H. Finished edit (21 Dec)
+- **Video:** `production/video15/out/CoffeeZone_Video15_Latte_Art_vs_Customer_Connection.mp4`, 4:16, 1920×1080, −15.3 LUFS, + English SRT + chapters.txt.
+- **Built from:** your 3 CapCut voice files (35 lines, aligned to the captions); 26 animations (`connection_anims.py`: two-cup hook, study card with source, limits, lid, connection chips, 5 round scoreboards, final score, training order, the 10-second hand-off steps, recap); your clips (apron, latte pour into cup, pour into glass, cup line-up, steaming, shot, tasting, end pour + subscribe) and the coffee-tasting table photo for "remember the regulars".
+- **Free stock for the customer moments (Pexels):** guest photographing latte art (Airam Dato-on), guest photographing her cup (RDNE Stock project), barista chatting with a guest (Ketut Subiyanto), guest at the counter (fauxels ×2). Credited in the description.
+- **Thumbnail:** `youtube-strategy/thumbnails/video15/` (cup line-up ART vs table photo CONNECTION, "LATTE ART / or THE GUEST?", your profile cut-out, BARISTA ACADEMY badge). The left branded cup is cropped out.
+- **Upload settings:** Altered or synthetic content = Yes (AI voice). Made for kids = No.

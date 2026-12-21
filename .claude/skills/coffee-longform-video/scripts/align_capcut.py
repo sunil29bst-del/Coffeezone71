@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Cut Sunil's CapCut voice exports (black video + burned-in captions, one caption per pasted paragraph) into one mp3 per line.
 
-Usage: python3 align_capcut.py <lines.json> <out_dir> <part1.mp4>:<n1> <part2.mp4>:<n2> ...
+Usage: python3 align_capcut.py <lines.json> <out_dir> <part1.mp4>:<n1>[:t2,t3,...] <part2.mp4>:<n2> ...
+  Optional :t2,t3,... = start times (s) of lines 2..n read off the burned-in captions (use when CapCut split
+  paragraphs into several captions: make a caption contact sheet, read where each paragraph starts).
   lines.json  the script lines in order (all parts together); n1, n2 … = how many lines each part holds.
 How: caption changes (frame diff of the bottom caption band at 10 fps) give the line boundaries; each is snapped to the
 middle of the nearest pause (silencedetect). If a part shows a different number of changes than expected, the boundaries
@@ -42,14 +44,36 @@ def main():
     os.makedirs(f"{out}/lines", exist_ok=True); os.makedirs(f"{out}/raw", exist_ok=True)
     k, align, durs = 0, [], []
     for pi, spec in enumerate(parts, 1):
-        mp4, n = spec.rsplit(":", 1); n = int(n); lines = L[k:k + n]
+        man = None
+        if spec.count(":") >= 2:   # part.mp4:n:t2,t3,...  = start times of lines 2..n read off the captions
+            mp4, n, man = spec.rsplit(":", 2); man = [float(x) for x in man.split(",")]
+        else: mp4, n = spec.rsplit(":", 1)
+        n = int(n); lines = L[k:k + n]
         wav = f"{out}/raw/part{pi}.wav"; sh(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-ac", "1", "-ar", "44100", wav])
         D = dur(wav); sil = silences(wav)
         st = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
         en = sil[-1][0] if sil and sil[-1][1] > D - 0.05 else D
         ch = [c for c in caption_changes(mp4) if st + 0.5 < c < en - 0.3]
-        if len(ch) == n - 1:
+        if man:
+            assert len(man) == n - 1, f"part{pi}: {len(man)} manual times for {n - 1} breaks"
+            bounds = [snap(c - 0.15, sil) for c in man]; how = "manual caption times"
+        elif len(ch) == n - 1:
             bounds = [snap(c - 0.15, sil) for c in ch]; how = "captions"
+        elif len(ch) > n - 1:
+            # CapCut split paragraphs into several captions: the paragraph breaks are a subset of the caption
+            # changes. Pick the ordered subset closest to the character-share estimates (DP).
+            cs = np.cumsum([len(x) for x in lines])[:-1] / sum(len(x) for x in lines); est = st + cs * (en - st)
+            m, q = len(ch), n - 1; INF = 1e18; C = np.full((q + 1, m + 1), INF); C[0, :] = 0; B = {}
+            for i in range(1, q + 1):
+                for j in range(i, m + 1):
+                    skip, take = C[i, j - 1], C[i - 1, j - 1] + (ch[j - 1] - est[i - 1]) ** 2
+                    C[i, j], B[i, j] = (take, True) if take <= skip else (skip, False)
+            pick, i, j = [], q, m
+            while i > 0:
+                if B[i, j]: pick.append(ch[j - 1]); i -= 1
+                j -= 1
+            bounds = [snap(c - 0.15, sil) for c in reversed(pick)]
+            how = f"caption changes nearest the character share ({len(ch)} changes for {n - 1} breaks)"
         else:
             cs = np.cumsum([len(x) for x in lines])[:-1] / sum(len(x) for x in lines)
             bounds = [snap(st + c * (en - st), sil) for c in cs]
