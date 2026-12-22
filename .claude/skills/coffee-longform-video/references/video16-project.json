@@ -1,0 +1,656 @@
+{
+ "name": "CoffeeZone_Video16_Coffee_Processing_Explained",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Imagine two coffees from the same farm, picked on the same day. One tastes like blueberries and chocolate. The other tastes like lemon and black tea.",
+  "Nobody added any flavour. So what happened?",
+  "The answer is processing: what the farm does after picking. Today I'll explain every main method. And at the end, I'll show you how to read the process on a coffee bag and pick the right one for your taste.",
+  "I'm Sunil, a professional barista and barista trainer, and this is Coffee Zone. Welcome to Coffee Knowledge: coffee processing, explained.",
+  "Coffee beans grow inside a fruit called the coffee cherry. Usually there are two seeds inside, and those seeds are what we roast.",
+  "Inside the cherry there are layers: the skin, the sweet pulp, a sticky layer called mucilage, a thin shell called parchment, a silverskin, and finally the seed.",
+  "A fresh cherry is about half water. Processing means two jobs: remove the fruit, and dry the seed down to around ten to twelve percent moisture, so it can be stored and shipped safely.",
+  "The big question is when the fruit comes off: before drying, after drying, or somewhere in between. That choice is what changes the taste.",
+  "First, the washed process. Right after picking, a machine removes the skin and pulp.",
+  "The seeds, still covered in sticky mucilage, sit in water tanks for about half a day to a few days. This fermentation loosens the mucilage, and then it's washed away.",
+  "The clean seeds are then dried in their parchment on patios or raised beds.",
+  "Washed coffees tend to taste clean and bright, with clear acidity. You taste the bean and the place it grew. The downside: it needs a lot of water.",
+  "Next, the natural process, the oldest method. The whole cherry is dried in the sun, fruit and all.",
+  "The cherries are turned many times a day, often for several weeks, until they're dark and dry like raisins. Then the dried fruit is removed.",
+  "Because the seed dries inside the fruit, naturals often taste fruity and sweet, with a heavier body: think berries and chocolate. But it's risky: dry it badly, and it tastes boozy or mouldy.",
+  "Now the honey process, which sits in the middle. The skin and pulp are removed, but some of the sticky mucilage stays on the seed while it dries.",
+  "And no, there's no honey in it. The name comes from that sticky, golden layer.",
+  "You may see yellow, red or black honey. Roughly, the darker the name, the more mucilage was left on and the slower it dried. Each farm uses the names a little differently.",
+  "Honey coffees often taste sweet and round, a balance between washed and natural.",
+  "In Indonesia, especially Sumatra, many farms use wet-hulling. The parchment is removed while the bean is still wet, then the bean is dried again.",
+  "It gives earthy, spicy coffees with a heavy body and low acidity. I made a full video on it; the link is in the description.",
+  "Today, many farms also experiment. In anaerobic processing, the coffee ferments in sealed tanks or bags with very little oxygen.",
+  "Carbonic maceration is a version borrowed from winemaking: the tank is filled with carbon dioxide before the coffee ferments.",
+  "These coffees can taste very intense: tropical fruit, wine, even cinnamon. Labels are used loosely, so read them as a guide, not a promise.",
+  "Some coffees are fermented with added fruit or spices. They can be fun, but if you want to know what's in your cup, ask your roaster how it was made.",
+  "Whatever the method, the dried coffee rests, then the parchment is removed. The beans are sorted, graded and bagged as green coffee, ready for the roaster.",
+  "So what does this mean at the bar?",
+  "A washed coffee shows clarity and acidity, so it often shines as espresso or filter, black.",
+  "A natural brings fruit and body, and those berry and chocolate notes often stand up well in milk.",
+  "Same farm, same bean, different process: a different cup.",
+  "Now, the label tip I promised. On a specialty coffee bag, look for one word: the process.",
+  "If you like clean and bright coffee, choose washed. If you like fruity and sweet, choose natural. Somewhere in between? Try honey.",
+  "Quick recap. Processing removes the fruit and dries the seed. Washed: fruit off first, clean and bright. Natural: dried in the fruit, fruity and heavy. Honey: in between, sweet and round. And newer methods push flavour even further.",
+  "Your turn: check the bag of coffee you have at home. What process does it say? Tell me in the comments, and whether it tastes the way I described.",
+  "In the next episode, we're back behind the bar with another lesson. Follow and subscribe to my YouTube, Coffee Zone, so you don't miss it. See you behind the bar."
+ ],
+ "sources": {
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "LATTE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e10f80d4-20261009_073550.mp4",
+  "APRON": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/c9be917e-20261016_205352.mp4",
+  "SHOTA": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/bc8ee915-20261016_161053.mp4",
+  "SHOTB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/31a4ad22-20261016_161105.mp4",
+  "TASTE2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/ed207f49-20261016_161142.mp4",
+  "POURCUP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/4b45a498-20261214_200223.mp4",
+  "PICK": "/home/user/Coffeezone71/production/video14/photos/PICK.jpg",
+  "DRYMAN": "/home/user/Coffeezone71/production/video14/photos/DRYMAN.jpg",
+  "S_CHERRY": "/home/user/Coffeezone71/production/video16/stock/35034237.mp4",
+  "S_PULPER": "/home/user/Coffeezone71/production/video16/stock/35548152.mp4",
+  "S_TARP": "/home/user/Coffeezone71/production/video16/stock/35258742.mp4",
+  "S_PATIO": "/home/user/Coffeezone71/production/video16/stock/35156727.mp4",
+  "S_STICKY": "/home/user/Coffeezone71/production/video16/stock/35258743.mp4",
+  "S_PULPED": "/home/user/Coffeezone71/production/video16/stock/35548158.mp4",
+  "S_BEDS": "/home/user/Coffeezone71/production/video16/stock/17176547.mp4",
+  "S_GREEN": "/home/user/Coffeezone71/production/video16/stock/34971419.mp4",
+  "X_p_hook": "/home/user/Coffeezone71/production/video16/anims/p_hook.mp4",
+  "X_p_what": "/home/user/Coffeezone71/production/video16/anims/p_what.mp4",
+  "X_p_paths": "/home/user/Coffeezone71/production/video16/anims/p_paths.mp4",
+  "X_p_layers": "/home/user/Coffeezone71/production/video16/anims/p_layers.mp4",
+  "X_p_water": "/home/user/Coffeezone71/production/video16/anims/p_water.mp4",
+  "X_p_three": "/home/user/Coffeezone71/production/video16/anims/p_three.mp4",
+  "X_p_tank": "/home/user/Coffeezone71/production/video16/anims/p_tank.mp4",
+  "X_p_washed": "/home/user/Coffeezone71/production/video16/anims/p_washed.mp4",
+  "X_p_dark": "/home/user/Coffeezone71/production/video16/anims/p_dark.mp4",
+  "X_p_natural": "/home/user/Coffeezone71/production/video16/anims/p_natural.mp4",
+  "X_p_nohoney": "/home/user/Coffeezone71/production/video16/anims/p_nohoney.mp4",
+  "X_p_honeys": "/home/user/Coffeezone71/production/video16/anims/p_honeys.mp4",
+  "X_p_honey": "/home/user/Coffeezone71/production/video16/anims/p_honey.mp4",
+  "X_p_wethull": "/home/user/Coffeezone71/production/video16/anims/p_wethull.mp4",
+  "X_p_wetcard": "/home/user/Coffeezone71/production/video16/anims/p_wetcard.mp4",
+  "X_p_anaer": "/home/user/Coffeezone71/production/video16/anims/p_anaer.mp4",
+  "X_p_carbonic": "/home/user/Coffeezone71/production/video16/anims/p_carbonic.mp4",
+  "X_p_exp": "/home/user/Coffeezone71/production/video16/anims/p_exp.mp4",
+  "X_p_roaster": "/home/user/Coffeezone71/production/video16/anims/p_roaster.mp4",
+  "X_p_same": "/home/user/Coffeezone71/production/video16/anims/p_same.mp4",
+  "X_p_label": "/home/user/Coffeezone71/production/video16/anims/p_label.mp4",
+  "X_p_choose": "/home/user/Coffeezone71/production/video16/anims/p_choose.mp4",
+  "X_p_recap": "/home/user/Coffeezone71/production/video16/anims/p_recap.mp4"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Barista & barista trainer \u00b7 Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "COFFEE KNOWLEDGE",
+   "sub": "coffee processing, explained",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_cherry": {
+   "type": "lower_third",
+   "title": "THE COFFEE CHERRY",
+   "sub": "usually two seeds inside",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_pulp": {
+   "type": "lower_third",
+   "title": "WASHED \u00b7 PULPING",
+   "sub": "skin and pulp removed right after picking",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_parch": {
+   "type": "lower_third",
+   "title": "DRIED IN PARCHMENT",
+   "sub": "on patios or raised beds",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_nat": {
+   "type": "lower_third",
+   "title": "NATURAL (DRY PROCESS)",
+   "sub": "the whole cherry dried in the sun",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_honey": {
+   "type": "lower_third",
+   "title": "HONEY (PULPED NATURAL)",
+   "sub": "skin off \u00b7 sticky mucilage stays on",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_after": {
+   "type": "lower_third",
+   "title": "REST \u2192 HULL \u2192 SORT \u2192 GRADE",
+   "sub": "bagged as green coffee, ready for the roaster",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_wcup": {
+   "type": "lower_third",
+   "title": "WASHED \u2192 CLARITY",
+   "sub": "often shines black: espresso or filter",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_ncup": {
+   "type": "lower_third",
+   "title": "NATURAL \u2192 FRUIT & BODY",
+   "sub": "berry & chocolate notes stand up to milk",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_turn": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "what process is on your coffee bag?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "see you behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "X_p_hook",
+     0,
+     8.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_what",
+     0,
+     2.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_paths",
+     0,
+     10.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "APRON",
+     0,
+     3.6
+    ],
+    [
+     "POURCUP",
+     1,
+     5.0
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_CHERRY",
+     0,
+     3.0
+    ],
+    [
+     "PICK",
+     0,
+     3.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_cherry",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_layers",
+     0,
+     8.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_water",
+     0,
+     9.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_three",
+     0,
+     8.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_PULPER",
+     0,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_pulp",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_tank",
+     0,
+     9.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "DRYMAN",
+     0,
+     3.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_parch",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_washed",
+     0,
+     8.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_TARP",
+     0,
+     3.0
+    ],
+    [
+     "S_PATIO",
+     2,
+     2.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_nat",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_dark",
+     0,
+     6.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_natural",
+     0,
+     10.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_STICKY",
+     12,
+     3.5
+    ],
+    [
+     "S_PULPED",
+     0,
+     3.0
+    ]
+   ],
+   "overlays": [
+    [
+     "l_honey",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_nohoney",
+     0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_honeys",
+     0,
+     9.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_honey",
+     0,
+     5.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_wethull",
+     0,
+     7.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_wetcard",
+     0,
+     7.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_anaer",
+     0,
+     6.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_carbonic",
+     0,
+     6.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_exp",
+     0,
+     8.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_roaster",
+     0,
+     7.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_BEDS",
+     0,
+     4.0
+    ],
+    [
+     "S_GREEN",
+     0,
+     4.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_after",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TASTE2",
+     8,
+     1.5
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "SHOTB",
+     0,
+     3.0
+    ],
+    [
+     "SHOTA",
+     0,
+     2.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_wcup",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "POURCUP",
+     3,
+     5.0
+    ]
+   ],
+   "overlays": [
+    [
+     "l_ncup",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_same",
+     0,
+     4.1
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_label",
+     0,
+     5.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_choose",
+     0,
+     7.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_p_recap",
+     0,
+     15.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TASTE2",
+     8,
+     9.1
+    ]
+   ],
+   "overlays": [
+    [
+     "l_turn",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "LATTE",
+     58,
+     3.8
+    ],
+    [
+     "SUB",
+     0,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.3,
+     3.8
+    ],
+    [
+     "l_sub",
+     4.0,
+     null
+    ]
+   ]
+  }
+ ],
+ "section_ends": [
+  2,
+  3,
+  7,
+  11,
+  14,
+  18,
+  20,
+  24,
+  25,
+  29,
+  32
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone \u00b7 Coffee Knowledge"
+ },
+ "chapters": {
+  "0": "Same farm, different taste",
+  "3": "Intro",
+  "4": "What processing is",
+  "8": "Washed process",
+  "12": "Natural process",
+  "15": "Honey process",
+  "19": "Wet-hulled",
+  "21": "Anaerobic & experimental",
+  "25": "After drying",
+  "26": "What it means in the cup",
+  "30": "How to read the bag",
+  "32": "Recap & your turn"
+ }
+}

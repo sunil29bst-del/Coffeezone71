@@ -205,7 +205,7 @@ In YouTube Studio → Analytics, for the two newest videos, note: **views, click
 *21 Dec: Sunil's topic. Barista Academy. 5 rounds head to head + the 10-second hand-off. One sourced number (2015 latte-art price study). Voice from CapCut (`28b-…part1-3.txt`). ✅ Finished 21 Dec: 4:16 edit, thumbnail, SRT (section H of the package).*
 
 ### Video 16 · What Is Coffee Processing? Washed, Natural, Honey & More (package: `29-video16-coffee-processing-package.md`)
-*22 Dec: Sunil's topic. Coffee Knowledge. Full overview linking the washed, natural and wet-hulled videos; newer methods (anaerobic, carbonic maceration); how to read the process on a bag. Voice from CapCut (`29b-…part1-3.txt`). ⏳ Waiting for the voice files.*
+*22 Dec: Sunil's topic. Coffee Knowledge. Full overview linking the washed, natural and wet-hulled videos; newer methods (anaerobic, carbonic maceration); how to read the process on a bag. Voice from CapCut (`29b-…part1-3.txt`). ✅ Finished 22 Dec: 4:28, thumbnail, SRT, chapters (section H of the package).*
 
 ### Topics for Video 10 and February, from the keyword data
 - **Barista upgrades instant coffee:** how to make instant coffee (24.6k/mo, **+102%**), how to make coffee with nescafe (23.5k/mo, competition 14)

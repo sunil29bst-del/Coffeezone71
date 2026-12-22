@@ -150,7 +150,18 @@ You'll learn:
 🏷️ How to pick a coffee by its process
 
 ⏱️ CHAPTERS
-[from the edit]
+0:00 Same farm, different taste
+0:21 Intro
+0:29 What processing is
+1:02 Washed process
+1:28 Natural process
+1:51 Honey process
+2:17 Wet-hulled
+2:31 Anaerobic & experimental
+2:59 After drying
+3:08 What it means in the cup
+3:25 How to read the bag
+3:37 Recap & your turn
 
 💬 What process is on the coffee bag you have at home?
 
@@ -167,6 +178,7 @@ Instagram: https://www.instagram.com/barista.sunil
 📝 SOURCES & NOTES
 Moisture: green coffee is usually dried to about 10–12% (ICO guidance, via Perfect Daily Grind, 2017).
 Anaerobic & carbonic maceration: Daily Coffee News, "A guide to carbonic maceration and anaerobic fermentation in coffee" (2019).
+Stock footage (Pexels, free licence): Diego Castro Calderon (cherries, pulping, drying, green coffee), Ucundinamarca Virtual (raised drying bed).
 Times and flavours are typical, not rules: every farm, variety and climate is different.
 This is an independent educational channel. Not sponsored by or affiliated with any coffee company or brand.
 Narration in this video uses an AI-generated voice.
@@ -220,3 +232,10 @@ Left: Natural Process (Dry Method) · Right: What Does "Washed" Coffee Actually 
 
 ### Playlist
 Coffee Knowledge.
+
+## H. Finished edit (22 Dec)
+- **Video:** `production/video16/out/CoffeeZone_Video16_Coffee_Processing_Explained.mp4`, 4:28, 1920×1080, −15.1 LUFS, + English SRT + chapters.txt (chapters are already in the description above).
+- **Built from:** your 3 CapCut voice files (35 lines, aligned to the captions); 23 animations (`process_anims.py`: two-cup hook, the cherry cut open with its 6 layers, water 50 % → 10–12 %, the three paths, fermentation tank, flavour card for each method, natural cherries darkening, "no honey added" + yellow/red/black honey, Indonesia/Sumatra map, anaerobic and carbonic maceration tanks, co-ferment, bag label, pick-by-taste, recap table); your clips (apron, pours, shots, tasting, end pour + subscribe) and your Nepal photos (picking, drying parchment).
+- **Free stock (Pexels):** Diego Castro Calderon (cherries on the branch, pulping machine, natural drying on tarps and patio, pulped beans with mucilage, green coffee) and Ucundinamarca Virtual (raised drying bed). Credited in the description.
+- **Thumbnail:** `youtube-strategy/thumbnails/video16/` (cherries on the branch ↓ your Nepal photo of parchment drying, "PROCESSING / washed · natural · honey", your profile cut-out, COFFEE KNOWLEDGE badge).
+- **Upload settings:** Altered or synthetic content = Yes (AI voice). Made for kids = No.

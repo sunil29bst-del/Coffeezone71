@@ -3,7 +3,8 @@ a big word + question, Sunil's profile cut-out bottom-left, series badge top-lef
 coffee). Run:
 python3 thumbnail_versus.py <out_dir> <video_no> <top.jpg> x0,y0,x1 <TOPLABEL> <bottom.jpg> x0,y0,x1 <BOTLABEL> \
     <BIG WORD> <line2> <badge> [profile_cutout.png]
-Crops are fractions of the source (x0, y0, x1); the height follows the panel's 760x360 aspect."""
+Crops are fractions of the source (x0, y0, x1); the height follows the panel's 760x360 aspect.
+Set VS_TEXT to change the disc text (e.g. an arrow for a before/after pair)."""
 import sys, os
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance, ImageFilter
 import numpy as np
@@ -37,7 +38,7 @@ def label(s, x, y, col, tcol):
 label(TL, 1250, 300, AMBER, (20, 12, 6)); label(BL, 1250, 660, CREAM, (20, 12, 6))
 vx, vy = W - PW + 300, PH
 d.ellipse([vx - 56, vy - 56, vx + 56, vy + 56], fill=(0, 0, 0)); d.ellipse([vx - 48, vy - 48, vx + 48, vy + 48], fill=RED)
-d.text((vx, vy + 2), "VS", font=font(44), fill=(255, 255, 255), anchor="mm")
+d.text((vx, vy + 2), os.environ.get("VS_TEXT", "VS"), font=font(44), fill=(255, 255, 255), anchor="mm")
 if PROF:
     cut = Image.open(PROF).convert("RGBA"); cut = cut.crop(cut.getbbox())
     ch = 410; cut = cut.resize((int(cut.width * ch / cut.height), ch), Image.LANCZOS)
