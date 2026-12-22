@@ -1,0 +1,678 @@
+{
+ "name": "CoffeeZone_Video17_Coffee_Roast_Profiles_Explained",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Same green coffee, same farm, same machine. One cup tastes bright and fruity. The other tastes like dark chocolate and smoke.",
+  "The only difference is the roast profile: how the beans were heated, and for how long.",
+  "Today I'll explain roasting step by step. And at the end, I'll answer the biggest roast myth, and show you how to read the roast on a coffee bag.",
+  "I'm Sunil, a professional barista and barista trainer, and this is Coffee Zone. Welcome to Coffee Knowledge: coffee roast profiles, explained.",
+  "Green coffee is hard, it smells like grass, and it tastes nothing like coffee. Roasting is what creates the flavour we love.",
+  "Think of toasting bread. The heat and the time decide everything: pale and soft, golden and sweet, or dark and bitter.",
+  "People often mix up two words. The roast level is how far the roast goes: light, medium or dark. The roast profile is the path to get there.",
+  "Two roasts can end at the same colour and still taste different, because one was fast and hot, and the other was slow and gentle.",
+  "Roasters follow this on a graph called a roast curve: the bean temperature, minute by minute.",
+  "When the cold beans drop into the hot roaster, the temperature reading falls, then starts to climb again. That low point is called the turning point.",
+  "Stage one is drying. Water leaves the bean, and the colour changes from green to yellow. It smells like hay or fresh bread dough.",
+  "Stage two is browning. Sugars and proteins react, the same Maillard reaction that browns bread and steak, and later the sugars start to caramelise. Hundreds of aroma compounds are created here.",
+  "Then you hear it: first crack. Steam and gas build up inside, and the beans pop like popcorn. On most roasters this happens at around two hundred degrees Celsius.",
+  "Light roasts are finished soon after first crack.",
+  "Stage three is development: the time after first crack. A longer development usually means more sweetness and body, and less acidity.",
+  "Many roasters track this time as a share of the whole roast. It's a useful guide, but there's no single perfect number.",
+  "Keep going, and a second crack comes: quieter and faster, like crackling. Oils come to the surface. This is dark roast territory.",
+  "The speed matters too. Roasters call it rate of rise: how fast the temperature climbs.",
+  "Too fast, and the outside can scorch while the inside stays raw and sour. Too slow, or if the heat stalls, the coffee can taste flat and baked.",
+  "So how do the levels taste? Light roasts keep bright acidity and fruity, floral notes. You taste where the coffee came from.",
+  "Medium roasts are balanced: caramel, nuts and sweetness, with softer acidity.",
+  "Dark roasts taste of dark chocolate and smoke, with more bitterness and a heavy body. The roast flavour starts to cover the origin.",
+  "Roasting also changes the bean itself. It loses about twelve to twenty percent of its weight, mostly water, and it grows bigger and lighter.",
+  "Now the myth I promised. Is dark roast stronger in caffeine? Not really.",
+  "Gram for gram, light and dark roasts have about the same caffeine. If you measure with a scoop, a light roast can even have a little more, because its beans are denser.",
+  "Dark roast tastes stronger, but that's flavour, not caffeine.",
+  "You'll also see roasts made for espresso or for filter. Espresso roasts are often developed a little more for sweetness. Filter roasts are often lighter. An omni roast is made for both.",
+  "After roasting, beans release carbon dioxide. Very fresh beans can make bubbly, uneven shots, so many roasters suggest resting them for a few days before brewing.",
+  "At the bar, the roast changes how we brew. Lighter roasts are harder to extract, so they often need a finer grind or hotter water. Darker roasts extract easily, so they often need a coarser grind or cooler water.",
+  "At my bar, when a new roast arrives, we taste it first and adjust before serving it.",
+  "Here's how to read the roast on a bag. Look for the roast date, not just a best-before date. Then the roast level, whether it's for espresso or filter, and the tasting notes.",
+  "If you like fruity and bright, try a light roast. Sweet and balanced? Medium. Love chocolate and bold coffee with milk? Go darker.",
+  "Quick recap. Drying, browning, first crack, development, and maybe second crack. The level is how far you go; the profile is how you get there. And dark roast is not higher in caffeine.",
+  "Your turn: what roast is the coffee you drink every day, and why do you like it? Tell me in the comments.",
+  "In the next episode, we're back behind the bar with another lesson. Follow and subscribe to my YouTube, Coffee Zone, so you don't miss it. See you behind the bar."
+ ],
+ "sources": {
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "LATTE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e10f80d4-20261009_073550.mp4",
+  "APRON": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/c9be917e-20261016_205352.mp4",
+  "SHOTA": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/bc8ee915-20261016_161053.mp4",
+  "SHOTB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/31a4ad22-20261016_161105.mp4",
+  "TASTE2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/ed207f49-20261016_161142.mp4",
+  "POURCUP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/4b45a498-20261214_200223.mp4",
+  "S_GREEN": "/home/user/Coffeezone71/production/video17/stock/34971419.mp4",
+  "S_HOPPER": "/home/user/Coffeezone71/production/video17/stock/4498421.mp4",
+  "S_CHARGE": "/home/user/Coffeezone71/production/video17/stock/4821911.mp4",
+  "S_SCREEN": "/home/user/Coffeezone71/production/video17/stock/7174375.mp4",
+  "S_OPER": "/home/user/Coffeezone71/production/video17/stock/7174278.mp4",
+  "S_DRUM": "/home/user/Coffeezone71/production/video17/stock/6280333.mp4",
+  "S_STIR": "/home/user/Coffeezone71/production/video17/stock/4820118.mp4",
+  "S_WINDOW": "/home/user/Coffeezone71/production/video17/stock/6280328.mp4",
+  "S_DROP": "/home/user/Coffeezone71/production/video17/stock/4821685.mp4",
+  "S_DROP2": "/home/user/Coffeezone71/production/video17/stock/4820348.mp4",
+  "S_COOL": "/home/user/Coffeezone71/production/video17/stock/4927236.mp4",
+  "S_GLOW": "/home/user/Coffeezone71/production/video17/stock/26885213.mp4",
+  "S_DARK": "/home/user/Coffeezone71/production/video17/stock/20772454.mp4",
+  "S_HANDS": "/home/user/Coffeezone71/production/video17/stock/6280331.mp4",
+  "X_r_hook": "/home/user/Coffeezone71/production/video17/anims/r_hook.mp4",
+  "X_r_curves": "/home/user/Coffeezone71/production/video17/anims/r_curves.mp4",
+  "X_r_promise": "/home/user/Coffeezone71/production/video17/anims/r_promise.mp4",
+  "X_r_toast": "/home/user/Coffeezone71/production/video17/anims/r_toast.mp4",
+  "X_r_levelprof": "/home/user/Coffeezone71/production/video17/anims/r_levelprof.mp4",
+  "X_r_same": "/home/user/Coffeezone71/production/video17/anims/r_same.mp4",
+  "X_r_turning": "/home/user/Coffeezone71/production/video17/anims/r_turning.mp4",
+  "X_r_drying": "/home/user/Coffeezone71/production/video17/anims/r_drying.mp4",
+  "X_r_crack": "/home/user/Coffeezone71/production/video17/anims/r_crack.mp4",
+  "X_r_dev": "/home/user/Coffeezone71/production/video17/anims/r_dev.mp4",
+  "X_r_share": "/home/user/Coffeezone71/production/video17/anims/r_share.mp4",
+  "X_r_faults": "/home/user/Coffeezone71/production/video17/anims/r_faults.mp4",
+  "X_r_light": "/home/user/Coffeezone71/production/video17/anims/r_light.mp4",
+  "X_r_medium": "/home/user/Coffeezone71/production/video17/anims/r_medium.mp4",
+  "X_r_weight": "/home/user/Coffeezone71/production/video17/anims/r_weight.mp4",
+  "X_r_myth": "/home/user/Coffeezone71/production/video17/anims/r_myth.mp4",
+  "X_r_scales": "/home/user/Coffeezone71/production/video17/anims/r_scales.mp4",
+  "X_r_strong": "/home/user/Coffeezone71/production/video17/anims/r_strong.mp4",
+  "X_r_bags": "/home/user/Coffeezone71/production/video17/anims/r_bags.mp4",
+  "X_r_grind": "/home/user/Coffeezone71/production/video17/anims/r_grind.mp4",
+  "X_r_bag": "/home/user/Coffeezone71/production/video17/anims/r_bag.mp4",
+  "X_r_choose": "/home/user/Coffeezone71/production/video17/anims/r_choose.mp4",
+  "X_r_recap": "/home/user/Coffeezone71/production/video17/anims/r_recap.mp4"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Barista & barista trainer · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "COFFEE KNOWLEDGE",
+   "sub": "coffee roast profiles, explained",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_green": {
+   "type": "lower_third",
+   "title": "GREEN COFFEE",
+   "sub": "hard · grassy · no coffee aroma yet",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_curve": {
+   "type": "lower_third",
+   "title": "THE ROAST CURVE",
+   "sub": "bean temperature, minute by minute",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_brown": {
+   "type": "lower_third",
+   "title": "STAGE 2 · BROWNING",
+   "sub": "Maillard reaction → caramelisation",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_light": {
+   "type": "lower_third",
+   "title": "LIGHT ROAST",
+   "sub": "dropped soon after first crack",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_second": {
+   "type": "lower_third",
+   "title": "SECOND CRACK · around 225 °C",
+   "sub": "oils come to the surface",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_ror": {
+   "type": "lower_third",
+   "title": "RATE OF RISE",
+   "sub": "how fast the temperature climbs",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_dark": {
+   "type": "lower_third",
+   "title": "DARK ROAST",
+   "sub": "chocolate · smoke · bitterness · heavy body",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_rest": {
+   "type": "lower_third",
+   "title": "RESTING",
+   "sub": "fresh beans release CO₂ · often a few days",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_taste": {
+   "type": "lower_third",
+   "title": "AT MY BAR",
+   "sub": "taste a new roast first, then adjust",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_turn": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "what roast do you drink every day?",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "see you behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "X_r_hook",
+     0,
+     7.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_curves",
+     0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_promise",
+     0,
+     7.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "APRON",
+     0,
+     3.6
+    ],
+    [
+     "POURCUP",
+     1,
+     5.0
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_GREEN",
+     0,
+     3.2
+    ],
+    [
+     "S_HOPPER",
+     0,
+     3.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_green",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_toast",
+     0,
+     7.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_levelprof",
+     0,
+     8.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_same",
+     0,
+     6.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_SCREEN",
+     0,
+     4.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_curve",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_turning",
+     0,
+     7.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_drying",
+     0,
+     7.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_DRUM",
+     0,
+     5.0
+    ],
+    [
+     "S_STIR",
+     2,
+     4.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_brown",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_crack",
+     0,
+     9.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_DROP",
+     3,
+     2.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_light",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_dev",
+     0,
+     7.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_share",
+     0,
+     5.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_GLOW",
+     0,
+     4.2
+    ],
+    [
+     "S_DARK",
+     2,
+     4.0
+    ]
+   ],
+   "overlays": [
+    [
+     "l_second",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_SCREEN",
+     5.5,
+     5.0
+    ]
+   ],
+   "overlays": [
+    [
+     "l_ror",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_faults",
+     0,
+     9.0
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_light",
+     0,
+     6.8
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_medium",
+     0,
+     4.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_DARK",
+     10,
+     3.4
+    ],
+    [
+     "S_HANDS",
+     2,
+     3.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_dark",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_weight",
+     0,
+     7.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_myth",
+     0,
+     4.3
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_scales",
+     0,
+     8.4
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_strong",
+     0,
+     4.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_bags",
+     0,
+     10.2
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_DROP2",
+     0,
+     4.5
+    ],
+    [
+     "S_COOL",
+     0,
+     4.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_rest",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_grind",
+     0,
+     10.5
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TASTE2",
+     0,
+     4.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_taste",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_bag",
+     0,
+     8.7
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_choose",
+     0,
+     7.6
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_r_recap",
+     0,
+     12.9
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "TASTE2",
+     8,
+     5.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_turn",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "LATTE",
+     58,
+     3.8
+    ],
+    [
+     "SUB",
+     0,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.3,
+     3.8
+    ],
+    [
+     "l_sub",
+     4.0,
+     null
+    ]
+   ]
+  }
+ ],
+ "section_ends": [
+  2,
+  3,
+  5,
+  7,
+  9,
+  16,
+  18,
+  21,
+  22,
+  25,
+  26,
+  29,
+  31,
+  32
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Coffee Knowledge"
+ },
+ "chapters": {
+  "0": "Same bean, two tastes",
+  "3": "Intro",
+  "4": "What roasting does",
+  "6": "Roast level vs roast profile",
+  "8": "The roast curve",
+  "10": "Drying & browning",
+  "12": "First crack & development",
+  "16": "Second crack & rate of rise",
+  "19": "Light, medium, dark",
+  "22": "Weight & the caffeine myth",
+  "26": "Espresso, filter & resting",
+  "28": "Roast at the bar",
+  "30": "How to read the bag",
+  "32": "Recap & your turn"
+ }
+}

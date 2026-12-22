@@ -172,7 +172,20 @@ You'll learn:
 🏷️ How to read the roast on a coffee bag
 
 ⏱️ CHAPTERS
-[from the edit]
+0:00 Same bean, two tastes
+0:19 Intro
+0:27 What roasting does
+0:41 Roast level vs roast profile
+0:57 The roast curve
+1:09 Drying & browning
+1:26 First crack & development
+1:51 Second crack & rate of rise
+2:14 Light, medium, dark
+2:33 Weight & the caffeine myth
+2:58 Espresso, filter & resting
+3:17 Roast at the bar
+3:32 How to read the bag
+3:49 Recap & your turn
 
 💬 What roast do you drink every day, and why?
 
@@ -189,6 +202,8 @@ Roasting stages and roast graphs: Perfect Daily Grind (2017, 2019, 2020); Coffee
 First / second crack temperatures are approximate and depend on the roaster and its probe (Coffee Research Institute; American Chemical Society "Reactions").
 Development time: Scott Rao, Daily Coffee News (2014): a guide, not a guarantee.
 Caffeine by roast: America's Test Kitchen / Cook's Illustrated.
+Roast curves in the animations are illustrative, not a real roast log.
+Stock footage (Pexels, free licence): cottonbro studio, Olha Ruskykh, Antoni Shkraba, Anna Tarazevich, Diego Castro Calderon, Aswin R S, K.
 Flavours and brewing tips are typical, not rules: every coffee and roaster is different.
 This is an independent educational channel. Not sponsored by or affiliated with any coffee company or brand.
 Narration in this video uses an AI-generated voice.
@@ -239,3 +254,37 @@ Left: Understanding Coffee Roast Levels: A Beginner's Guide · Right: What Is Co
 
 ### Playlist
 Coffee Knowledge
+
+## H. Finished edit (22 Dec)
+- **Video:** `production/video17/out/CoffeeZone_Video17_Coffee_Roast_Profiles_Explained.mp4`, 4:34, 1920×1080, −15.1 LUFS, + English SRT + chapters.txt (chapters are already in the description above).
+- **Built from:**
+  - your 3 CapCut voice files (35 lines, aligned to the captions);
+  - 23 animations (`roast_anims.py`), listed below;
+  - your clips: apron, pour, tasting, end pour + subscribe.
+- **The 23 animations:**
+  - two-cup hook, two roast curves, the myth lock + bag;
+  - the toast analogy;
+  - level vs profile; same end colour by two paths;
+  - charge and turning point; drying beans going yellow; first crack with pops and the curve marker;
+  - development time shaded on the curve; "a guide, not a rule";
+  - too fast vs too slow;
+  - light and medium flavour cards;
+  - the weight-loss scales; the myth "NOT REALLY"; by weight vs by scoop; strong taste ≠ caffeine;
+  - espresso / filter / omni bags; lighter vs darker brewing;
+  - the bag label; pick by your taste; the recap.
+- **Accuracy:** every curve is labelled "illustrative curve". First crack is "≈ 200 °C, depends on the machine".
+- **Free stock (Pexels), all real roastery footage:**
+
+  | Photographer | Shots |
+  |---|---|
+  | Diego Castro Calderon | green beans |
+  | Antoni Shkraba | green beans in the hopper; roaster at the controls |
+  | Olha Ruskykh | drum with browning beans; dark beans in hand |
+  | cottonbro studio | beans stirring; beans dropping out of the drum |
+  | Anna Tarazevich | cooling tray |
+  | Aswin R S | glowing roasted beans |
+  | K | dark oily beans |
+
+  They are credited in the description.
+- **Thumbnail:** `youtube-strategy/thumbnails/video17/`. It shows green beans ↓ roasted beans, the text "ROAST PROFILES / light · medium · dark", your profile cut-out and the COFFEE KNOWLEDGE badge.
+- **Upload settings:** Altered or synthetic content = Yes (AI voice). Made for kids = No.

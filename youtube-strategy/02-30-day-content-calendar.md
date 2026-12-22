@@ -208,7 +208,7 @@ In YouTube Studio → Analytics, for the two newest videos, note: **views, click
 *22 Dec: Sunil's topic. Coffee Knowledge. Full overview linking the washed, natural and wet-hulled videos; newer methods (anaerobic, carbonic maceration); how to read the process on a bag. Voice from CapCut (`29b-…part1-3.txt`). ✅ Finished 22 Dec: 4:28, thumbnail, SRT, chapters (section H of the package).*
 
 ### Video 17 · Coffee Roast Profiles Explained: Light, Medium & Dark (package: `30-video17-roast-profiles-package.md`)
-*22 Dec: Sunil's topic. Coffee Knowledge. Goes deeper than the roast-levels video: level vs profile, roast curve, stages, first/second crack, rate of rise, caffeine myth, resting, dial-in by roast, reading the bag. Voice from CapCut (`30b-…part1-3.txt`). ⏳ Waiting for the voice files.*
+*22 Dec: Sunil's topic. Coffee Knowledge. Goes deeper than the roast-levels video: level vs profile, roast curve, stages, first/second crack, rate of rise, caffeine myth, resting, dial-in by roast, reading the bag. Voice from CapCut (`30b-…part1-3.txt`). ✅ Finished 22 Dec: 4:34, thumbnail, SRT, chapters (section H of the package).*
 
 ### Topics for Video 10 and February, from the keyword data
 - **Barista upgrades instant coffee:** how to make instant coffee (24.6k/mo, **+102%**), how to make coffee with nescafe (23.5k/mo, competition 14)
