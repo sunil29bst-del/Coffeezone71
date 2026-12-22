@@ -142,6 +142,18 @@ def arrow(d, x0, y0, x1, y1, a, col=AMBER, w=6):
     pts = [(x1, y1), (x1 - hl * math.cos(ang - 0.45), y1 - hl * math.sin(ang - 0.45)), (x1 - hl * math.cos(ang + 0.45), y1 - hl * math.sin(ang + 0.45))]
     d.polygon([tuple(P(*p)) for p in pts], fill=col + (int(255 * a),))
 
+def ambient(d, t):
+    """faint cherries and beans drifting up behind every scene, so no frame is an empty background"""
+    for i in range(9):
+        ph = (t * 0.035 + i * 0.113) % 1
+        x = 110 + (i * 233) % 1720 + 30 * math.sin(t * 0.6 + i); y = 1140 - ph * 1260
+        if i % 2: cherry(d, x, y, 22, 0.10, stem=False)
+        else: sbean(d, x, y, 24, 0.12)
+
+def dim_then(t, t_word, early=0.2):
+    """alpha: 0.35 from `early`, full from the word"""
+    return max(0.35 * ramp(t, early, 0.4), ramp(t, t_word, 0.35))
+
 # ---------------- scenes (index = voice line - 1) ----------------
 def sc_hook(d, t):  # V01
     L = 0
@@ -161,7 +173,7 @@ LANES = [("WASHED", BLUE), ("NATURAL", CHERRY), ("HONEY", HONEY)]
 def lanes(d, t, ts, subs=None, x0=420, y0=560):
     cherry(d, x0 - 200, y0, 110, ramp(t, 0.1, 0.4))
     for i, ((s, col), t0) in enumerate(zip(LANES, ts)):
-        a = ramp(t, t0, 0.4); y = y0 + (i - 1) * 230
+        a = dim_then(t, t0, 0.15 + 0.12 * i); y = y0 + (i - 1) * 230
         arrow(d, x0 - 60, y0, x0 + 260 * ease(a), y0 + (y - y0) * ease(a), a, col)
         if a <= 0: continue
         d.rounded_rectangle(P(x0 + 300, y - 70, x0 + 760, y + 70), radius=26 * S, fill=col + (int(60 * a),), outline=col + (int(255 * a),), width=4 * S)
@@ -257,7 +269,7 @@ def sc_nohoney(d, t):  # V17
 def sc_honeys(d, t):  # V18
     L = 17
     for i, (s, col, w) in enumerate((("YELLOW", (240, 205, 80), "yellow"), ("RED", (200, 80, 50), "red"), ("BLACK", (95, 55, 45), "black"))):
-        x = 480 + i * 480; a = ramp(t, at(L, w), 0.4)
+        x = 480 + i * 480; a = dim_then(t, at(L, w), 0.15 + 0.12 * i)
         sbean(d, x, 470, 110, a, col, 0.5 + 0.25 * i)
         text(d, (x, 680), s + " HONEY", 50, WHITE, "Black", anchor="mm", a=a)
     ka = ramp(t, at(L, "darker"), 0.5)
@@ -374,10 +386,9 @@ def sc_choose(d, t):  # V32
     heading(d, t, "PICK BY YOUR TASTE", 0.0)
     for i, (like, s, col, w) in enumerate((("Clean & bright", "WASHED", BLUE, "clean"), ("Fruity & sweet", "NATURAL", CHERRY, "fruity"),
                                            ("Somewhere in between", "HONEY", HONEY, "in between"))):
-        a = ramp(t, at(L, w), 0.4); y = 330 + i * 200
-        if a <= 0: continue
+        a = dim_then(t, at(L, w), 0.15 + 0.12 * i); y = 330 + i * 200; aw = ramp(t, at(L, w), 0.35)
         d.rounded_rectangle(P(300, y - 70, 1620, y + 70), radius=30 * S, fill=(36, 24, 16, int(235 * a)), outline=col + (int(255 * a),), width=4 * S)
-        text(d, (360, y), like, 56, WHITE, "Black", anchor="lm", a=a)
+        text(d, (360, y), like, 56, WHITE, "Black", anchor="lm", a=aw)
         text(d, (1080, y), "→", 60, AMBER, "Black", anchor="mm", a=a)
         text(d, (1560, y), s, 64, col, "Black", anchor="rm", a=a)
 
@@ -389,8 +400,7 @@ def sc_recap(d, t):  # V33
     rows = [("WASHED", "first", "clean & bright", BLUE, "Washed:"), ("NATURAL", "after drying", "fruity & heavy", CHERRY, "Natural:"),
             ("HONEY", "partly", "sweet & round", HONEY, "Honey:"), ("NEWER", "sealed tanks", "even further", PURPLE, "newer")]
     for i, (m, f, tt, col, w) in enumerate(rows):
-        ar = ramp(t, at(L, w), 0.4); y = 360 + i * 150
-        if ar <= 0: continue
+        ar = dim_then(t, at(L, w), 0.3 + 0.12 * i); y = 360 + i * 150
         d.rounded_rectangle(P(200, y - 60, 1720, y + 60), radius=24 * S, fill=col + (int(45 * ar),), outline=col + (int(255 * ar),), width=3 * S)
         text(d, (420, y), m, 52, col, "Black", anchor="mm", a=ar)
         text(d, (900, y), f, 46, WHITE, "Black", anchor="mm", a=ar)
@@ -405,6 +415,12 @@ SCENES = {
     "p_carbonic": (sc_carbonic, D(22)), "p_exp": (sc_exp, D(23)), "p_roaster": (sc_roaster, D(24)), "p_same": (sc_same, D(29)),
     "p_label": (sc_label, D(30)), "p_choose": (sc_choose, D(31)), "p_recap": (sc_recap, D(32)),
 }
+
+def _amb(fn):
+    def g(d, t):
+        ambient(d, t); fn(d, t)
+    return g
+SCENES = {k: (_amb(f), dur) for k, (f, dur) in SCENES.items()}
 
 def still(name, t, out):
     fn, _ = SCENES[name]; bg = ca.make_bg()

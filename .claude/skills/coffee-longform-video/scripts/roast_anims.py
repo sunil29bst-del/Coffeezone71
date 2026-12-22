@@ -125,6 +125,20 @@ def card(d, x0, y0, x1, y1, col, a):
     if a <= 0: return
     d.rounded_rectangle(P(x0, y0, x1, y1), radius=28 * S, fill=(34, 22, 14, int(235 * a)), outline=col + (int(255 * a),), width=4 * S)
 
+def ambient(d, t):
+    """faint beans drifting up behind every scene, so no frame is ever an empty background"""
+    for i in range(9):
+        ph = (t * 0.035 + i * 0.113) % 1
+        x = 110 + (i * 233) % 1720 + 30 * math.sin(t * 0.6 + i); y = 1140 - ph * 1260
+        rbean(d, x, y, 26 + (i % 3) * 8, 0.10 + 0.04 * (i % 2), (150, 100, 60), ang=(t * 12 + i * 40) % 360)
+
+def ghost(d, g, f, m1, col, a):
+    curve(d, g, f, 0, m1, mix(col, (40, 28, 20), 0.55), a * 0.6, w=4)
+
+def dim_then(t, t_word, early=0.2):
+    """alpha: 0.35 from `early`, full from the word"""
+    return max(0.35 * ramp(t, early, 0.4), ramp(t, t_word, 0.35))
+
 # ---------------- scenes (index = voice line - 1) ----------------
 def sc_hook(d, t):  # V01
     L = 0
@@ -141,6 +155,8 @@ def sc_curves(d, t):  # V02
     rbean(d, 250, 500, 90, ramp(t, 0.1, 0.4), C_GREEN)
     text(d, (250, 650), "GREEN BEAN", 40, C_GREEN, "Black", anchor="mm", a=ramp(t, 0.1, 0.4))
     graph(d, t, g, ramp(t, 0.2, 0.4))
+    ghost(d, g, lambda m: bt(m, 140, 3.4, 1.0), 7.0, AMBER, ramp(t, 0.3, 0.5)); ghost(d, g, lambda m: bt(m, 140, 6.0, 1.3), 12.5, RED, ramp(t, 0.3, 0.5))
+    text(d, (1170, 150), "SAME BEAN · TWO PATHS", 46, AMBER, "Black", anchor="mm", a=ramp(t, 0.2, 0.4))
     k1 = ramp(t, at(L, "roast profile"), 1.2); k2 = ramp(t, at(L, "heated"), 1.2)
     curve(d, g, lambda m: bt(m, 140, 3.4, 1.0), 0, 0.01 + 7.0 * k1, AMBER, ramp(t, at(L, "roast profile"), 0.2))
     curve(d, g, lambda m: bt(m, 140, 6.0, 1.3), 0, 0.01 + 12.5 * k2, RED, ramp(t, at(L, "heated"), 0.2))
@@ -150,13 +166,13 @@ def sc_curves(d, t):  # V02
 def sc_promise(d, t):  # V03
     L = 2
     chip(d, t, at(L, "step by step"), "ROASTING, STEP BY STEP", 120, AMBER, 46)
-    a = ramp(t, at(L, "myth"), 0.4)
+    a = max(ramp(t, 0.1, 0.4) * 0.8, ramp(t, at(L, "myth"), 0.4))
     card(d, 180, 280, 960, 920, RED, a)
     text(d, (570, 400), "THE BIGGEST MYTH", 46, RED, "Black", anchor="mm", a=a)
     text(d, (570, 520), "DARK ROAST =", 62, WHITE, "Black", anchor="mm", a=a)
     text(d, (570, 600), "MORE CAFFEINE?", 62, WHITE, "Black", anchor="mm", a=a)
     lock(d, 570, 860, a * 0.9)
-    pa.coffee_bag(d, t, 1440, 560, ramp(t, at(L, "bag"), 0.4), [("ROAST DATE", "?"), ("ROAST LEVEL", "?"), ("FOR", "?"), ("NOTES", "?")])
+    pa.coffee_bag(d, t, 1440, 560, ramp(t, 0.3, 0.4), [("ROAST DATE", "?"), ("ROAST LEVEL", "?"), ("FOR", "?"), ("NOTES", "?")])
 
 def sc_toast(d, t):  # V06
     L = 5
@@ -164,18 +180,18 @@ def sc_toast(d, t):  # V06
     pill(d, t, at(L, "time"), "TIME", 1160, 150, AMBER, 50)
     for i, (w, lab, k) in enumerate((("pale", "PALE & SOFT", 0.05), ("golden", "GOLDEN & SWEET", 0.45), ("dark", "DARK & BITTER", 0.95))):
         x = 480 + i * 480; a = ramp(t, at(L, w), 0.4)
-        toast(d, x, 560, 300, k, a)
+        toast(d, x, 560, 300, 0.05 + (k - 0.05) * ease(ramp(t, at(L, w), 0.8)), ramp(t, 0.1 + 0.12 * i, 0.4))
         text(d, (x, 830), lab, 46, WHITE, "Black", anchor="mm", a=a)
-    chip(d, t, at(L, "Think"), "like toasting bread", 960, CREAM, 42)
+    chip(d, t, 0.15, "like toasting bread", 960, CREAM, 42)
 
 def sc_levelprof(d, t):  # V07
     L = 6
-    a1 = ramp(t, at(L, "roast level"), 0.4); a2 = ramp(t, at(L, "roast profile"), 0.4)
+    a1 = dim_then(t, at(L, "roast level"), 0.1); a2 = dim_then(t, at(L, "roast profile"), 0.3)
     card(d, 120, 200, 920, 880, AMBER, a1); card(d, 1000, 200, 1800, 880, PURPLE, a2)
     text(d, (520, 290), "ROAST LEVEL", 62, AMBER, "Black", anchor="mm", a=a1)
     text(d, (520, 370), "how far it goes", 44, CREAM, "Bold", anchor="mm", a=a1)
     for i, (s, col) in enumerate(LEVELS):
-        w = ("light", "medium", "dark")[i]; ab = ramp(t, at(L, w), 0.4)
+        w = ("light", "medium", "dark")[i]; ab = dim_then(t, at(L, w), 0.3 + 0.1 * i)
         rbean(d, 300 + i * 220, 580, 70, ab, col, oily=i == 2)
         text(d, (300 + i * 220, 720), s, 38, WHITE, "Black", anchor="mm", a=ab)
     text(d, (1400, 290), "ROAST PROFILE", 62, PURPLE, "Black", anchor="mm", a=a2)
@@ -184,6 +200,7 @@ def sc_levelprof(d, t):  # V07
     if a2 > 0:
         d.line(P(g.x, g.y, g.x, g.y + g.h), fill=CREAM + (int(255 * a2),), width=3 * S)
         d.line(P(g.x, g.y + g.h, g.x + g.w, g.y + g.h), fill=CREAM + (int(255 * a2),), width=3 * S)
+        ghost(d, g, lambda m: bt(m, 140, 4.8, 1.2), 12, PURPLE, a2)
         k = ramp(t, at(L, "path"), 1.5)
         curve(d, g, lambda m: bt(m, 140, 4.8, 1.2), 0, 0.01 + 12 * k, PURPLE, a2, w=6)
         text(d, (g.x + g.w, g.y + g.h + 34), "heat + time", 30, GREY, "Bold", anchor="rm", a=a2)
@@ -194,6 +211,8 @@ def sc_same(d, t):  # V08
     graph(d, t, g, ramp(t, 0.1, 0.4))
     end = 205
     mf, ms = m_at(end, 140, 3.2, 1.0), m_at(end, 140, 6.0, 1.3)
+    ghost(d, g, lambda m: bt(m, 140, 3.2, 1.0), mf, RED, ramp(t, 0.3, 0.5)); ghost(d, g, lambda m: bt(m, 140, 6.0, 1.3), ms, BLUE, ramp(t, 0.3, 0.5))
+    text(d, (g.x + g.w / 2, 150), "SAME END COLOUR · TWO PATHS", 46, AMBER, "Black", anchor="mm", a=ramp(t, 0.2, 0.4))
     kf = ramp(t, at(L, "fast"), 1.0); ks = ramp(t, at(L, "slow"), 1.6)
     curve(d, g, lambda m: bt(m, 140, 3.2, 1.0), 0, 0.01 + mf * kf, RED, ramp(t, at(L, "fast"), 0.2))
     curve(d, g, lambda m: bt(m, 140, 6.0, 1.3), 0, 0.01 + ms * ks, BLUE, ramp(t, at(L, "slow"), 0.2))
@@ -209,6 +228,7 @@ def sc_turning(d, t):  # V10
     L = 9
     g = Graph(300, 200, 1300, 620, tmax=12)
     graph(d, t, g, ramp(t, 0.1, 0.4))
+    ghost(d, g, bt, 11.5, AMBER, ramp(t, 0.2, 0.5))
     k = ramp(t, at(L, "drop"), DUR[L] - at(L, "drop"))
     curve(d, g, bt, 0, 0.01 + 6 * k, AMBER, ramp(t, at(L, "drop"), 0.2))
     marker(d, t, at(L, "drop"), g, 0, 200, "CHARGE", CREAM, dx=40, dy=-40, sub="cold beans in")
@@ -274,7 +294,7 @@ def sc_dev(d, t):  # V15
 def sc_share(d, t):  # V16
     L = 15
     text(d, (CX(), 170), "DEVELOPMENT AS A SHARE OF THE ROAST", 52, AMBER, "Black", anchor="mm", a=ramp(t, 0.1, 0.4))
-    a = ramp(t, at(L, "share"), 0.6); x0, x1, y = 260, 1660, 420
+    a = ramp(t, 0.2, 1.0); x0, x1, y = 260, 1660, 420
     if a > 0:
         xs = x0 + (x1 - x0) * 0.78
         d.rounded_rectangle(P(x0, y - 60, x0 + (x1 - x0) * ease(a), y + 60), radius=20 * S, fill=C_TAN + (230,))
@@ -290,7 +310,7 @@ def sc_faults(d, t):  # V19
     for k, (x, col, title, w0, kk, tp, notes) in enumerate((
             (500, RED, "TOO FAST", "Too fast", 2.6, 0.9, [("burnt outside", "scorch"), ("raw & sour inside", "sour")]),
             (1420, BLUE, "TOO SLOW / STALLS", "Too slow", 9.0, 1.4, [("flat", "flat"), ("baked", "baked")]))):
-        a = ramp(t, at(L, w0), 0.4)
+        a = dim_then(t, at(L, w0), 0.1 + 0.2 * k)
         card(d, x - 420, 150, x + 420, 960, col, a)
         text(d, (x, 220), title, 54, col, "Black", anchor="mm", a=a)
         g = Graph(x - 330, 300, 660, 260, tmax=13)
@@ -312,20 +332,23 @@ def levels_scene(d, t, L, hi, chips, word_t0):
         on = i == hi; x = 560 + i * 400; a = ramp(t, 0.1 + 0.1 * i, 0.4) * (1 if on else 0.4)
         rbean(d, x, 260, 95 if on else 70, a, col, oily=i == 2)
         text(d, (x, 410), s, 52 if on else 40, AMBER if on else GREY, "Black", anchor="mm", a=a)
-    a = ramp(t, at(L, word_t0), 0.4)
+    a = ramp(t, 0.2, 0.4)
     card(d, 360, 480, 1560, 980, LEVELS[hi][1], a)
+    text(d, (960, 530), LEVELS[hi][0] + " ROAST TASTES…", 34, GREY, "Black", anchor="mm", a=a)
+    topcup(d, t, 590, 740, 125, 0.3)
+    rbean(d, 760, 860, 34, ramp(t, 0.5, 0.4), LEVELS[hi][1], oily=hi == 2)
     for i, (s, w) in enumerate(chips):
-        pill(d, t, at(L, w), s, 700 + (i % 2) * 520, 590 + (i // 2) * 130, AMBER if i < 2 else CREAM, 48)
+        pill(d, t, at(L, w), s, 1170, 600 + i * 95, AMBER if i < 2 else CREAM, 42)
 
 def sc_light(d, t):  # V20
     L = 19
     levels_scene(d, t, L, 0, [("BRIGHT ACIDITY", "acidity"), ("FRUITY", "fruity"), ("FLORAL", "floral"), ("TASTE THE ORIGIN", "came from")], "Light")
-    chip(d, t, at(L, "came from"), "you taste where the coffee came from", 920, GREEN, 40)
+    chip(d, t, at(L, "came from"), "you taste where the coffee came from", 1010, GREEN, 36)
 
 def sc_medium(d, t):  # V21
     L = 20
     levels_scene(d, t, L, 1, [("BALANCED", "balanced"), ("CARAMEL", "caramel"), ("NUTS", "nuts"), ("SWEETNESS", "sweetness")], "Medium")
-    chip(d, t, at(L, "softer"), "softer acidity", 920, GREEN, 42)
+    chip(d, t, at(L, "softer"), "softer acidity", 1010, GREEN, 36)
 
 def scale(d, x, y, a, lab, val, col, n, beancol, r=26):
     if a <= 0: return
@@ -408,7 +431,7 @@ def sc_bags(d, t):  # V27
     for i, (lab, sub, w, col, note) in enumerate((("ESPRESSO", "roast", "espresso", RED, "often developed a little more"),
                                                   ("FILTER", "roast", "filter", BLUE, "often lighter"),
                                                   ("OMNI", "roast", "omni", GREEN, "made for both"))):
-        x = 420 + i * 540; a = ramp(t, at(L, w), 0.4)
+        x = 420 + i * 540; a = dim_then(t, at(L, w), 0.1 + 0.15 * i)
         small_bag(d, x, 480, a, lab, sub, col)
         pill(d, t, at(L, w) + 0.6, note, x, 800, col, 36)
     pill(d, t, at(L, "sweetness"), "→ sweetness", 420, 900, AMBER, 36)
@@ -418,7 +441,7 @@ def sc_grind(d, t):  # V29
     heading(d, t, "THE ROAST CHANGES HOW WE BREW", 0.0)
     for k, (x, col, w0, title, rows) in enumerate(((520, C_LIGHT, "Lighter", "LIGHTER ROAST", [("harder to extract", "harder"), ("finer grind", "finer"), ("hotter water", "hotter")]),
                                                    (1400, C_DARK, "Darker", "DARKER ROAST", [("extracts easily", "easily"), ("coarser grind", "coarser"), ("cooler water", "cooler")]))):
-        a = ramp(t, at(L, w0), 0.4)
+        a = dim_then(t, at(L, w0), 0.1 + 0.2 * k)
         card(d, x - 400, 200, x + 400, 960, mix(col, (255, 255, 255), 0.3), a)
         rbean(d, x - 260, 320, 60, a, col, oily=k == 1)
         text(d, (x + 40, 320), title, 52, WHITE, "Black", anchor="mm", a=a)
@@ -441,10 +464,10 @@ def sc_choose(d, t):  # V32
     heading(d, t, "PICK BY YOUR TASTE", 0.0)
     for i, (like, s, col, w) in enumerate((("Fruity & bright", "LIGHT", C_LIGHT, "fruity"), ("Sweet & balanced", "MEDIUM", C_MED, "Sweet"),
                                            ("Chocolate, bold, with milk", "DARK", C_DARK, "chocolate"))):
-        a = ramp(t, at(L, w), 0.4); y = 330 + i * 200
-        if a <= 0: continue
+        a = dim_then(t, at(L, w), 0.15 + 0.12 * i); y = 330 + i * 200
+        aw = ramp(t, at(L, w), 0.35)
         d.rounded_rectangle(P(240, y - 70, 1680, y + 70), radius=30 * S, fill=(36, 24, 16, int(235 * a)), outline=AMBER + (int(255 * a),), width=4 * S)
-        text(d, (300, y), like, 54, WHITE, "Black", anchor="lm", a=a)
+        text(d, (300, y), like, 54, WHITE, "Black", anchor="lm", a=aw)
         text(d, (1170, y), "→", 60, AMBER, "Black", anchor="mm", a=a)
         rbean(d, 1290, y, 40, a, col, oily=i == 2)
         text(d, (1620, y), s, 60, AMBER, "Black", anchor="rm", a=a)
@@ -455,15 +478,13 @@ def sc_recap(d, t):  # V33
     items = [("DRYING", "Drying", C_YEL), ("BROWNING", "browning", C_TAN), ("FIRST CRACK", "first crack", RED),
              ("DEVELOPMENT", "development", C_MED), ("2ND CRACK?", "second crack", C_DARK)]
     for i, (s, w, col) in enumerate(items):
-        a = ramp(t, at(L, w), 0.35); x = 230 + i * 365
-        if a <= 0: continue
+        a = dim_then(t, at(L, w), 0.15 + 0.08 * i); x = 230 + i * 365
         d.rounded_rectangle(P(x - 165, 230, x + 165, 330), radius=20 * S, fill=col + (int(220 * a),))
         text(d, (x, 280), s, 34, (255, 255, 255) if i in (2, 3, 4) else (30, 18, 10), "Black", anchor="mm", a=a)
         if i: text(d, (x - 182, 280), "→", 40, AMBER, "Black", anchor="mm", a=a)
     for i, (k, v, w, col) in enumerate((("LEVEL", "how far you go", "level", AMBER), ("PROFILE", "how you get there", "profile", PURPLE),
                                          ("DARK ROAST", "not higher in caffeine", "caffeine", RED))):
-        a = ramp(t, at(L, w), 0.4); y = 480 + i * 160
-        if a <= 0: continue
+        a = dim_then(t, at(L, w), 0.4 + 0.1 * i); y = 480 + i * 160
         d.rounded_rectangle(P(300, y - 60, 1620, y + 60), radius=26 * S, fill=col + (int(45 * a),), outline=col + (int(255 * a),), width=3 * S)
         text(d, (360, y), k, 52, col, "Black", anchor="lm", a=a)
         text(d, (1560, y), v, 48, WHITE, "Black", anchor="rm", a=a)
@@ -477,6 +498,12 @@ SCENES = {
     "r_scales": (sc_scales, D(24)), "r_strong": (sc_strong, D(25)), "r_bags": (sc_bags, D(26)), "r_grind": (sc_grind, D(28)),
     "r_bag": (sc_bag, D(30)), "r_choose": (sc_choose, D(31)), "r_recap": (sc_recap, D(32)),
 }
+
+def _amb(fn):
+    def g(d, t):
+        ambient(d, t); fn(d, t)
+    return g
+SCENES = {k: (_amb(f), dur) for k, (f, dur) in SCENES.items()}
 
 def still(name, t, out):
     fn, _ = SCENES[name]; bg = ca.make_bg()

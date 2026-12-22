@@ -203,7 +203,7 @@ First / second crack temperatures are approximate and depend on the roaster and 
 Development time: Scott Rao, Daily Coffee News (2014): a guide, not a guarantee.
 Caffeine by roast: America's Test Kitchen / Cook's Illustrated.
 Roast curves in the animations are illustrative, not a real roast log.
-Stock footage (Pexels, free licence): cottonbro studio, Olha Ruskykh, Antoni Shkraba, Anna Tarazevich, Diego Castro Calderon, Aswin R S, K.
+Stock footage (Pexels, free licence): cottonbro studio, Olha Ruskykh, Antoni Shkraba, Anna Tarazevich, Diego Castro Calderon, Aswin R S, K, Michael Burrows.
 Flavours and brewing tips are typical, not rules: every coffee and roaster is different.
 This is an independent educational channel. Not sponsored by or affiliated with any coffee company or brand.
 Narration in this video uses an AI-generated voice.
@@ -287,4 +287,9 @@ Coffee Knowledge
 
   They are credited in the description.
 - **Thumbnail:** `youtube-strategy/thumbnails/video17/`. It shows green beans ↓ roasted beans, the text "ROAST PROFILES / light · medium · dark", your profile cut-out and the COFFEE KNOWLEDGE badge.
+- **Revision (22 Dec, your feedback):**
+  - The hook now cuts real footage on the exact words: green beans → a farmer with cherries (Michael Burrows) → the roastery.
+  - The turning-point line opens on beans being poured into the roaster.
+  - Every animation shows its layout from the first frame, with drifting beans behind it, so no screen sits empty.
+  - The dark-roast clip is now a brighter shot.
 - **Upload settings:** Altered or synthetic content = Yes (AI voice). Made for kids = No.
