@@ -206,7 +206,7 @@ Each line is one voice paragraph and one shot. Animations are drawn by the edito
 The text goes into CapCut TTS from three plain-text files, with paragraphs separated by blank lines:
 - `31b-video18-capcut-part1.txt` (V01–V12)
 - `31b-video18-capcut-part2.txt` (V13–V24)
-- `31b-video18-capcut-part3.txt` (V25–V35)
+- `31b-video18-capcut-part3.txt` (V25–V36)
 
 Use the same voice as Videos 15–17. Export each part as an mp4 (black video with captions burned in) and send me all three.
 
@@ -307,7 +307,18 @@ You'll learn:
 ✂️ Pruning and stumping: how a tree stays young
 
 ⏱️ CHAPTERS
-(final chapters come from the edit)
+0:00 Every bean is a seed
+0:22 Intro
+0:32 The seed & the peaberry
+1:00 Germination: soldier & butterfly
+1:21 Nursery & planting
+1:48 The first years
+1:57 First flowers & pollination
+2:17 Cherries & ripening
+2:38 Harvest
+3:05 Pruning & stumping
+3:35 One branch, every stage
+3:50 Recap & your turn
 
 💬 Before watching, how long did you think a coffee tree takes to give its first harvest?
 
@@ -323,7 +334,7 @@ Instagram: https://www.instagram.com/barista.sunil
 Times are typical ranges; climate, altitude and variety change them.
 National Coffee Association (What is coffee; 10 steps from seed to cup); FAO, Arabica coffee manual (nursery and pruning chapters); CIRAD, Coffee: plant and uses; Perfect Daily Grind, Get to know the coffee plant (2018); World Bank (2021) on coffee tree stumping.
 Voice-over is AI-generated (CapCut text-to-speech). Animations are illustrative.
-Stock footage: Pexels (photographer credits added after the edit).
+Stock footage from Pexels: Ucundinamarca Virtual, Panya Niyomtham, FRANK MERIÑO, Diego Castro Calderon, Nadia Vasil'eva, Mario Spencer, eko budiutomo, Michael Burrows, khanhhoangminh. Farm photos: Coffee Zone (Nepal).
 Not sponsored or affiliated with any brand.
 
 #coffee #coffeetree #barista
@@ -368,3 +379,36 @@ Coffee Knowledge.
 
 ### Upload settings
 Altered or synthetic content = Yes (AI voice). Made for kids = No.
+
+## H. Finished edit (24 Dec)
+- **Video:** `production/video18/out/CoffeeZone_Video18_Coffee_Tree_Life_Cycle.mp4`. It runs 4:33 with the sound at −15 LUFS. It has 28 animations, real coffee-farm footage and your bar clips.
+- **Subtitles:** `CoffeeZone_Video18_Coffee_Tree_Life_Cycle_subtitles_EN.srt`. **Thumbnail:** `thumbnails/video18/` (SEEDLING ↓ HARVEST, "SEED TO TREE").
+- **Chapters:**
+```
+0:00 Every bean is a seed
+0:22 Intro
+0:32 The seed & the peaberry
+1:00 Germination: soldier & butterfly
+1:21 Nursery & planting
+1:48 The first years
+1:57 First flowers & pollination
+2:17 Cherries & ripening
+2:38 Harvest
+3:05 Pruning & stumping
+3:35 One branch, every stage
+3:50 Recap & your turn
+```
+- **The last line (next-episode tease)** was missing from the CapCut part 3 file. Its audio comes from Video 17's closing line, in the same voice and with the same words. The part 3 file now includes it.
+- **Stock credits (Pexels):**
+  - Ucundinamarca Virtual (parchment)
+  - Panya Niyomtham (nursery)
+  - FRANK MERIÑO (seedling bags, nursery rows)
+  - Diego Castro Calderon (wet coffee plants, branch with green and red cherries, cherry colours)
+  - Nadia Vasil'eva (rain drops)
+  - Mario Spencer (coffee buds, coffee flower, green cherries)
+  - eko budiutomo (ripe cherries)
+  - Michael Burrows (picking)
+  - khanhhoangminh (basket of cherries)
+  - Video 16 hand-picking clip by Diego Castro Calderon
+- **Nepal photo:** BUCKET (yours).
+- **Upload settings:** Altered or synthetic content = Yes (AI voice). Made for kids = No.

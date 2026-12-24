@@ -1,0 +1,826 @@
+{
+ "name": "CoffeeZone_Video18_Coffee_Tree_Life_Cycle",
+ "out_dir": "out",
+ "work_dir": "work",
+ "voice_dir": "voiceover/lines",
+ "captions": [
+  "Every coffee bean you grind is a seed. Plant one, and you'll usually wait three to four years before that plant gives a real harvest.",
+  "In those years, one small seed becomes a tree that can keep giving coffee for decades.",
+  "Today I'll take you through the full life cycle of a coffee tree, from seed to harvest. And at the end, I'll show you why one branch can carry flowers, green cherries and red cherries at the same time, and what that means for your cup.",
+  "I'm Sunil, a professional barista and barista trainer, and this is Coffee Zone. Welcome to Coffee Knowledge: the coffee tree life cycle, from seed to tree.",
+  "First, the seed. Inside every coffee cherry there are usually two seeds, sitting face to face. That's why one side of a coffee bean is flat.",
+  "Sometimes only one round seed grows inside the cherry. That is called a peaberry.",
+  "Farmers don't plant roasted beans, and they don't plant the green beans we buy either. They plant fresh seed, still in its parchment skin, taken from strong, healthy trees.",
+  "Coffee seed loses its strength quickly, often within a few months, so fresh seed really matters.",
+  "The seeds go into moist sand or soil in a shaded seedbed. After about three to six weeks, a small root pushes out and grows down.",
+  "Then a thin stem stands up, carrying the old seed on top like a little helmet. Farmers call this the soldier stage.",
+  "Next, the seed shell falls away and two round first leaves open, like wings. This is the butterfly stage.",
+  "Now the seedlings move into small bags of soil in a nursery, usually under shade, where they're watered and protected.",
+  "They stay there for many months, often six months to a year, until they have a few pairs of strong leaves and are ready for the farm.",
+  "Planting usually happens at the start of the rainy season, so the young roots get water while they settle in.",
+  "Many farms grow coffee under shade trees, which protect the plants from strong sun. In the wild, a coffee tree can grow several metres tall, but farmers keep it low, so pickers can reach the cherries.",
+  "For the next few years, the young tree mostly grows roots, branches and leaves. There's no harvest yet: just patience, weeding and care.",
+  "After about three years, the tree is ready to flower. Often a good rain after a dry spell wakes up the buds, and they open together.",
+  "The flowers are small, white, and smell a lot like jasmine. A whole hillside can turn white, but the flowers only last a few days.",
+  "Arabica flowers can pollinate themselves. Robusta needs pollen from another plant, carried by wind and insects.",
+  "Where each flower was, a small green cherry starts to grow.",
+  "For arabica, the cherry takes around six to nine months to ripen. Robusta usually takes longer.",
+  "As it ripens, the cherry turns from green to yellow, and then to deep red. Some varieties ripen yellow or orange instead.",
+  "A ripe cherry is sweet. The thin fruit around the seeds is full of sugar.",
+  "The first small harvest usually comes around year three or four. Many regions have one main harvest a year; some have two.",
+  "Careful farms pick by hand, choosing only the ripe red cherries, and come back to the same trees again and again over several weeks.",
+  "Other farms strip the whole branch at once, or use machines on flat land. It's faster, but it mixes ripe and unripe cherries.",
+  "After picking, the cherries go to processing: washed, natural or honey. I explained all of that in my coffee processing video.",
+  "With good care, a coffee tree keeps producing for many years. Every season, the cycle repeats: rain, flowers, cherries, harvest.",
+  "But old branches slowly give less fruit. So farmers prune them, and some trees are cut back hard, close to the ground.",
+  "That's called stumping. New shoots grow from the stump, and after a couple of years the tree is young and productive again. Many farms do this one section at a time, so they never lose the whole crop at once.",
+  "When a tree gets too old or sick, it's replaced with a new seedling, and the life cycle starts again from a seed.",
+  "Now, the branch I promised. A tree can flower more than once after different rains, so one branch can hold flowers, green cherries and red cherries at the same time.",
+  "That's why careful picking matters. Unripe cherries in the batch can bring sour, grassy flavours into your cup.",
+  "So, the life cycle: seed, soldier, butterfly, nursery, planting, first flowers, cherries, harvest, and pruning to keep the tree young.",
+  "Your turn. Before this video, how long did you think a coffee tree takes to give its first harvest? Tell me in the comments.",
+  "In the next episode, we're back behind the bar with another lesson. Follow and subscribe to my YouTube, Coffee Zone, so you don't miss it. See you behind the bar."
+ ],
+ "sources": {
+  "APRON": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/c9be917e-20261016_205352.mp4",
+  "POURCUP": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/4b45a498-20261214_200223.mp4",
+  "TASTE2": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/ed207f49-20261016_161142.mp4",
+  "LATTE": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/e10f80d4-20261009_073550.mp4",
+  "SUB": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/92efc577-lv_7493894308035169589_20261103171903.mp4",
+  "P3": "/root/.claude/uploads/8bfbf637-501a-5165-b07b-d0f9d9bf48a7/f83e7528-image.jpg",
+  "S_PARCH": "/home/user/Coffeezone71/production/video18/stock/17188173.mp4",
+  "S_NURSERY": "/home/user/Coffeezone71/production/video18/stock/34498136.mp4",
+  "S_BAGS": "/home/user/Coffeezone71/production/video18/stock/11256647.mp4",
+  "S_ROWS": "/home/user/Coffeezone71/production/video18/stock/8467929.mp4",
+  "S_RAINLEAF": "/home/user/Coffeezone71/production/video18/stock/27638494.mp4",
+  "S_DROPS": "/home/user/Coffeezone71/production/video18/stock/5062382.mp4",
+  "S_SHADE": "/home/user/Coffeezone71/production/video18/stock/40560791.mp4",
+  "S_BUDS": "/home/user/Coffeezone71/production/video18/stock/33516242.mp4",
+  "S_FLOWER": "/home/user/Coffeezone71/production/video18/stock/33516243.mp4",
+  "S_GREEN": "/home/user/Coffeezone71/production/video18/stock/33516244.mp4",
+  "S_COLOURS": "/home/user/Coffeezone71/production/video18/stock/35034237.mp4",
+  "S_RIPE": "/home/user/Coffeezone71/production/video18/stock/30690821.mp4",
+  "S_PICK": "/home/user/Coffeezone71/production/video18/stock/35048079.mp4",
+  "S_PICK2": "/home/user/Coffeezone71/production/video18/stock/7118139.mp4",
+  "S_BASKET": "/home/user/Coffeezone71/production/video18/stock/10692778.mp4",
+  "N_BUCKET": "/home/user/Coffeezone71/production/video14/photos/BUCKET.jpg",
+  "X_t_branch": "/home/user/Coffeezone71/production/video18/anims/t_branch.mp4",
+  "X_t_butterfly": "/home/user/Coffeezone71/production/video18/anims/t_butterfly.mp4",
+  "X_t_colours": "/home/user/Coffeezone71/production/video18/anims/t_colours.mp4",
+  "X_t_decades": "/home/user/Coffeezone71/production/video18/anims/t_decades.mp4",
+  "X_t_flowers": "/home/user/Coffeezone71/production/video18/anims/t_flowers.mp4",
+  "X_t_fresh": "/home/user/Coffeezone71/production/video18/anims/t_fresh.mp4",
+  "X_t_harvests": "/home/user/Coffeezone71/production/video18/anims/t_harvests.mp4",
+  "X_t_height": "/home/user/Coffeezone71/production/video18/anims/t_height.mp4",
+  "X_t_hook": "/home/user/Coffeezone71/production/video18/anims/t_hook.mp4",
+  "X_t_loop": "/home/user/Coffeezone71/production/video18/anims/t_loop.mp4",
+  "X_t_months": "/home/user/Coffeezone71/production/video18/anims/t_months.mp4",
+  "X_t_peaberry": "/home/user/Coffeezone71/production/video18/anims/t_peaberry.mp4",
+  "X_t_pollen": "/home/user/Coffeezone71/production/video18/anims/t_pollen.mp4",
+  "X_t_process": "/home/user/Coffeezone71/production/video18/anims/t_process.mp4",
+  "X_t_promise": "/home/user/Coffeezone71/production/video18/anims/t_promise.mp4",
+  "X_t_prune": "/home/user/Coffeezone71/production/video18/anims/t_prune.mp4",
+  "X_t_recap": "/home/user/Coffeezone71/production/video18/anims/t_recap.mp4",
+  "X_t_replant": "/home/user/Coffeezone71/production/video18/anims/t_replant.mp4",
+  "X_t_ripen": "/home/user/Coffeezone71/production/video18/anims/t_ripen.mp4",
+  "X_t_root": "/home/user/Coffeezone71/production/video18/anims/t_root.mp4",
+  "X_t_soldier": "/home/user/Coffeezone71/production/video18/anims/t_soldier.mp4",
+  "X_t_strip": "/home/user/Coffeezone71/production/video18/anims/t_strip.mp4",
+  "X_t_stump": "/home/user/Coffeezone71/production/video18/anims/t_stump.mp4",
+  "X_t_sweet": "/home/user/Coffeezone71/production/video18/anims/t_sweet.mp4",
+  "X_t_twoseeds": "/home/user/Coffeezone71/production/video18/anims/t_twoseeds.mp4",
+  "X_t_unripe": "/home/user/Coffeezone71/production/video18/anims/t_unripe.mp4",
+  "X_t_whichseed": "/home/user/Coffeezone71/production/video18/anims/t_whichseed.mp4",
+  "X_t_years": "/home/user/Coffeezone71/production/video18/anims/t_years.mp4"
+ },
+ "overlays": {
+  "t_name": {
+   "type": "lower_third",
+   "title": "SUNIL",
+   "sub": "Barista & barista trainer · Coffee Zone",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "t_ep": {
+   "type": "lower_third",
+   "title": "COFFEE KNOWLEDGE",
+   "sub": "the coffee tree life cycle, seed to harvest",
+   "color": "amber",
+   "pos": "top"
+  },
+  "l_next": {
+   "type": "lower_third",
+   "title": "NEXT EPISODE",
+   "sub": "back behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_sub": {
+   "type": "lower_third",
+   "title": "SUBSCRIBE",
+   "sub": "see you behind the bar",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_seed": {
+   "type": "lower_third",
+   "title": "EVERY BEAN IS A SEED",
+   "sub": "coffee seed in its parchment skin",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_nursery": {
+   "type": "lower_third",
+   "title": "NURSERY",
+   "sub": "seedlings in small bags, under shade",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_plant": {
+   "type": "lower_third",
+   "title": "PLANTING",
+   "sub": "at the start of the rainy season",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_shade": {
+   "type": "lower_third",
+   "title": "SHADE TREES",
+   "sub": "protect young coffee from strong sun",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_flower3": {
+   "type": "lower_third",
+   "title": "AFTER ABOUT 3 YEARS",
+   "sub": "the tree is ready to flower",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_rain": {
+   "type": "lower_third",
+   "title": "RAIN AFTER A DRY SPELL",
+   "sub": "wakes up the flower buds",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_flower": {
+   "type": "lower_third",
+   "title": "COFFEE FLOWER",
+   "sub": "small · white · jasmine-like scent",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_green": {
+   "type": "lower_third",
+   "title": "GREEN CHERRY",
+   "sub": "grows where each flower was",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_colours": {
+   "type": "lower_third",
+   "title": "GREEN → YELLOW → RED",
+   "sub": "cherries ripen at different speeds",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_ripe": {
+   "type": "lower_third",
+   "title": "RIPE CHERRY",
+   "sub": "sweet fruit around the seeds",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_select": {
+   "type": "lower_third",
+   "title": "SELECTIVE HAND PICKING",
+   "sub": "only ripe red cherries · several passes",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_mixed": {
+   "type": "lower_third",
+   "title": "MIXED RIPENESS",
+   "sub": "ripe and unripe cherries together",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_proc": {
+   "type": "lower_third",
+   "title": "AFTER PICKING",
+   "sub": "the cherries go to processing",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_real": {
+   "type": "lower_third",
+   "title": "A REAL BRANCH",
+   "sub": "green and red cherries at the same time",
+   "color": "amber",
+   "pos": "bl"
+  },
+  "l_turn": {
+   "type": "lower_third",
+   "title": "YOUR TURN",
+   "sub": "how long until a coffee tree's first harvest?",
+   "color": "amber",
+   "pos": "bl"
+  }
+ },
+ "segments": [
+  {
+   "clips": [
+    [
+     "S_PARCH",
+     0,
+     2.1
+    ],
+    [
+     "X_t_hook",
+     2.1,
+     4.8
+    ]
+   ],
+   "overlays": [
+    [
+     "l_seed",
+     0.1,
+     2.103233082706767
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_t_decades",
+     0,
+     4.6
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_promise",
+     0,
+     11.5
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "APRON",
+     0,
+     3.6
+    ],
+    [
+     "POURCUP",
+     1,
+     5.0
+    ]
+   ],
+   "overlays": [
+    [
+     "t_name",
+     0.3,
+     null
+    ],
+    [
+     "t_ep",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_t_twoseeds",
+     0,
+     8.4
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_peaberry",
+     0,
+     4.7
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_whichseed",
+     0,
+     8.9
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_fresh",
+     0,
+     5.8
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_root",
+     0,
+     7.5
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_soldier",
+     0,
+     6.5
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_butterfly",
+     0,
+     7.6
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "S_NURSERY",
+     2,
+     3.0
+    ],
+    [
+     "S_BAGS",
+     0,
+     2.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_nursery",
+     0.2,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_ROWS",
+     0,
+     1.3
+    ],
+    [
+     "X_t_months",
+     1.3,
+     4.8
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "S_BAGS",
+     4,
+     2.6
+    ],
+    [
+     "S_RAINLEAF",
+     0,
+     2.2
+    ]
+   ],
+   "overlays": [
+    [
+     "l_plant",
+     0.2,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_SHADE",
+     20,
+     4.4
+    ],
+    [
+     "X_t_height",
+     4.4,
+     6.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_shade",
+     0.2,
+     4.3953999999999995
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_t_years",
+     0,
+     8.4
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "S_BUDS",
+     0,
+     2.81
+    ],
+    [
+     "S_DROPS",
+     0.2,
+     1.71
+    ],
+    [
+     "S_BUDS",
+     3.5,
+     2.08
+    ]
+   ],
+   "overlays": [
+    [
+     "l_flower3",
+     0.1,
+     2.815
+    ],
+    [
+     "l_rain",
+     2.815,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_FLOWER",
+     3,
+     3.37
+    ],
+    [
+     "X_t_flowers",
+     3.37,
+     3.73
+    ]
+   ],
+   "overlays": [
+    [
+     "l_flower",
+     0.1,
+     3.3746153846153844
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_t_pollen",
+     0,
+     7.0
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "S_GREEN",
+     0,
+     3.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_green",
+     0.2,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_t_ripen",
+     0,
+     5.2
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "S_COLOURS",
+     0,
+     4.46
+    ],
+    [
+     "X_t_colours",
+     4.46,
+     2.64
+    ]
+   ],
+   "overlays": [
+    [
+     "l_colours",
+     0.2,
+     4.458677685950414
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "S_RIPE",
+     0,
+     1.57
+    ],
+    [
+     "X_t_sweet",
+     1.57,
+     3.33
+    ]
+   ],
+   "overlays": [
+    [
+     "l_ripe",
+     0.1,
+     1.5650684931506849
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_t_harvests",
+     0,
+     6.0
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "S_PICK",
+     2,
+     3.6
+    ],
+    [
+     "S_PICK2",
+     2,
+     3.4
+    ]
+   ],
+   "overlays": [
+    [
+     "l_select",
+     0.2,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_t_strip",
+     0,
+     5.18
+    ],
+    [
+     "S_BASKET",
+     0,
+     1.72
+    ]
+   ],
+   "overlays": [
+    [
+     "l_mixed",
+     5.18312,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "N_BUCKET",
+     0,
+     2.56
+    ],
+    [
+     "X_t_process",
+     2.56,
+     4.64
+    ]
+   ],
+   "overlays": [
+    [
+     "l_proc",
+     0.1,
+     2.5573015873015876
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_t_loop",
+     0,
+     8.1
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_prune",
+     0,
+     6.3
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_stump",
+     0,
+     10.0
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_replant",
+     0,
+     5.7
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_branch",
+     0,
+     7.0
+    ],
+    [
+     "S_SHADE",
+     0,
+     1.5
+    ]
+   ],
+   "overlays": [
+    [
+     "l_real",
+     7.0,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "X_t_unripe",
+     0,
+     5
+    ],
+    [
+     "TASTE2",
+     0,
+     1.9
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "X_t_recap",
+     0,
+     8.4
+    ]
+   ],
+   "overlays": []
+  },
+  {
+   "clips": [
+    [
+     "TASTE2",
+     8,
+     6.6
+    ]
+   ],
+   "overlays": [
+    [
+     "l_turn",
+     0.3,
+     null
+    ]
+   ]
+  },
+  {
+   "clips": [
+    [
+     "LATTE",
+     58,
+     3.8
+    ],
+    [
+     "SUB",
+     0,
+     4.3
+    ]
+   ],
+   "overlays": [
+    [
+     "l_next",
+     0.3,
+     3.8
+    ],
+    [
+     "l_sub",
+     4.0,
+     null
+    ]
+   ]
+  }
+ ],
+ "section_ends": [
+  2,
+  3,
+  7,
+  10,
+  14,
+  15,
+  18,
+  22,
+  26,
+  30,
+  32
+ ],
+ "gap": 0.3,
+ "section_gap": 0.9,
+ "lead": 0.25,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "end_screen": {
+  "source": "P3",
+  "seconds": 20,
+  "sub": "Coffee Zone · Coffee Knowledge"
+ },
+ "chapters": {
+  "0": "Every bean is a seed",
+  "3": "Intro",
+  "4": "The seed & the peaberry",
+  "8": "Germination: soldier & butterfly",
+  "11": "Nursery & planting",
+  "15": "The first years",
+  "16": "First flowers & pollination",
+  "19": "Cherries & ripening",
+  "23": "Harvest",
+  "27": "Pruning & stumping",
+  "31": "One branch, every stage",
+  "33": "Recap & your turn"
+ }
+}
