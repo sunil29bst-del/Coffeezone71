@@ -210,6 +210,9 @@ In YouTube Studio → Analytics, for the two newest videos, note: **views, click
 ### Video 17 · Coffee Roast Profiles Explained: Light, Medium & Dark (package: `30-video17-roast-profiles-package.md`)
 *22 Dec: Sunil's topic. Coffee Knowledge. Goes deeper than the roast-levels video: level vs profile, roast curve, stages, first/second crack, rate of rise, caffeine myth, resting, dial-in by roast, reading the bag. Voice from CapCut (`30b-…part1-3.txt`). ✅ Finished 22 Dec: 4:34, thumbnail, SRT, chapters (section H of the package).*
 
+### Video 18 · Coffee Tree Life Cycle: From Seed to Harvest (package: `31-video18-coffee-tree-life-cycle-package.md`)
+*24 Dec: Sunil's topic. Coffee Knowledge. Seed (peaberry), germination, soldier/butterfly stages, nursery, planting, first flowers, pollination, ripening, harvest, pruning/stumping. Open loop: one branch with flowers and red cherries together. Voice from CapCut (`31b-…part1-3.txt`). ⏳ Waiting for the voice files.*
+
 ### Topics for Video 10 and February, from the keyword data
 - **Barista upgrades instant coffee:** how to make instant coffee (24.6k/mo, **+102%**), how to make coffee with nescafe (23.5k/mo, competition 14)
 - **How to make black coffee properly** (74.3k/mo, +52%)
